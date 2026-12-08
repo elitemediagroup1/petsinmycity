@@ -1,0 +1,112 @@
+{
+  "Montpelier": {
+    "intro": "Montpelier’s City Clerk handles annual dog licensing. The city asks for a license form and valid rabies documentation for a new license, and dogs must wear the resulting tag. Use the city’s current licensing page before applying rather than assuming a microchip or veterinary vaccination tag completes municipal registration.",
+    "sections": [
+      {
+        "heading": "Prepare a complete new application",
+        "text": "Montpelier distinguishes new-license paperwork from the renewal process. Have the dog’s rabies certificate ready and use the form linked by the City Clerk so staff can connect the application to the correct animal.",
+        "sources": [
+          "https://www.montpelier-vt.org/166/Dog-Licenses"
+        ]
+      },
+      {
+        "heading": "A tag is part of the process",
+        "text": "The city’s licensing information says licensed dogs must wear a tag. Store the paperwork, but also check the identification carried by the dog; a filed application is not the same thing as visible identification.",
+        "sources": [
+          "https://www.montpelier-vt.org/166/Dog-Licenses"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a new Montpelier dog license need rabies documentation?",
+        "answer": "Yes. The city lists a valid rabies vaccination certificate among the requirements for a new license.",
+        "sources": [
+          "https://www.montpelier-vt.org/166/Dog-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.montpelier-vt.org/166/Dog-Licenses",
+        "label": "Montpelier — dog licenses"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Burlington": {
+    "intro": "Burlington’s animal-control work sits within the Police Department and is commonly handled by Community Service Officers. The city distinguishes routine voicemail inquiries from situations requiring dispatch. Use that distinction when reporting a concern; leaving a routine message is different from reaching an officer about an animal needing immediate attention.",
+    "sections": [
+      {
+        "heading": "Reach the appropriate police service",
+        "text": "Burlington’s Animal Control page gives Community Service Officer contact information and a separate police-dispatch route for immediate concerns. Use the current page for the contact options rather than relying on a copied extension from an older directory.",
+        "sources": [
+          "https://www.burlingtonvt.gov/359/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Check municipal animal rules",
+        "text": "The city links its animal ordinances and Vermont statutes from the same information. Those are useful starting points for registration or at-large questions; the presence of wildlife during daylight alone is not a diagnosis of disease.",
+        "sources": [
+          "https://www.burlingtonvt.gov/359/Animal-Control",
+          "https://www.burlingtonvt.gov/362/Animal-Control-Information"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Burlington animal-control officers part of the police department?",
+        "answer": "Yes. Burlington describes Animal Control as a Police Department division, with many issues handled by Community Service Officers.",
+        "sources": [
+          "https://www.burlingtonvt.gov/359/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.burlingtonvt.gov/359/Animal-Control",
+        "label": "Animal Control | Burlington, VT"
+      },
+      {
+        "url": "https://www.burlingtonvt.gov/362/Animal-Control-Information",
+        "label": "Animal Control Information | Burlington, VT"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rutland": {
+    "intro": "Rutland City puts dog licensing with the City Clerk and animal-control service requests through police non-emergency contacts. That split is useful when you need both registration and help with a neighborhood animal issue. Use Rutland City’s process rather than assuming instructions for a similarly named surrounding municipality apply.",
+    "sections": [
+      {
+        "heading": "Bring records to the City Clerk",
+        "text": "The city’s dog-licensing page asks owners to bring rabies documentation and a neuter certificate when applicable. Check the current application details before visiting the clerk.",
+        "sources": [
+          "https://www.rutlandcity.org/how-do-i/apply-for-a-permit/dog-licensing/"
+        ]
+      },
+      {
+        "heading": "Route complaints through police",
+        "text": "Rutland lists noise, at-large animals, bites, cruelty and injured animals among animal-control matters. Its instructions say service calls go through police non-emergency contacts rather than directly to the clerk handling dog licenses.",
+        "sources": [
+          "https://www.rutlandcity.org/how-do-i/apply-for-a-permit/dog-licensing/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I report a loose animal to the City Clerk?",
+        "answer": "Rutland’s page directs animal-control service calls to police non-emergency contacts; the clerk handles licensing.",
+        "sources": [
+          "https://www.rutlandcity.org/how-do-i/apply-for-a-permit/dog-licensing/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.rutlandcity.org/how-do-i/apply-for-a-permit/dog-licensing/",
+        "label": "Dog Licensing – The City of Rutland, Vermont"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

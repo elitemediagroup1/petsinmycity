@@ -1,0 +1,77 @@
+{
+  "Charleston": {
+    "intro": "Kanawha-Charleston Humane Association separates its shelter and admissions contacts from municipal humane-officer routes. Its animal-services page distinguishes unincorporated Kanawha County from Charleston city. Give the incident’s actual location before asking for enforcement help; the shelter’s regional name does not mean a single officer service covers every municipality in the same way.",
+    "sections": [
+      {
+        "heading": "City concerns use the municipal route",
+        "text": "KCHA directs concerns inside Charleston and several neighboring cities to the municipal humane-officer contact. Its own animal-control remit includes unincorporated county areas and named towns, so a countywide shelter relationship should not be confused with uniform dispatch.",
+        "sources": [
+          "https://adoptcharleston.com/animal-services",
+          "https://www.adoptcharleston.com/contact"
+        ]
+      },
+      {
+        "heading": "Call admissions about a shelter visit",
+        "text": "The association lists an admissions contact separately from humane officers and after-hours emergency instructions. Confirm the kind of visit and current arrangements with that team rather than assuming an enforcement report schedules intake.",
+        "sources": [
+          "https://www.adoptcharleston.com/contact"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does KCHA handle every enforcement report across Kanawha County itself?",
+        "answer": "Its animal-services page distinguishes its unincorporated-area remit from concerns inside Charleston and other listed municipalities.",
+        "sources": [
+          "https://adoptcharleston.com/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://adoptcharleston.com/animal-services",
+        "label": "Kanawha-Charleston Humane Association — service areas"
+      },
+      {
+        "url": "https://www.adoptcharleston.com/contact",
+        "label": "KCHA — admissions and humane-officer contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Huntington": {
+    "intro": "Huntington Cabell Wayne Animal Control Shelter serves Cabell and Wayne Counties and is managed by West Virginia Animal Rescue. Its website separates dog and puppy intake from cat and kitten intake, with a separate lost-pet route. Use the service matching the animal and task rather than assuming an adoption listing is the intake procedure.",
+    "sections": [
+      {
+        "heading": "Identify the intake category",
+        "text": "The shelter publishes different entry points for dogs and puppies versus cats and kittens. Describe the animal’s age, circumstances and found location when asking which instructions to follow.",
+        "sources": [
+          "https://hcwanimalshelter.com/"
+        ]
+      },
+      {
+        "heading": "Use the operator’s lost-pet route",
+        "text": "The website links lost-pet information apart from adoptable animals and foster opportunities. If your pet is missing, contact the shelter about its record rather than waiting for the animal to appear in an adoption list.",
+        "sources": [
+          "https://hcwanimalshelter.com/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who operates the Huntington Cabell Wayne shelter?",
+        "answer": "The shelter’s own website identifies West Virginia Animal Rescue as its manager and Cabell and Wayne Counties as its service area.",
+        "sources": [
+          "https://hcwanimalshelter.com/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hcwanimalshelter.com/",
+        "label": "Huntington Cabell Wayne Animal Control Shelter — services and operator"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

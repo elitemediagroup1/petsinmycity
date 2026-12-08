@@ -1,0 +1,155 @@
+{
+  "Broken Arrow": {
+    "intro": "Broken Arrow Animal Control is a police-department service with a municipal shelter on East Omaha. The city\u2019s page links animals available for adoption separately from its service description and ordinances. Ask whether you need an officer, a shelter transaction or an animal\u2019s current record before choosing how to follow up.",
+    "sections": [
+      {
+        "heading": "Use the city shelter\u2019s actual location",
+        "text": "Broken Arrow identifies its shelter at 4121 East Omaha, east of County Line Road. Confirm the visit purpose and current access directly. A police administrative address or a broad Tulsa-area shelter search does not necessarily lead to the animal\u2019s receiving facility.",
+        "sources": [
+          "https://www.brokenarrowok.gov/government/police/animal-control"
+        ]
+      },
+      {
+        "heading": "Choose the animal-service contact rather than a general city task",
+        "text": "The police contact directory lists Animal Control/Shelter separately from dispatch and other departments. Use that named contact for shelter information and ask which response channel applies to an active incident. Keep the exact location and any animal or report number with your inquiry.",
+        "sources": [
+          "https://www.brokenarrowok.gov/government/police/contact-us"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Broken Arrow\u2019s animal shelter simply the general police administrative office?",
+        "answer": "The municipal Animal Control page identifies a separate shelter location on East Omaha. Confirm the relevant location for the particular visit.",
+        "sources": [
+          "https://www.brokenarrowok.gov/government/police/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.brokenarrowok.gov/government/police/animal-control",
+        "label": "brokenarrowok.gov \u2014 animal control"
+      },
+      {
+        "url": "https://www.brokenarrowok.gov/government/police/contact-us",
+        "label": "brokenarrowok.gov \u2014 contact us"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Edmond": {
+    "intro": "Edmond Animal Services is part of the police department and operates the municipal shelter. Its current notice makes owner surrender appointment only and asks prospective adopters to arrange a meeting for a listed animal. An online pet photo is therefore a starting point for a call, not an appointment or an intake guarantee.",
+    "sections": [
+      {
+        "heading": "Discuss surrender before arriving",
+        "text": "Edmond specifically asks owners to call about a possible surrender and schedule before coming to the shelter. Explain the animal and situation so staff can discuss the process and any relevant alternatives. Do not assume an adoption viewing arrangement also covers an owner surrender.",
+        "sources": [
+          "https://edmondok.gov/558/Edmond-Animal-Services"
+        ]
+      },
+      {
+        "heading": "Ask what care has been provided to the animal",
+        "text": "The city\u2019s adoption page says dogs and cats are sterilized and receive age-appropriate vaccinations before adoption. Ask for the individual record and remaining follow-up needs rather than treating that general description as a promise that no later veterinary care will be required.",
+        "sources": [
+          "https://edmondok.gov/559/Adopting-a-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can an owner bring a pet to Edmond for surrender without arranging it?",
+        "answer": "The city\u2019s notice says owner-surrendered pets are accepted by appointment only and asks owners to contact the shelter before arriving.",
+        "sources": [
+          "https://edmondok.gov/558/Edmond-Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://edmondok.gov/558/Edmond-Animal-Services",
+        "label": "edmondok.gov \u2014 Edmond Animal Services"
+      },
+      {
+        "url": "https://edmondok.gov/559/Adopting-a-Pet",
+        "label": "edmondok.gov \u2014 Adopting a Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Midwest City": {
+    "intro": "Midwest City\u2019s Animal Services Center is on East Reno, north of Happy Tails Dog Park and Joe B. Barnes Regional Park. The city asks animal reports to include a detailed description and a precise location, and prioritizes calls by severity. A report is not a promise of immediate pickup.",
+    "sections": [
+      {
+        "heading": "Use the current Animal Services Center",
+        "text": "The city identifies the newer center at 8485 East Reno Avenue. Confirm that location and the purpose of your visit instead of relying on an old shelter address. For a report, include species, size, color and the street address or a specific location where the issue is occurring.",
+        "sources": [
+          "https://www.midwestcityok.org/183/Animal-Welfare"
+        ]
+      },
+      {
+        "heading": "Choose the report that fits the situation",
+        "text": "Midwest City\u2019s form directory includes a lost-or-stolen-pet report separately from volunteer and spay/neuter program forms. The Animal Welfare page explains that received concerns are prioritized by nature and severity. Keep the report details for follow-up rather than repeatedly opening unrelated applications.",
+        "sources": [
+          "https://www.midwestcityok.org/formcenter",
+          "https://www.midwestcityok.org/183/Animal-Welfare"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does filing a Midwest City animal report guarantee immediate officer attendance?",
+        "answer": "The city says reports are assigned priority levels according to the nature and severity of the call. Give complete location and animal details.",
+        "sources": [
+          "https://www.midwestcityok.org/183/Animal-Welfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.midwestcityok.org/183/Animal-Welfare",
+        "label": "midwestcityok.org \u2014 Animal Welfare"
+      },
+      {
+        "url": "https://www.midwestcityok.org/formcenter",
+        "label": "midwestcityok.org \u2014 formcenter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Enid": {
+    "intro": "Enid requires a City ID tag for dogs and cats over six months and directs the rabies certificate to the police department. Its Animal Welfare shelter and reporting service are separate practical tasks from that registration. Check which record or response you need before visiting the South 10th Street facility.",
+    "sections": [
+      {
+        "heading": "Keep registration and vaccination records together",
+        "text": "The city\u2019s Animal Welfare page explains the City ID tag requirement and asks for a current rabies certificate through Enid Police. Use the current municipal instructions for the animal\u2019s registration rather than assuming a veterinarian\u2019s vaccine tag or an out-of-town license completes it.",
+        "sources": [
+          "https://www.enid.org/Services/Animal-Welfare"
+        ]
+      },
+      {
+        "heading": "Check access even when the weekly schedule looks open",
+        "text": "Enid identifies the shelter at 1200 South 10th Street and publishes holiday and emergency-call closures alongside its weekly hours. Confirm the particular visit before traveling, especially for an animal record, adoption or a staff-dependent transaction. The same page provides the animal-issue reporting route.",
+        "sources": [
+          "https://www.enid.org/Services/Animal-Welfare"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Enid\u2019s City ID tag requirement include cats?",
+        "answer": "Yes. Its published Animal Welfare information includes both dogs and cats over six months.",
+        "sources": [
+          "https://www.enid.org/Services/Animal-Welfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.enid.org/Services/Animal-Welfare",
+        "label": "enid.org \u2014 Animal Welfare"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

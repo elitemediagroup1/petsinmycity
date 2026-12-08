@@ -1,28 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pet Symptom Checker &mdash; Is My Dog or Cat Sick? | PetsInMyCity</title>
-<meta name="description" content="Check your pet's symptoms instantly. Free AI pet symptom checker helps you decide if you need to call the vet now or monitor at home.">
+<title>Pet Symptom Checker — Is My Dog or Cat Sick? | PetsInMyCity</title>
+<meta name="description" content="Organize a pet's symptoms and questions for a veterinary call. AI-assisted education cannot diagnose or establish that it is safe to wait.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://petsinmycity.com/tools/symptom-checker/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PetsInMyCity">
 <meta property="og:url" content="https://petsinmycity.com/tools/symptom-checker/">
 <meta property="og:title" content="Pet Symptom Checker — Is My Dog or Cat Sick?">
-<meta property="og:description" content="Check your pet's symptoms instantly. Free AI pet symptom checker helps you decide if you need to call the vet now or monitor at home.">
+<meta property="og:description" content="Organize a pet's symptoms and questions for a veterinary call. AI-assisted education cannot diagnose or establish that it is safe to wait.">
 <meta property="og:image" content="https://petsinmycity.com/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@petsinmycity">
 <meta name="twitter:title" content="Pet Symptom Checker — Is My Dog or Cat Sick?">
-<meta name="twitter:description" content="Check your pet's symptoms instantly. Free AI pet symptom checker helps you decide if you need to call the vet now or monitor at home.">
+<meta name="twitter:description" content="Organize a pet's symptoms and questions for a veterinary call. AI-assisted education cannot diagnose or establish that it is safe to wait.">
 <meta name="twitter:image" content="https://petsinmycity.com/assets/logo.png">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <meta name="theme-color" content="#F59E0B">
 <link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/script.js" defer></script>
-<script src="/assets/lucy.js" defer></script>
+<script src="/assets/script.js" defer=""></script>
+<script src="/assets/lucy.js" defer=""></script>
 <script src="/assets/safe-markdown.js"></script>
 <script src="/assets/pet-tools-client.js"></script>
 <style>
@@ -58,12 +56,12 @@
 <section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff">
   <div class="container">
     <nav style="font-family:Nunito,sans-serif;font-size:0.85rem;color:rgba(255,255,255,0.9);margin-bottom:16px">
-      <a href="/" style="color:#fff;text-decoration:none">Home</a> &rsaquo;
-      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> &rsaquo;
+      <a href="/" style="color:#fff;text-decoration:none">Home</a> ›
+      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> ›
       <span>Pet Symptom Checker</span>
     </nav>
     <h1 style="font-family:Nunito,sans-serif;font-weight:800;font-size:2.3rem;line-height:1.15;margin:0 0 12px 0;color:#fff">Pet Symptom Checker</h1>
-    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Describe what you are seeing and get instant guidance on whether to call your vet.</p>
+    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Organize what you have noticed so you can explain it to a veterinarian. This tool cannot diagnose, assess your pet in person or rule out urgent illness; contact veterinary care promptly if you are worried.</p>
   </div>
 </section>
 <section style="background:#fff;padding:48px 0">
@@ -71,16 +69,16 @@
     <div class="tool-card">
       <label class="tool-label">Pet type</label>
       <div class="tool-toggle-group">
-        <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'dog')">&#128054; Dog</button>
-        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">&#128049; Cat</button>
+        <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'dog')">🐶 Dog</button>
+        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">🐱 Cat</button>
       </div>
       <label class="tool-label" for="symptoms">Symptoms</label>
-      <textarea id="symptoms" class="tool-textarea" placeholder="Describe your pet&rsquo;s symptoms (e.g. vomiting twice, not eating, lethargic since morning)"></textarea>
+      <textarea id="symptoms" class="tool-textarea" placeholder="Describe your pet’s symptoms (e.g. vomiting twice, not eating, lethargic since morning)"></textarea>
       <label class="tool-label" for="duration">How long has this been happening?</label>
       <select id="duration" class="tool-select">
         <option value="under 1 hour">Just started (under 1 hour)</option>
         <option value="a few hours">A few hours</option>
-        <option value="since yesterday" selected>Since yesterday</option>
+        <option value="since yesterday" selected="">Since yesterday</option>
         <option value="2-3 days">2-3 days</option>
         <option value="more than 3 days">More than 3 days</option>
       </select>
@@ -91,37 +89,23 @@
         <button type="button" class="tool-toggle" data-toggle="ageunit" onclick="_toggle('ageunit',this,'weeks')">weeks</button>
       </div>
       <input id="pet-age" class="tool-input" type="number" min="0" step="0.5" inputmode="decimal" placeholder="e.g. 3">
-      <button id="tool-submit" type="button" class="tool-submit" onclick="runSymptom()">Check Symptoms &#128269;</button>
+      <button id="tool-submit" type="button" class="tool-submit" onclick="runSymptom()">Check Symptoms 🔍</button>
     </div>
     <div id="tool-result" style="margin-top:24px"></div>
 <div class="tool-disclaimer">This tool provides general information only and is not a substitute for professional veterinary advice. When in doubt always call your vet.</div>
 
   </div>
 </section>
-<section style="background:#FFF8E7;padding:48px 0">
-  <div class="container">
-    <p style="font-family:Nunito,sans-serif;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:#92400E;text-align:center;margin-bottom:8px">How it works</p>
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;text-align:center;color:#1a1a1a;margin-bottom:32px">Three simple steps</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;max-width:900px;margin:0 auto">
-      <div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">1</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Describe the symptoms you are seeing.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">2</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Add context about how long it has been happening.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">3</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Get clear urgency guidance and home care tips.</p></div>
-    </div>
-  </div>
-</section>
+<section class="editorial-tool" style="padding: 48px 24px; background: rgb(255, 250, 243);"><div class="container" style="max-width: 880px;"><h2>Record observations rather than guessing a diagnosis</h2><p style="line-height: 1.75; margin: 18px 0px;">Describe what changed, when you first noticed it and whether it is improving or worsening. Include the species, relevant medical history, medication and possible exposure. A video or a written timeline may help your veterinarian understand an intermittent problem, but gathering it should not delay care.</p><p style="line-height: 1.75; margin: 18px 0px;">The result is AI-assisted educational information with automated safety checks. Missing details or unusual presentations can change the urgency, and an automated response can be wrong. If the result conflicts with what you are seeing or you remain concerned, call a veterinarian. Do not start medication or follow a home-treatment suggestion as a substitute for professional instructions.</p><p class="editorial-citations"><a href="https://avma.org/resources/pet-owners/emergencycare/13-animal-emergencies-require-immediate-veterinary-consultation-andor-care">AVMA: when professional veterinary contact is needed</a> </p><small>Explanation written by PetsInMyCity; sources checked December 8, 2026. Tool results are generated on request and are not independently reviewed articles.</small></div></section>
 <section style="background:#fafafa;padding:48px 0">
   <div class="container">
     <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.5rem;text-align:center;color:#1a1a1a;margin-bottom:24px">Related pet tools</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:900px;margin:0 auto">
-      <a href="/tools/emergency-finder/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Emergency Finder &rarr;</a><a href="/tools/vet-cost-estimator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Vet Cost Estimator &rarr;</a><a href="/tools/food-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Food Safety Checker &rarr;</a>
+      <a href="/tools/emergency-finder/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Emergency Finder →</a><a href="/tools/vet-cost-estimator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Vet Cost Estimator →</a><a href="/tools/food-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Food Safety Checker →</a>
     </div>
   </div>
 </section>
-<section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff;text-align:center">
-  <div class="container">
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;color:#fff;margin:0 0 12px 0">Have more pet questions?</h2>
-    <p style="font-family:Inter,sans-serif;font-size:1rem;color:rgba(255,255,255,0.95);max-width:560px;margin:0 auto 22px">Ask Lucy AI &mdash; our 24/7 pet assistant for everything from health to training.</p>
-    <a href="/lucy/" style="display:inline-block;background:#fff;color:#92400E;font-family:Nunito,sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:10px;text-decoration:none">&#10024; Ask Lucy AI</a>
-  </div>
-</section>
+
 <div id="site-footer"></div>
 <script>
 function _el(id){return document.getElementById(id);}
@@ -155,12 +139,13 @@ function runSymptom(){
 }
 </script>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-YVNBXJBZZ3');
 </script>
-</body>
-</html>
+
+
+</body></html>

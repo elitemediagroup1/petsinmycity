@@ -1,0 +1,487 @@
+{
+  "Jersey City": {
+    "intro": "Jersey City operates a Division of Animal Care and Control that also lists Hoboken and Guttenberg in its service area. The division combines field enforcement with shelter adoption, fostering and lost-animal assistance. Choose the appropriate application or report rather than treating all shelter contact as the same transaction.",
+    "sections": [
+      {
+        "heading": "Use the municipal care-and-control service",
+        "text": "The city identifies its division as responsible for nuisance complaints, dangerous dogs, bite investigations and stray impoundment in the named communities. Provide the actual incident municipality and location. A regional service area does not remove the need to identify where the animal was found.",
+        "sources": [
+          "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol"
+        ]
+      },
+      {
+        "heading": "Review adoption and foster options",
+        "text": "Jersey City links available animals and distinct adoption and fostering forms, and describes vaccination, alteration and microchipping before placement. It also lists low-cost alteration programs for owned and stray animals. Ask about the specific program availability before planning a visit or procedure.",
+        "sources": [
+          "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the Jersey City division list service outside Jersey City?",
+        "answer": "Yes. Its current mission names Jersey City, Hoboken and Guttenberg.",
+        "sources": [
+          "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol",
+        "label": "Use the municipal care-and-control service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Paterson": {
+    "intro": "Paterson Animal Control serves Paterson, Haledon, North Haledon and Totowa from its Ryle Road shelter. Owner surrender requires advance contact and appointment arrangements. The city also separates deceased-animal road reports from ordinary animal-control work, directing those requests to Public Works.",
+    "sections": [
+      {
+        "heading": "Call before an owned-pet surrender",
+        "text": "The city shelter page asks owners to arrange surrender by appointment and directs recent stray-pickup questions to the shelter. Give staff the animal history and residence before bringing it in. A shelter address and posted opening information do not establish an available surrender space.",
+        "sources": [
+          "https://www.patersonnj.gov/department/division.php?structureid=126"
+        ]
+      },
+      {
+        "heading": "Use the right after-hours or road contact",
+        "text": "Paterson routes after-hours animal emergencies through police dispatch and lists specific response circumstances. It separately refers deceased animals on roads or properties to DPW and healthy nuisance wildlife to other resources. Describe the condition and location so the request reaches the correct service.",
+        "sources": [
+          "https://www.patersonnj.gov/department/division.php?structureid=126"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which nearby municipalities does Paterson Animal Control list?",
+        "answer": "The city page names Paterson, Haledon, North Haledon and Totowa as its service communities.",
+        "sources": [
+          "https://www.patersonnj.gov/department/division.php?structureid=126"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.patersonnj.gov/department/division.php?structureid=126",
+        "label": "Call before an owned-pet surrender"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Elizabeth": {
+    "intro": "Elizabeth operates an animal shelter inside the recycling-center site on Trenton Avenue. Its Animal Control program covers sheltering, adoptions, stray animals and rabies clinics, while cruelty reports have a separately identified police-linked route. Use the city instructions to distinguish routine care from an investigation request.",
+    "sections": [
+      {
+        "heading": "Find the municipal shelter service",
+        "text": "Elizabeth gives 518 Trenton Avenue, inside the Recycling Center, as the Animal Control location. Ask staff about the particular intake, reclaim or adoption request before visiting. A shared municipal site can be easy to confuse with the administrative office for another department.",
+        "sources": [
+          "https://elizabethnj.org/562/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Route suspected cruelty appropriately",
+        "text": "The city describes collaboration with Elizabeth Police and the Union County Prosecutor on animal cruelty and provides a specific reporting contact. Use that published route with the location and observed facts. Routine shelter-placement questions and a request for a cruelty investigation need different handling.",
+        "sources": [
+          "https://elizabethnj.org/562/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Elizabeth locate its Animal Control shelter contact?",
+        "answer": "The city lists 518 Trenton Avenue, inside the Recycling Center, on its Animal Control page.",
+        "sources": [
+          "https://elizabethnj.org/562/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://elizabethnj.org/562/Animal-Control",
+        "label": "Find the municipal shelter service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Clifton": {
+    "intro": "Clifton Animal Shelter sits behind City Hall and the police department in the municipal complex. Adoption visits are arranged after an online application, and surrender needs advance contact. The city explicitly says the shelter is not an ordinary veterinary-service counter, even though separate rabies clinics are offered.",
+    "sections": [
+      {
+        "heading": "Apply before arranging the adoption visit",
+        "text": "Clifton directs prospective dog or cat adopters to its shelter website application and says staff then arrange an appointment after processing. Follow the campus directional signs when attending the agreed visit. Do not treat donation drop-off access as permission for an unarranged adoption meeting.",
+        "sources": [
+          "https://www.cliftonnj.org/479/Frequently-Asked-Questions-FAQs"
+        ]
+      },
+      {
+        "heading": "Use the clinic and surrender instructions separately",
+        "text": "The city says not to arrive without arranging pet surrender and explains that routine vaccines or veterinary services are not provided at the shelter. Check the Health Department calendar for its separate rabies clinics, and speak to staff about an owned animal before transporting it.",
+        "sources": [
+          "https://www.cliftonnj.org/479/Frequently-Asked-Questions-FAQs"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Clifton shelter provide ordinary walk-in veterinary services?",
+        "answer": "Its FAQ says no. The city advertises separate rabies clinics and directs residents to current Health Department dates.",
+        "sources": [
+          "https://www.cliftonnj.org/479/Frequently-Asked-Questions-FAQs"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cliftonnj.org/479/Frequently-Asked-Questions-FAQs",
+        "label": "Apply before arranging the adoption visit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bayonne": {
+    "intro": "Bayonne identifies New Jersey Humane Society as its contracted animal-control provider, with the organization located in West New York. Begin with the live municipal animal-control page for the current service contact. A provider outside Bayonne can still be the city designated route.",
+    "sections": [
+      {
+        "heading": "Use the city provider referral",
+        "text": "Bayonne Health Division lists New Jersey Humane Society at Dewey Avenue in West New York among its contracted services. Give the Bayonne incident location when requesting help so staff can establish jurisdiction. Confirm the actual receiving location before transporting a found animal.",
+        "sources": [
+          "https://www.bayonnenj.org/Departments/health-division"
+        ]
+      },
+      {
+        "heading": "Check the direct animal-control contact",
+        "text": "The city maintains a dedicated Animal Control page with the provider contact and weekday service information. Use that current route for an inquiry and ask how the particular request should be handled. Do not assume the provider shelter address alone establishes appointment, intake or after-hours arrangements.",
+        "sources": [
+          "https://www.bayonnenj.org/Departments/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Bayonne identify an animal-control provider outside the city?",
+        "answer": "Yes. The Health Division names New Jersey Humane Society and lists its location in West New York.",
+        "sources": [
+          "https://www.bayonnenj.org/Departments/health-division",
+          "https://www.bayonnenj.org/Departments/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bayonnenj.org/Departments/health-division",
+        "label": "Use the city provider referral"
+      },
+      {
+        "url": "https://www.bayonnenj.org/Departments/animal-control",
+        "label": "Check the direct animal-control contact"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "East Orange": {
+    "intro": "East Orange Health Department Environmental Division administers animal-control matters and resident rabies clinics. Its city site also provides separate dog-and-cat licensing and adoption forms. Start with the relevant municipal form rather than a generic shelter directory when arranging an ordinary registration request.",
+    "sections": [
+      {
+        "heading": "Check the current clinic announcement",
+        "text": "The Environmental Division describes free resident rabies clinics and lists its contact for animal-control-related questions. Confirm the current event date, eligibility and required records with the city before attending. A recurring program description should not be treated as a current appointment or specific event notice.",
+        "sources": [
+          "https://www.eastorange-nj.gov/175/Environmental"
+        ]
+      },
+      {
+        "heading": "Choose licensing or adoption paperwork",
+        "text": "East Orange publishes an Animal Adoption Form separately from its Dog and Cat License Form. Follow the application matching the request and ask staff about submission requirements. Completing registration paperwork does not make a separate adoption application or lost-animal inquiry unnecessary.",
+        "sources": [
+          "https://www.eastorange-nj.gov/167/Lost-Found-Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does East Orange provide a combined dog-and-cat license form?",
+        "answer": "Yes. Its municipal forms list includes a Dog and Cat License Form separately from the adoption form.",
+        "sources": [
+          "https://www.eastorange-nj.gov/175/Environmental",
+          "https://www.eastorange-nj.gov/167/Lost-Found-Animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eastorange-nj.gov/175/Environmental",
+        "label": "Check the current clinic announcement"
+      },
+      {
+        "url": "https://www.eastorange-nj.gov/167/Lost-Found-Animals",
+        "label": "Choose licensing or adoption paperwork"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Camden": {
+    "intro": "Camden lists Independent Animal Care Services for field work and Homeward Bound Pet Adoption Center for shelter information. Those are distinct roles. Use the city animal-control page to establish the report route and ask where a particular animal was taken before going to the shelter.",
+    "sections": [
+      {
+        "heading": "Distinguish response from sheltering",
+        "text": "The city Animal Control page names Independent Animal Care Services and separately supplies Homeward Bound shelter information. When tracing a pet, give the found or last-seen location and ask for the actual holding destination. Contacting the field provider and checking the receiving shelter serve complementary purposes.",
+        "sources": [
+          "https://www.camdennj.gov/animal-control/"
+        ]
+      },
+      {
+        "heading": "Describe wildlife condition and public risk",
+        "text": "Camden says its wildlife response is limited to animals that are sick, injured or threaten public safety. A healthy wild animal passing through is therefore a different inquiry from an injured animal. Follow the city dispatch instructions and describe what you observed at the precise location.",
+        "sources": [
+          "https://www.camdennj.gov/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Camden name separate field and shelter organizations?",
+        "answer": "Yes. The city lists Independent Animal Care Services and separately identifies Homeward Bound Pet Adoption Center for shelter information.",
+        "sources": [
+          "https://www.camdennj.gov/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.camdennj.gov/animal-control/",
+        "label": "Distinguish response from sheltering"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hoboken": {
+    "intro": "Hoboken is included in Jersey City Animal Care and Control service coverage, while Hoboken manages its own pet-waste station resources and reporting. The city publishes a map of bag dispensers and public bins, useful for planning a daily walk without relying on a park entrance to supply bags.",
+    "sections": [
+      {
+        "heading": "Use the municipal animal-service arrangement",
+        "text": "Jersey City Division of Animal Care and Control expressly names Hoboken in its service area for animal nuisances, bite investigations, impoundment and shelter assistance. Identify the Hoboken location when reporting a concern and confirm the right destination before transporting a found animal.",
+        "sources": [
+          "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol"
+        ]
+      },
+      {
+        "heading": "Use the waste-station map and reporting category",
+        "text": "Hoboken maps pet-waste stations and public waste cans and offers a station-adoption program for property owners or managers. Its Report a Concern instructions place a specific offense under Sanitation and Dog Defecation, with location, timing and supporting details requested.",
+        "sources": [
+          "https://hobokennj.gov/resources/pet-waste"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Hoboken direct a specific pet-waste offense report?",
+        "answer": "The city identifies Report a Concern, then Sanitation and Dog Defecation, and asks for the location, timing and useful supporting details.",
+        "sources": [
+          "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol",
+          "https://hobokennj.gov/resources/pet-waste"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.jerseycitynj.gov/cityhall/health/divisionofanimalcarecontrol",
+        "label": "Use the municipal animal-service arrangement"
+      },
+      {
+        "url": "https://hobokennj.gov/resources/pet-waste",
+        "label": "Use the waste-station map and reporting category"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Passaic": {
+    "intro": "Passaic County Animal Response Team supports temporary pet sheltering during disasters, rather than operating an ordinary stray or surrender service. Passaic residents should keep that distinction in an evacuation plan and use local police or animal control for everyday incidents.",
+    "sections": [
+      {
+        "heading": "Treat CART as disaster support",
+        "text": "The state county-CART page describes trained volunteers operating temporary animal shelters when a disaster requires evacuation. It explicitly says those are not stray or owner-surrender shelters. Follow current emergency announcements to learn whether a site has been activated rather than expecting a permanent boarding counter.",
+        "sources": [
+          "https://nj.gov/agriculture/animalemergency/cart/passaic.shtml"
+        ]
+      },
+      {
+        "heading": "Report ordinary concerns locally",
+        "text": "The same guidance directs loose-animal and bite concerns to local animal control or police. Passaic County SPCA similarly sends cruelty reports to the local police department and asks for the actual municipality, address and observed facts. A disaster volunteer contact is not the routine investigation route.",
+        "sources": [
+          "https://pc-spca.org/report-animal-cruelty"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Passaic County CART accept an ordinary owner surrender?",
+        "answer": "The state says CART shelters are temporary disaster resources, not shelters for stray or surrendered animals.",
+        "sources": [
+          "https://nj.gov/agriculture/animalemergency/cart/passaic.shtml",
+          "https://pc-spca.org/report-animal-cruelty"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://nj.gov/agriculture/animalemergency/cart/passaic.shtml",
+        "label": "Treat CART as disaster support"
+      },
+      {
+        "url": "https://pc-spca.org/report-animal-cruelty",
+        "label": "Report ordinary concerns locally"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Plainfield": {
+    "intro": "Plainfield city pet licensing is handled through its Division of Health, with online and downloadable application links on the municipal site. Use City of Plainfield information rather than North Plainfield borough forms; these neighboring municipalities have separate registration programs and addresses.",
+    "sections": [
+      {
+        "heading": "Start from the city licensing page",
+        "text": "Plainfield publishes an Online Animal License Application and a downloadable Animal License Application. Use the live link matching your submission preference and confirm the required supporting records before applying. A form titled North Plainfield belongs to another municipality, even if it appears prominently in a search.",
+        "sources": [
+          "https://plainfieldnj.gov/residents/how_to_get_a_pet_license.php"
+        ]
+      },
+      {
+        "heading": "Prepare records for cats as well as dogs",
+        "text": "The city Division of Health licensing letter explicitly includes cats in its local vaccination and registration provisions, alongside dogs. Ask the division about current terms and documentation rather than using the old letter as a current fee notice. Keep the home address and animal identification details consistent across the application.",
+        "sources": [
+          "https://cms9files.revize.com/plainfield/Animal%20License%20letter%20%28updated%29.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Plainfield residents use a North Plainfield borough license form?",
+        "answer": "Use the City of Plainfield application linked from its municipal site; North Plainfield is a separate licensing jurisdiction.",
+        "sources": [
+          "https://plainfieldnj.gov/residents/how_to_get_a_pet_license.php",
+          "https://cms9files.revize.com/plainfield/Animal%20License%20letter%20%28updated%29.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://plainfieldnj.gov/residents/how_to_get_a_pet_license.php",
+        "label": "Start from the city licensing page"
+      },
+      {
+        "url": "https://cms9files.revize.com/plainfield/Animal%20License%20letter%20%28updated%29.pdf",
+        "label": "Prepare records for cats as well as dogs"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "New Brunswick": {
+    "intro": "New Brunswick uses a combined dog-and-cat license application through Animal Control at Bayard Street. The city form asks for vaccination coverage through November of the licensing year, so check the certificate expiry as well as the date the vaccination was given before submitting.",
+    "sections": [
+      {
+        "heading": "Check the certificate coverage",
+        "text": "The city application requires a vaccination certificate and says the rabies vaccination must remain valid until November of the licensing year. Review the expiry field before sending the form and ask staff about a certificate that expires earlier. A recent-looking certificate does not by itself establish the required coverage.",
+        "sources": [
+          "https://cms3.revize.com/revize/brunswicknj/Application%20for%20Pet%20Licensing%20-%20S%20Edit%202023-0510%20-%20Master.pdf"
+        ]
+      },
+      {
+        "heading": "Match the submission and payment method",
+        "text": "The application provides mailing instructions to Animal Control on Bayard Street and distinguishes mailed payment methods from credit-card payment in person. Prepare proof of alteration where applicable and confirm current charges with staff. Use the city dog-and-cat form rather than an application for another Brunswick municipality.",
+        "sources": [
+          "https://cms3.revize.com/revize/brunswicknj/Application%20for%20Pet%20Licensing%20-%20S%20Edit%202023-0510%20-%20Master.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does New Brunswick registration consider the rabies certificate expiry?",
+        "answer": "Yes. The city application says the vaccination must remain valid until November of the licensing year and asks for the expiry date.",
+        "sources": [
+          "https://cms3.revize.com/revize/brunswicknj/Application%20for%20Pet%20Licensing%20-%20S%20Edit%202023-0510%20-%20Master.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cms3.revize.com/revize/brunswicknj/Application%20for%20Pet%20Licensing%20-%20S%20Edit%202023-0510%20-%20Master.pdf",
+        "label": "Check the certificate coverage"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Perth Amboy": {
+    "intro": "Perth Amboy operates an animal shelter on Fayette Street and publishes distinct resources for a lost pet, surrender and rabies clinics. Its animal-control team also offers information about free-roaming cats and wildlife deterrents. Select the appropriate resource before bringing an animal to the facility.",
+    "sections": [
+      {
+        "heading": "Use the lost-pet or surrender resource",
+        "text": "The city shelter page separately links Lost a Pet and Surrendering a Pet information. Contact staff with the actual found or missing location and ask about current arrangements before transporting an animal. A shelter address and public opening information are not confirmation of an available owner-surrender space.",
+        "sources": [
+          "https://perthamboy.hosted.civiclive.com/government/departments/police_department/animal_shelter"
+        ]
+      },
+      {
+        "heading": "Ask what the listed support covers",
+        "text": "Perth Amboy describes low-cost alteration for animals adopted from its shelter, not an unrestricted public surgery program. It also lists nuisance barking, welfare checks and injured-animal rescue as animal-control functions. Specify whether the request concerns an adopted pet, a field response or general wildlife information.",
+        "sources": [
+          "https://perthamboy.hosted.civiclive.com/government/departments/police_department/animal_shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the Perth Amboy page describe its low-cost alteration as available to every animal?",
+        "answer": "It specifically describes low-cost spay/neuter for animals adopted from its shelter; ask staff about the applicable program.",
+        "sources": [
+          "https://perthamboy.hosted.civiclive.com/government/departments/police_department/animal_shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://perthamboy.hosted.civiclive.com/government/departments/police_department/animal_shelter",
+        "label": "Use the lost-pet or surrender resource"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "West New York": {
+    "intro": "West New York publishes animal-control and dog-license resources through its Health Department, while police maintain a separate animal-cruelty complaint listing. Use the town service for the actual task and distinguish West New York New Jersey from similarly named places in New York State.",
+    "sections": [
+      {
+        "heading": "Use the Health Department licensing resource",
+        "text": "The town Health page lists Animal Control and links its Dog License Application. Start with that current application and prepare the records requested there. A shelter physically located in West New York may serve other municipalities too, so an address alone does not establish your town licensing process.",
+        "sources": [
+          "https://www.westnewyorknj.org/departments/health/"
+        ]
+      },
+      {
+        "heading": "Find the police cruelty-report route",
+        "text": "The official police directory lists Animal Cruelty and Complaints separately from Health Department licensing information. Use that published contact with the location and observed facts when asking for an investigation. Registering a dog and reporting suspected mistreatment are distinct requests.",
+        "sources": [
+          "https://www.westnewyorknj.org/departments/wny-police-department/wnypd-directory/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does West New York publish a police contact for animal-cruelty complaints?",
+        "answer": "Yes. The official police directory includes an Animal Cruelty and Complaints entry, separate from the Health Department licensing resources.",
+        "sources": [
+          "https://www.westnewyorknj.org/departments/health/",
+          "https://www.westnewyorknj.org/departments/wny-police-department/wnypd-directory/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.westnewyorknj.org/departments/health/",
+        "label": "Use the Health Department licensing resource"
+      },
+      {
+        "url": "https://www.westnewyorknj.org/departments/wny-police-department/wnypd-directory/",
+        "label": "Find the police cruelty-report route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

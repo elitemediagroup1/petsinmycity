@@ -1,0 +1,182 @@
+{
+  "New Orleans": {
+    "intro": "In New Orleans, Louisiana SPCA’s Humane Law & Rescue provides contracted animal-control service for Orleans Parish. That jurisdiction does not automatically extend to neighboring parishes, even when the organization assists larger cruelty investigations elsewhere. Identify the parish before reporting a loose animal, welfare concern or bite.",
+    "sections": [
+      {
+        "heading": "Use the Orleans Parish response channel",
+        "text": "Louisiana SPCA’s animal-laws page explains that its New Orleans enforcement team operates under the city contract and provides separate emergency and other animal-related contacts. Give the actual incident location. A regional rescue or a nonprofit with a similar name may support animals without being the agency responsible for dispatching an Orleans Parish officer.",
+        "sources": [
+          "https://www.louisianaspca.org/humane-law/animal-laws/"
+        ]
+      },
+      {
+        "heading": "Keep parish services distinct",
+        "text": "The same SPCA page lists other parish animal-control agencies because Louisiana communities maintain their own local animal rules and service contacts. If an animal was found outside Orleans Parish, use the originating parish’s route. Living in New Orleans does not make its enforcement service responsible for every animal you encounter during a trip.",
+        "sources": [
+          "https://www.louisianaspca.org/humane-law/animal-laws/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Louisiana SPCA’s New Orleans field team cover every nearby parish?",
+        "answer": "Its published local enforcement authority is Orleans Parish. The SPCA provides other parish contacts so residents can report to the agency responsible for the incident location.",
+        "sources": [
+          "https://www.louisianaspca.org/humane-law/animal-laws/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.louisianaspca.org/humane-law/animal-laws/",
+        "label": "New Orleans — Use the Orleans Parish response channel"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Baton Rouge": {
+    "intro": "Baton Rouge’s Animal Control & Rescue Center administers pet licensing and rabies-tag registration, alongside welfare and public-safety response. Its detailed center information distinguishes the vaccination term from annual license and tag renewal. Keep those dates separate instead of assuming a longer-lasting vaccine also renews the local registration.",
+    "sections": [
+      {
+        "heading": "Check the tag renewal independently",
+        "text": "The center describes licenses and tags as annual renewals even where a rabies vaccination is valid for a longer period. Ask your veterinarian and the center which record is due, and keep the documentation with your pet’s identification. A vaccination certificate, city-parish license and private microchip profile serve different purposes.",
+        "sources": [
+          "https://www.brla.gov/151/About-the-Animal-Control-Rescue-Center"
+        ]
+      },
+      {
+        "heading": "Use the center for an enforcement concern",
+        "text": "The center’s published duties include investigating cruelty and administering the animal-control program. The city-parish dog guidance also identifies running at large, threatening behavior and repeated disturbance as reportable concerns. Describe the behavior and location directly; a general adoption search cannot arrange an officer’s response or settle an animal-control question.",
+        "sources": [
+          "https://www.brla.gov/151/About-the-Animal-Control-Rescue-Center",
+          "https://www.brla.gov/176/Dog-Regulations"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a multi-year rabies vaccination remove annual Baton Rouge tag renewal?",
+        "answer": "The center’s detailed program page says licenses and tags renew yearly. Check your vaccination and registration records separately with the responsible office.",
+        "sources": [
+          "https://www.brla.gov/151/About-the-Animal-Control-Rescue-Center"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.brla.gov/151/About-the-Animal-Control-Rescue-Center",
+        "label": "Baton Rouge — Check the tag renewal independently"
+      },
+      {
+        "url": "https://www.brla.gov/176/Dog-Regulations",
+        "label": "Baton Rouge — Use the center for an enforcement concern"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Shreveport": {
+    "intro": "Caddo Parish Animal Services is the public shelter and animal-control starting point for Shreveport. Its department information explicitly includes enforcement of Shreveport’s animal ordinances as well as parish responsibilities. For a stray dog, report through the department’s published contact and give the exact location rather than expecting a general rescue to send an officer.",
+    "sections": [
+      {
+        "heading": "Ask about the animal already reported or received",
+        "text": "Caddo’s department describes reunion with owners as a first goal for homeless pets and provides the stray-dog reporting route. When searching for a missing animal, give staff a photograph and distinguishing details and ask about relevant records. A city adoption list is not necessarily the complete view of animals recently received.",
+        "sources": [
+          "https://caddo.gov/about-animal-services/"
+        ]
+      },
+      {
+        "heading": "Plan transport with the receiving team",
+        "text": "The department says members of the public can bring stray dogs during its operating hours, while field requests are prioritized and do not carry a promised response time. Contact staff before traveling, particularly if the animal is injured or difficult to handle. Report what you can observe without attempting an unsafe capture.",
+        "sources": [
+          "https://caddo.gov/about-animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Caddo Parish Animal Services enforce Shreveport animal rules?",
+        "answer": "Yes. Its official department page specifically lists Shreveport’s animal ordinances among its enforcement responsibilities.",
+        "sources": [
+          "https://caddo.gov/about-animal-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://caddo.gov/about-animal-services/",
+        "label": "Shreveport — Ask about the animal already reported or received"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lafayette": {
+    "intro": "Lafayette Animal Shelter and Care Center separates ordinary animal reports from its limited after-hours emergency response. The current FAQ directs routine stray, nuisance and cruelty reports to LASCC during business hours, while after-hours officers are on emergency call for dangerous animals or bites. Roadside dead-animal collection has a different contact.",
+    "sections": [
+      {
+        "heading": "Use the response category that fits",
+        "text": "LASCC’s FAQ provides the report contact and explains its after-hours limits. Describe whether an animal is currently threatening someone, has bitten, is loose or is the subject of a recurring complaint. Do not assume a general shelter email will dispatch an officer at night. Check the official instructions for the situation in front of you.",
+        "sources": [
+          "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/frequently-asked-questions/"
+        ]
+      },
+      {
+        "heading": "Keep street collection and shelter reports separate",
+        "text": "The FAQ directs dead animals on a public road to Acadiana Waste Services rather than the ordinary shelter-report route. It also links distinct lost-pet, found-pet and microchip-station resources. Choose the specific service before submitting a report so the request does not wait in the wrong queue.",
+        "sources": [
+          "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/frequently-asked-questions/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does LASCC handle dead animals on Lafayette public roads?",
+        "answer": "Its FAQ directs that particular request to Acadiana Waste Services. Use the current contact shown on the city’s page.",
+        "sources": [
+          "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/frequently-asked-questions/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lafayettela.gov/living-here/lafayette-animal-shelter-and-care-center/frequently-asked-questions/",
+        "label": "Lafayette — Use the response category that fits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bossier City": {
+    "intro": "Bossier City Animal Services asks people to call before bringing in a found animal because kennel space can be limited. Its current page describes managed intake and distinguishes animals found in Bossier City from those found elsewhere in Bossier Parish. Be ready with the found location and valid identification when arranging a visit.",
+    "sections": [
+      {
+        "heading": "Confirm intake before transport",
+        "text": "The city page says its managed intake generally prioritizes sick, injured and bite animals and may not accept healthy strays or owner surrenders when over capacity. Call staff for the current arrangement and available alternatives. Do not interpret an adoption opening time as confirmation that a kennel is available for an animal you plan to bring.",
+        "sources": [
+          "https://www.bossiercity.org/217/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Bring identification and the correct jurisdiction",
+        "text": "BCAS requires valid identification for transactions and publishes separate reporting instructions for Bossier City and Bossier Parish finds. Owners reclaiming an animal should also ask about the microchip and veterinary costs described by the department. Keep those requirements distinct from an adoption fee or a private rescue’s process.",
+        "sources": [
+          "https://www.bossiercity.org/217/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I take a found Bossier City animal straight to the building?",
+        "answer": "The department specifically asks callers to contact the shelter before bringing an animal because space may be unavailable. Explain the animal’s condition and where it was found.",
+        "sources": [
+          "https://www.bossiercity.org/217/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bossiercity.org/217/Animal-Services",
+        "label": "Bossier City — Confirm intake before transport"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

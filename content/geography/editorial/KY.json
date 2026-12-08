@@ -1,0 +1,185 @@
+{
+  "Louisville": {
+    "intro": "Louisville Metro Animal Services is the city’s main animal-response service, while its pet-resource page also offers alternatives for owners struggling to keep an animal. A request for help with food, housing or behavior is different from surrender. Start with the resource matching the immediate problem rather than assuming shelter admission is the only option.",
+    "sections": [
+      {
+        "heading": "Explore help before surrender",
+        "text": "The city’s pet resources include low-cost veterinary options, temporary-placement advice and housing or behavior information. Its surrender route begins with a Pet History form after rehoming efforts, allowing staff to understand the individual animal and situation.",
+        "sources": [
+          "https://louisvilleky.gov/government/animal-services/pet-resources"
+        ]
+      },
+      {
+        "heading": "Send enforcement concerns to the response service",
+        "text": "Louisville police policy identifies LMAS as the primary responder for animal incidents, including aggressive loose animals and cruelty concerns. Describe the safety issue and location when asking for assistance.",
+        "sources": [
+          "https://www.lmpd.gov/1179/SOP-833---Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the adoption shelter the only source of help?",
+        "answer": "No. Louisville’s pet-resource page lists support options that may help an owner keep a pet, alongside surrender information.",
+        "sources": [
+          "https://louisvilleky.gov/government/animal-services/pet-resources"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://louisvilleky.gov/government/animal-services/pet-resources",
+        "label": "Pet Resources | LouisvilleKY.gov"
+      },
+      {
+        "url": "https://www.lmpd.gov/1179/SOP-833---Animals",
+        "label": "SOP 8.33 - Animals | Louisville Metro PD, KY"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lexington": {
+    "intro": "Lexington-Fayette Animal Care & Control provides the city’s contracted animal-control service. Its own website separates lost-and-found information from adoption and licensing tasks. Fayette County’s published registration process covers both dogs and cats, so cat owners should not assume the annual license is a dog-only requirement.",
+    "sections": [
+      {
+        "heading": "Use LFACC for the municipal route",
+        "text": "Lexington’s government page identifies LFACC as its contracted provider. Use that operator’s current instructions when reporting an animal or asking about shelter intake rather than selecting an unrelated adoption organization from search results.",
+        "sources": [
+          "https://www.lexingtonky.gov/government/departments-programs/public-safety/animal-care-control"
+        ]
+      },
+      {
+        "heading": "Check the county’s pet-license instructions",
+        "text": "LFACC says both dogs and cats need annual licensing beginning at six months. Its site also provides a lost-and-found search, useful for a missing-pet check but separate from completing a license application.",
+        "sources": [
+          "https://lfacc.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Fayette County’s licensing guidance include cats?",
+        "answer": "Yes. LFACC’s published instructions cover dogs and cats, with annual licensing beginning at six months.",
+        "sources": [
+          "https://lfacc.org/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lexingtonky.gov/government/departments-programs/public-safety/animal-care-control",
+        "label": "Animal Care and Control | City of Lexington, Kentucky"
+      },
+      {
+        "url": "https://lfacc.org/",
+        "label": "Lexington Fayette Animal Control and Care"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bowling Green": {
+    "intro": "Bowling Green’s Animal Protection division handles city animal-welfare enforcement, while city impounds go to Bowling Green-Warren County Humane Society. The humane society also sells city dog and cat licenses. That makes it a useful shelter and registration contact, but a loose-animal complaint still needs the city’s response service.",
+    "sections": [
+      {
+        "heading": "Follow the city’s license route",
+        "text": "Bowling Green requires annual licenses for dogs and cats from three months of age and identifies the humane society as the purchase location. Check the current city guidance before assuming a veterinary rabies tag is the municipal license.",
+        "sources": [
+          "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection"
+        ]
+      },
+      {
+        "heading": "Separate domestic-animal and wildlife requests",
+        "text": "The city lists strays, bites and barking among Animal Protection services, but says nuisance wildlife requires a wildlife-control professional. Give the species and situation when asking for help rather than expecting every animal to be collected.",
+        "sources": [
+          "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Bowling Green say city impounds go?",
+        "answer": "Its Animal Protection page identifies Bowling Green-Warren County Humane Society as the receiving shelter.",
+        "sources": [
+          "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bgky.org/ncs/code-compliance-animal-protection/animal-protection",
+        "label": "Bowling Green — Animal Protection"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Owensboro": {
+    "intro": "Owensboro pet owners should separate shelter services from animal-control complaints. Daviess County’s published page identifies a contracted shelter operator and assigns animal-control work to the Sheriff’s Office. For a complaint, use Owensboro-Daviess County Central Dispatch; for an animal already in care, ask the shelter about that animal’s record and current arrangements.",
+    "sections": [
+      {
+        "heading": "Use dispatch for an animal complaint",
+        "text": "The county directs animal complaints through the combined dispatch service. Its shelter phone and adoption link are different contacts, so an adoption message should not be treated as a request for an officer.",
+        "sources": [
+          "https://www.daviessky.org/animal-shelter/"
+        ]
+      },
+      {
+        "heading": "Confirm the current shelter arrangements",
+        "text": "The county page names the shelter operator and its adoption route. Check that live page when arranging intake or a visit; staffing and operating contracts can change, while an old online directory may continue showing the former arrangement.",
+        "sources": [
+          "https://www.daviessky.org/animal-shelter/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the shelter operator also provide animal-control enforcement?",
+        "answer": "The county page distinguishes shelter operation from the Sheriff’s Office animal-control role and routes complaints through Central Dispatch.",
+        "sources": [
+          "https://www.daviessky.org/animal-shelter/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.daviessky.org/animal-shelter/",
+        "label": "Daviess County — animal shelter and animal-control contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Frankfort": {
+    "intro": "Franklin County’s animal-control information identifies its officer as the contact for dog and nuisance concerns and names Franklin County Humane Society as the receiving organization. For a Frankfort-area animal report, establish the actual address and receiving arrangement before assuming a humane-society adoption inquiry will request an officer response.",
+    "sections": [
+      {
+        "heading": "The county officer handles the report",
+        "text": "Franklin County places animal-control duties under the Fiscal Court and describes the officer’s dog and nuisance work. Use the official county contact to ask whether that service handles the incident location.",
+        "sources": [
+          "https://franklincounty.ky.gov/animal-control/"
+        ]
+      },
+      {
+        "heading": "The humane society receives animals",
+        "text": "The county says animals collected through its service go to Franklin County Humane Society. Ask the receiving organization about a specific animal and reclaim arrangements; avoid substituting Lexington’s different contracted service simply because it appears in nearby search results.",
+        "sources": [
+          "https://franklincounty.ky.gov/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which receiving organization does Franklin County name?",
+        "answer": "The county’s animal-control page identifies Franklin County Humane Society.",
+        "sources": [
+          "https://franklincounty.ky.gov/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://franklincounty.ky.gov/animal-control/",
+        "label": "Animal Control | Franklin County"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

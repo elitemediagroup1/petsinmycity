@@ -1,28 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Dog Park Finder &mdash; Find Dog Parks Near You | PetsInMyCity</title>
-<meta name="description" content="Find dog parks in your city and get tips on what to look for, park etiquette, and how to have a great visit with your dog.">
+<title>Dog Park Finder — Find Dog Parks Near You | PetsInMyCity</title>
+<meta name="description" content="Plan a dog-park search and check official access rules, off-leash boundaries and facilities. Preferences are not verified amenities or live park listings.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://petsinmycity.com/tools/dog-park-finder/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PetsInMyCity">
 <meta property="og:url" content="https://petsinmycity.com/tools/dog-park-finder/">
 <meta property="og:title" content="Dog Park Finder — Find Dog Parks Near You">
-<meta property="og:description" content="Find dog parks in your city and get tips on what to look for, park etiquette, and how to have a great visit with your dog.">
+<meta property="og:description" content="Plan a dog-park search and check official access rules, off-leash boundaries and facilities. Preferences are not verified amenities or live park listings.">
 <meta property="og:image" content="https://petsinmycity.com/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@petsinmycity">
 <meta name="twitter:title" content="Dog Park Finder — Find Dog Parks Near You">
-<meta name="twitter:description" content="Find dog parks in your city and get tips on what to look for, park etiquette, and how to have a great visit with your dog.">
+<meta name="twitter:description" content="Plan a dog-park search and check official access rules, off-leash boundaries and facilities. Preferences are not verified amenities or live park listings.">
 <meta name="twitter:image" content="https://petsinmycity.com/assets/logo.png">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <meta name="theme-color" content="#F59E0B">
 <link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/script.js" defer></script>
-<script src="/assets/lucy.js" defer></script>
+<script src="/assets/script.js" defer=""></script>
+<script src="/assets/lucy.js" defer=""></script>
 <style>
 .tool-card{background:#fff;border:1px solid #f0e5ce;border-radius:14px;padding:28px;box-shadow:0 4px 20px rgba(146,64,14,0.06)}
 .tool-label{display:block;font-family:Nunito,sans-serif;font-weight:700;font-size:0.92rem;color:#1a1a1a;margin:14px 0 8px 0}
@@ -56,12 +54,12 @@
 <section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff">
   <div class="container">
     <nav style="font-family:Nunito,sans-serif;font-size:0.85rem;color:rgba(255,255,255,0.9);margin-bottom:16px">
-      <a href="/" style="color:#fff;text-decoration:none">Home</a> &rsaquo;
-      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> &rsaquo;
+      <a href="/" style="color:#fff;text-decoration:none">Home</a> ›
+      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> ›
       <span>Dog Park Finder</span>
     </nav>
     <h1 style="font-family:Nunito,sans-serif;font-weight:800;font-size:2.3rem;line-height:1.15;margin:0 0 12px 0;color:#fff">Dog Park Finder</h1>
-    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Find dog parks near you and get expert tips for a great visit.</p>
+    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Use your location and preferences to organize a park search. Confirm dog access, designated off-leash boundaries and current conditions with the park's official manager before going.</p>
   </div>
 </section>
 <section style="background:#fff;padding:48px 0">
@@ -84,37 +82,23 @@
         <label class="tool-check"><input type="checkbox" name="feat" value="lighting for evening visits"> Lighting for evening visits</label>
         <label class="tool-check"><input type="checkbox" name="feat" value="agility equipment"> Agility equipment</label>
       </div>
-      <button id="tool-submit" type="button" class="tool-submit" onclick="runDogPark()">Find Dog Parks &#128054;</button>
+      <button id="tool-submit" type="button" class="tool-submit" onclick="runDogPark()">Find Dog Parks 🐶</button>
     </div>
     <div id="tool-result" style="margin-top:24px"></div>
 
 <div style="margin-top:24px;background:#FFF8E7;border:1px solid #f0e5ce;border-radius:10px;padding:16px;font-family:Inter,sans-serif;font-size:0.92rem;color:#6b5a36;line-height:1.5">We partner with local city guides to help you find the best spots. Check our <a href="/#cities" style="color:#92400E;font-weight:700;text-decoration:none">city pages</a> for curated local recommendations.</div>
   </div>
 </section>
-<section style="background:#FFF8E7;padding:48px 0">
-  <div class="container">
-    <p style="font-family:Nunito,sans-serif;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:#92400E;text-align:center;margin-bottom:8px">How it works</p>
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;text-align:center;color:#1a1a1a;margin-bottom:32px">Three simple steps</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;max-width:900px;margin:0 auto">
-      <div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">1</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Enter your city or ZIP code.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">2</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Tell us about your dog and what matters.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">3</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Get tips, etiquette, and where to search.</p></div>
-    </div>
-  </div>
-</section>
+<section class="editorial-tool" style="padding: 48px 24px; background: rgb(255, 250, 243);"><div class="container" style="max-width: 880px;"><h2>Check the destination behind the suggestion</h2><p style="line-height: 1.75; margin: 18px 0px;">The tool generates search guidance from the place and preferences you enter. It does not maintain a live inventory of inspected parks, closures, water fountains or fenced areas. Selecting an amenity is a request, not proof that a suggested destination has it. Use the city guide and the park manager's own page to verify the details.</p><p style="line-height: 1.75; margin: 18px 0px;">Check whether the off-leash area is a specific enclosure, a signed section or subject to particular hours. Read the entry rules and judge whether the setting fits your dog's comfort around other animals. Keep another walking option in mind if the enclosure is crowded, closed or unsuitable when you arrive.</p><p class="editorial-citations"><a href="/states/">Official local contacts in the city directory</a> </p><small>Explanation written by PetsInMyCity; sources checked December 8, 2026. Tool results are generated on request and are not independently reviewed articles.</small></div></section>
 <section style="background:#fafafa;padding:48px 0">
   <div class="container">
     <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.5rem;text-align:center;color:#1a1a1a;margin-bottom:24px">Related pet tools</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:900px;margin:0 auto">
-      <a href="/tools/breed-matcher/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Breed Matcher &rarr;</a><a href="/tools/symptom-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Symptom Checker &rarr;</a><a href="/tools/name-generator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Name Generator &rarr;</a>
+      <a href="/tools/breed-matcher/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Breed Matcher →</a><a href="/tools/symptom-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Symptom Checker →</a><a href="/tools/name-generator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Name Generator →</a>
     </div>
   </div>
 </section>
-<section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff;text-align:center">
-  <div class="container">
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;color:#fff;margin:0 0 12px 0">Have more pet questions?</h2>
-    <p style="font-family:Inter,sans-serif;font-size:1rem;color:rgba(255,255,255,0.95);max-width:560px;margin:0 auto 22px">Ask Lucy AI &mdash; our 24/7 pet assistant for everything from health to training.</p>
-    <a href="/lucy/" style="display:inline-block;background:#fff;color:#92400E;font-family:Nunito,sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:10px;text-decoration:none">&#10024; Ask Lucy AI</a>
-  </div>
-</section>
+
 <div id="site-footer"></div>
 <script>
 function _el(id){return document.getElementById(id);}
@@ -136,12 +120,13 @@ function runDogPark(){
 }
 </script>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-YVNBXJBZZ3');
 </script>
-</body>
-</html>
+
+
+</body></html>

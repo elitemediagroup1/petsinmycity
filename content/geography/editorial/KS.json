@@ -1,0 +1,320 @@
+{
+  "Wichita": {
+    "intro": "In Wichita, a lost-pet search and an adoption visit start with different organizations on the same campus. Wichita Animal Services receives lost, stray and confiscated animals; Kansas Humane Society is the adoption partner next door. Use the city shelter’s lost-pet listing first when searching for your own animal.",
+    "sections": [
+      {
+        "heading": "Start with the city shelter for a missing pet",
+        "text": "Wichita Animal Services posts admitted animals through its linked lost-pet search and encourages owners to check in person. Kansas Humane Society also directs missing-pet reports to Wichita Animal Services or Sedgwick County Animal Control. Keep the location where the pet disappeared with the report so the city-versus-county route is clear.",
+        "sources": [
+          "https://www.wichita.gov/animalservices",
+          "https://kshumane.org/services/lost-and-found/"
+        ]
+      },
+      {
+        "heading": "Choose adoption and surrender channels deliberately",
+        "text": "The city identifies Kansas Humane Society as its shared-campus adoption partner. KHS’s intake information explains that lost or stray pets first go through Wichita Animal Services for reunion efforts. Do not treat a stray as an owner surrender or assume a general adoption listing replaces the city’s impound search.",
+        "sources": [
+          "https://www.wichita.gov/animalservices",
+          "https://kshumane.org/services/intake/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Wichita Animal Services and Kansas Humane Society interchangeable?",
+        "answer": "They share a campus but perform different roles. Start with city Animal Services for a missing or stray pet; use the Humane Society’s own process when arranging adoption.",
+        "sources": [
+          "https://www.wichita.gov/animalservices"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wichita.gov/animalservices",
+        "label": "Wichita — Start with the city shelter for a missing pet"
+      },
+      {
+        "url": "https://kshumane.org/services/lost-and-found/",
+        "label": "Wichita — Start with the city shelter for a missing pet"
+      },
+      {
+        "url": "https://kshumane.org/services/intake/",
+        "label": "Wichita — Choose adoption and surrender channels deliberately"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Olathe": {
+    "intro": "Olathe operates its own Animal Care & Control service and shelter on East Sunvale Drive. Its official page separates the animal-control dispatch contact from the shelter desk, and offers a lost-pet search and reporting route. For a loose animal, begin with the response contact; for an animal already housed, ask the shelter.",
+    "sections": [
+      {
+        "heading": "Use the lost-pet tools before an adoption search",
+        "text": "The city’s Animal Care & Control page links both a lost-pet search and registration of a lost or found animal. Check those channels promptly and retain the animal’s identifying details. The adoption list concerns animals available for new homes, so it is not a substitute for asking about a pet that may still be held for an owner.",
+        "sources": [
+          "https://www.olatheks.gov/government/animal-care-control"
+        ]
+      },
+      {
+        "heading": "Bring the correct question to the city service",
+        "text": "Olathe requires city licensing for dogs and cats six months and older and provides a licensing route on the same page. Owner surrender is subject to space, so arrange that conversation rather than arriving without confirmation. Ordinary nuisance wildlife has a separate policy that may refer residents to Kansas wildlife authorities.",
+        "sources": [
+          "https://www.olatheks.gov/government/animal-care-control",
+          "https://www.olatheks.gov/government/animal-care-control/nuisance-wildlife-policy"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I call the shelter to request an officer?",
+        "answer": "Olathe lists separate Animal Control and Animal Shelter contacts. Use the Animal Control contact for a field-response request and the shelter desk for an animal already housed or an adoption inquiry.",
+        "sources": [
+          "https://www.olatheks.gov/government/animal-care-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.olatheks.gov/government/animal-care-control",
+        "label": "Olathe — Use the lost-pet tools before an adoption search"
+      },
+      {
+        "url": "https://www.olatheks.gov/government/animal-care-control/nuisance-wildlife-policy",
+        "label": "Olathe — Bring the correct question to the city service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Topeka": {
+    "intro": "Helping Hands Humane Society receives stray and seized animals through its City of Topeka and Shawnee County arrangements. That shelter role is distinct from requesting an officer. When a pet goes missing, notify Animal Control and check with HHHS; when you find an injured animal after shelter hours, follow its location-specific service instructions.",
+    "sections": [
+      {
+        "heading": "Pair the lost report with a shelter inquiry",
+        "text": "HHHS’s services guidance asks owners to give Animal Control a description, the time and place the pet disappeared, and a callback number. The shelter may receive animals through several routes. Make the report and check the shelter’s records rather than relying only on a listing shared by neighbors.",
+        "sources": [
+          "https://www.hhhstopeka.org/about-us/services/"
+        ]
+      },
+      {
+        "heading": "Distinguish intake from immediate response",
+        "text": "HHHS describes its role as an open-admission shelter under city and county agreements for stray and seized animals. Its service guidance treats a sick or injured found animal differently depending on whether it is inside Topeka and whether the shelter is open. Check those current instructions and call before transporting; an adoption desk is not a promise of an officer dispatch.",
+        "sources": [
+          "https://www.hhhstopeka.org/about-hhhs/",
+          "https://www.hhhstopeka.org/about-us/services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an HHHS shelter inquiry also file an Animal Control report?",
+        "answer": "Do both steps when a pet is missing. HHHS directs owners to contact Animal Control with the pet’s description and last-seen details, while the shelter is a separate place to check for animals received.",
+        "sources": [
+          "https://www.hhhstopeka.org/about-us/services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hhhstopeka.org/about-us/services/",
+        "label": "Topeka — Pair the lost report with a shelter inquiry"
+      },
+      {
+        "url": "https://www.hhhstopeka.org/about-hhhs/",
+        "label": "Topeka — Distinguish intake from immediate response"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lawrence": {
+    "intro": "Lawrence Humane offers shelter and pet-support services, but its animal-control jurisdiction needs a careful read. Its own enforcement department serves unincorporated Douglas County; people inside Lawrence city limits are directed to city Animal Control. Use the find location to choose field response, even when the shelter is the same familiar regional organization.",
+    "sections": [
+      {
+        "heading": "City limits determine the field-service route",
+        "text": "Lawrence Humane’s Animal Services page explicitly distinguishes unincorporated Douglas County from Lawrence, Eudora and Baldwin City. Inside Lawrence, use the city’s Animal Control channel. Tell the receiving team where the animal is now and whether it can be safely contained; being a Douglas County resident does not automatically make the county enforcement service responsible.",
+        "sources": [
+          "https://lawrencehumane.org/animalservices/"
+        ]
+      },
+      {
+        "heading": "Ask the Pet Resource Center about keeping a pet",
+        "text": "The organization’s services include a Pet Resource Center for families in Douglas County and instructions for lost or found pets. If the problem is temporary hardship rather than a found animal, start with that support conversation. Ask which help is available and what information staff need before assuming a surrender appointment is the only route.",
+        "sources": [
+          "https://lawrencehumane.org/services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lawrence Humane’s animal-control team cover Lawrence city incidents?",
+        "answer": "Its published enforcement service covers unincorporated Douglas County and directs city-limit incidents to the city’s animal-control department. The location of the incident determines that distinction.",
+        "sources": [
+          "https://lawrencehumane.org/animalservices/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lawrencehumane.org/animalservices/",
+        "label": "Lawrence — City limits determine the field-service route"
+      },
+      {
+        "url": "https://lawrencehumane.org/services/",
+        "label": "Lawrence — Ask the Pet Resource Center about keeping a pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lenexa": {
+    "intro": "Lenexa’s Animals & Pets hub brings city licensing, lost-and-found reporting and wildlife guidance together. Dogs and cats six months and older need licensing within ten days of living in the city. A three-year rabies vaccination does not make the city license a three-year license: Lenexa says its licenses expire each December 31.",
+    "sections": [
+      {
+        "heading": "Put the city renewal on your calendar",
+        "text": "Lenexa’s licensing page says the license runs by calendar year regardless of when the animal first joined the household. Keep vaccination documentation and city renewal dates separate. Households wanting more than two dogs and/or two cats need to review the special-pet permit process rather than assuming an ordinary license approves a larger household.",
+        "sources": [
+          "https://www.lenexa.com/City-Services/Animals-and-Pets/Dog-and-Cat-Licenses"
+        ]
+      },
+      {
+        "heading": "Know the limits of wildlife response",
+        "text": "Lenexa’s wildlife guidance limits Animal Control response to particular situations, including sick or injured animals, an immediate public threat or an animal inside a home. A healthy wild animal outdoors is a different request from a stray dog. Use the wildlife page to explain the circumstances and find the relevant next step.",
+        "sources": [
+          "https://www.lenexa.com/City-Services/Animals-and-Pets/Wildlife"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a three-year rabies vaccine extend a Lenexa pet license?",
+        "answer": "No. Lenexa says pet licenses are annual and expire December 31 even when the rabies vaccine is valid for three years.",
+        "sources": [
+          "https://www.lenexa.com/City-Services/Animals-and-Pets/Dog-and-Cat-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lenexa.com/City-Services/Animals-and-Pets/Dog-and-Cat-Licenses",
+        "label": "Lenexa — Put the city renewal on your calendar"
+      },
+      {
+        "url": "https://www.lenexa.com/City-Services/Animals-and-Pets/Wildlife",
+        "label": "Lenexa — Know the limits of wildlife response"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Manhattan": {
+    "intro": "Manhattan’s T. Russell Reitz Animal Shelter is operated by Prairie Paws. The city identifies it as serving Manhattan and Riley County, while explicitly excluding Fort Riley and Junction City from that shelter service. For licensing, dogs and cats over six months need a city license and current rabies vaccination.",
+    "sections": [
+      {
+        "heading": "Use the shelter’s current operator",
+        "text": "City pages retain the T. Russell Reitz facility name while identifying Prairie Paws as the operator. Follow the city-linked Prairie Paws route for available animals, lost pets and appointments rather than assuming an older facility name identifies a separate organization. Give the actual found location when asking about intake from the wider area.",
+        "sources": [
+          "https://manhattanks.gov/3197/Adopt-a-Pet",
+          "https://manhattanks.gov/3189/Prairie-Paws-Animal-Shelter"
+        ]
+      },
+      {
+        "heading": "Prepare vaccination records for licensing",
+        "text": "The city’s licensing page directs owners to Prairie Paws and explains how to arrange a mailed application with vaccination verification. Keep that registration task separate from a shelter adoption inquiry. Residents outside the listed service area, particularly Fort Riley or Junction City, should confirm their own local process instead of using Manhattan’s shelter instructions by proximity alone.",
+        "sources": [
+          "https://www.manhattanks.gov/283/Pet-Licenses",
+          "https://manhattanks.gov/3197/Adopt-a-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Manhattan’s shelter serve Fort Riley and Junction City?",
+        "answer": "The city’s Adopt a Pet page explicitly says it does not provide services to Fort Riley or Junction City. Confirm the responsible local service before arranging intake from either place.",
+        "sources": [
+          "https://manhattanks.gov/3197/Adopt-a-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://manhattanks.gov/3197/Adopt-a-Pet",
+        "label": "Manhattan — Use the shelter’s current operator"
+      },
+      {
+        "url": "https://manhattanks.gov/3189/Prairie-Paws-Animal-Shelter",
+        "label": "Manhattan — Use the shelter’s current operator"
+      },
+      {
+        "url": "https://www.manhattanks.gov/283/Pet-Licenses",
+        "label": "Manhattan — Prepare vaccination records for licensing"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kansas City": {
+    "intro": "Kansas City, Kansas uses the KCK Police Department’s Animal Services, not Kansas City, Missouri’s service. KCK’s shelter is managed intake, so kennel capacity can affect when it can receive a found animal. Contact the Kansas agency with the animal’s location and condition before taking it across the metro.",
+    "sections": [
+      {
+        "heading": "Ask about intake before a trip",
+        "text": "KCK Animal Services says it may suggest temporary finder care, a stray waitlist or other local shelter contacts when kennels are full. Ask what arrangement is available and what support staff can provide. The existence of a city shelter does not guarantee immediate admission for every healthy stray.",
+        "sources": [
+          "https://www.kckpd.org/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Use the wildlife route separately",
+        "text": "KCK’s published service covers domestic-pet pickup and welfare cases but says it is not equipped for wildlife calls. It refers those concerns to Operation Wildlife. Explain what species is involved and avoid assuming a domestic-animal officer or an adoption organization can handle a wild animal safely.",
+        "sources": [
+          "https://www.kckpd.org/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is KCK Animal Services the same as KCMO Animal Services?",
+        "answer": "No. This page concerns Kansas City, Kansas and its Police Department service. Kansas City, Missouri has a different municipal animal-service system.",
+        "sources": [
+          "https://www.kckpd.org/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kckpd.org/Animal-Services",
+        "label": "Kansas City — Ask about intake before a trip"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Shawnee": {
+    "intro": "Shawnee directs stray-animal reports to its Police Department. Animals collected by community service officers go to Humane Society of Greater Kansas City on Parallel Parkway in Kansas City, Kansas. File the found-animal report even if you can temporarily care for the pet; an owner may be checking with Shawnee’s officers.",
+    "sections": [
+      {
+        "heading": "Report a find before assuming ownership",
+        "text": "The city asks people to notify Animal Control even when they wish to keep a found animal temporarily. That creates a local point of contact for an owner’s search. Give the found location and identifying details, and do not judge whether a pet has a family from the condition it is in after roaming.",
+        "sources": [
+          "https://www.cityofshawnee.org/430/Contact-Animal-Control"
+        ]
+      },
+      {
+        "heading": "Check the designated impound destination",
+        "text": "Shawnee identifies Humane Society of Greater Kansas City as the receiving shelter for animals picked up by community service officers. A nearby rescue or a Missouri shelter may be useful in a wider search, but it does not replace checking this named destination and the Shawnee police report.",
+        "sources": [
+          "https://www.cityofshawnee.org/430/Contact-Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I report a Shawnee found pet if I can care for it temporarily?",
+        "answer": "Yes. The city explicitly asks you to report the find so Animal Control can connect it with a possible owner inquiry.",
+        "sources": [
+          "https://www.cityofshawnee.org/430/Contact-Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofshawnee.org/430/Contact-Animal-Control",
+        "label": "Shawnee — Report a find before assuming ownership"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

@@ -1,28 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pet Calorie Calculator &mdash; How Much Should I Feed My Pet? | PetsInMyCity</title>
-<meta name="description" content="Calculate exactly how many calories your dog or cat needs daily. Free pet calorie calculator based on weight, age, and activity level.">
+<title>Pet Calorie Calculator — How Much Should I Feed My Pet? | PetsInMyCity</title>
+<meta name="description" content="Explore an educational calorie estimate for a dog or cat and learn what information a veterinarian needs to tailor a feeding plan.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://petsinmycity.com/tools/calorie-calculator/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PetsInMyCity">
 <meta property="og:url" content="https://petsinmycity.com/tools/calorie-calculator/">
 <meta property="og:title" content="Pet Calorie Calculator — How Much Should I Feed My Pet?">
-<meta property="og:description" content="Calculate exactly how many calories your dog or cat needs daily. Free pet calorie calculator based on weight, age, and activity level.">
+<meta property="og:description" content="Explore an educational calorie estimate for a dog or cat and learn what information a veterinarian needs to tailor a feeding plan.">
 <meta property="og:image" content="https://petsinmycity.com/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@petsinmycity">
 <meta name="twitter:title" content="Pet Calorie Calculator — How Much Should I Feed My Pet?">
-<meta name="twitter:description" content="Calculate exactly how many calories your dog or cat needs daily. Free pet calorie calculator based on weight, age, and activity level.">
+<meta name="twitter:description" content="Explore an educational calorie estimate for a dog or cat and learn what information a veterinarian needs to tailor a feeding plan.">
 <meta name="twitter:image" content="https://petsinmycity.com/assets/logo.png">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <meta name="theme-color" content="#F59E0B">
 <link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/script.js" defer></script>
-<script src="/assets/lucy.js" defer></script>
+<script src="/assets/script.js" defer=""></script>
+<script src="/assets/lucy.js" defer=""></script>
 <script src="/assets/safe-markdown.js"></script>
 <script src="/assets/pet-tools-client.js"></script>
 <style>
@@ -67,12 +65,12 @@
 <section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff">
   <div class="container">
     <nav style="font-family:Nunito,sans-serif;font-size:0.85rem;color:rgba(255,255,255,0.9);margin-bottom:16px">
-      <a href="/" style="color:#fff;text-decoration:none">Home</a> &rsaquo;
-      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> &rsaquo;
+      <a href="/" style="color:#fff;text-decoration:none">Home</a> ›
+      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> ›
       <span>Pet Calorie Calculator</span>
     </nav>
     <h1 style="font-family:Nunito,sans-serif;font-weight:800;font-size:2.3rem;line-height:1.15;margin:0 0 12px 0;color:#fff">Pet Calorie Calculator</h1>
-    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Find out exactly how much to feed your dog or cat based on their size, age, and activity level.</p>
+    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Explore a starting calorie estimate for discussion with your veterinarian. Feeding needs vary with health, life stage and body condition; this tool cannot prescribe a diet or establish an exact daily allowance.</p>
   </div>
 </section>
 
@@ -81,11 +79,11 @@
     <div class="tool-card">
       <label class="tool-label">Pet type</label>
       <div class="tool-toggle-group">
-        <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'dog')">&#128054; Dog</button>
-        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">&#128049; Cat</button>
+        <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'dog')">🐶 Dog</button>
+        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">🐱 Cat</button>
       </div>
       <label class="tool-label" for="pet-name">Pet name</label>
-      <input id="pet-name" class="tool-input" type="text" placeholder="Your pet&rsquo;s name">
+      <input id="pet-name" class="tool-input" type="text" placeholder="Your pet’s name">
       <label class="tool-label" for="pet-weight">Weight</label>
       <div style="display:flex;gap:8px">
         <input id="pet-weight" class="tool-input" type="number" min="0" step="0.1" placeholder="e.g. 45" style="flex:1">
@@ -106,7 +104,7 @@
       <select id="activity" class="tool-select">
         <option value="sedentary">Sedentary (little exercise)</option>
         <option value="lightly_active">Lightly active (1 walk/day)</option>
-        <option value="moderately_active" selected>Moderately active (2 walks/day)</option>
+        <option value="moderately_active" selected="">Moderately active (2 walks/day)</option>
         <option value="very_active">Very active (runs, plays often)</option>
         <option value="working">Working dog (herding, hunting)</option>
       </select>
@@ -118,10 +116,10 @@
       <label class="tool-label" for="body">Body condition</label>
       <select id="body" class="tool-select">
         <option value="underweight">Underweight (need to gain)</option>
-        <option value="ideal" selected>Ideal weight</option>
+        <option value="ideal" selected="">Ideal weight</option>
         <option value="overweight">Overweight (need to lose)</option>
       </select>
-      <button id="tool-submit" type="button" class="tool-submit" onclick="runCalorie()">Calculate Calories &#128200;</button>
+      <button id="tool-submit" type="button" class="tool-submit" onclick="runCalorie()">Calculate Calories 📈</button>
     </div>
     <div id="tool-result" style="margin-top:24px"></div>
 
@@ -129,32 +127,18 @@
   </div>
 </section>
 
-<section style="background:#FFF8E7;padding:48px 0">
-  <div class="container">
-    <p style="font-family:Nunito,sans-serif;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:#92400E;text-align:center;margin-bottom:8px">How it works</p>
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;text-align:center;color:#1a1a1a;margin-bottom:32px">Three simple steps</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;max-width:900px;margin:0 auto">
-      <div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">1</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Enter your pet’s details &mdash; weight, age, and name.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">2</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Select activity level and body condition.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">3</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Get a personalized daily feeding plan in seconds.</p></div>
-    </div>
-  </div>
-</section>
+<section class="editorial-tool" style="padding: 48px 24px; background: rgb(255, 250, 243);"><div class="container" style="max-width: 880px;"><h2>An estimate needs an individual feeding plan</h2><p style="line-height: 1.75; margin: 18px 0px;">This tool sends your entries to an AI-assisted service for an educational response. It is not a clinically validated nutrition assessment. A number generated from weight, age and activity cannot account for every health condition, growth stage, pregnancy or therapeutic diet. AAHA's nutrition guidance treats calculated energy needs as a starting point that requires assessment and follow-up.</p><p style="line-height: 1.75; margin: 18px 0px;">Check the food's calorie density and include treats when discussing portions with your veterinarian. Do not begin a weight-loss diet or restrict a growing or ill animal's food from this result alone. Bring the food label, current portions, weight history and any change in appetite to the conversation so the plan can be adjusted safely.</p><p class="editorial-citations"><a href="https://www.aaha.org/resources/2021-aaha-nutrition-and-weight-management-guidelines/weight-reduction-in-the-obese-pet/">AAHA: assessment and follow-up for weight management</a> </p><small>Explanation written by PetsInMyCity; sources checked December 8, 2026. Tool results are generated on request and are not independently reviewed articles.</small></div></section>
 
 <section style="background:#fafafa;padding:48px 0">
   <div class="container">
     <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.5rem;text-align:center;color:#1a1a1a;margin-bottom:24px">Related pet tools</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:900px;margin:0 auto">
-      <a href="/tools/food-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Food Safety Checker &rarr;</a><a href="/tools/grooming-calculator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Grooming Cost Calculator &rarr;</a><a href="/tools/vet-cost-estimator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Vet Cost Estimator &rarr;</a>
+      <a href="/tools/food-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Food Safety Checker →</a><a href="/tools/grooming-calculator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Grooming Cost Calculator →</a><a href="/tools/vet-cost-estimator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Vet Cost Estimator →</a>
     </div>
   </div>
 </section>
 
-<section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff;text-align:center">
-  <div class="container">
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;color:#fff;margin:0 0 12px 0">Have more pet questions?</h2>
-    <p style="font-family:Inter,sans-serif;font-size:1rem;color:rgba(255,255,255,0.95);max-width:560px;margin:0 auto 22px">Ask Lucy AI &mdash; our 24/7 pet assistant for everything from health to training.</p>
-    <a href="/lucy/" style="display:inline-block;background:#fff;color:#92400E;font-family:Nunito,sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:10px;text-decoration:none">&#10024; Ask Lucy AI</a>
-  </div>
-</section>
+
 
 <div id="site-footer"></div>
 
@@ -190,12 +174,13 @@ function runCalorie(){
 </script>
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-YVNBXJBZZ3');
 </script>
-</body>
-</html>
+
+
+</body></html>

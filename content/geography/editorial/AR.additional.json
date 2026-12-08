@@ -1,0 +1,41 @@
+{
+  "Fort Smith": {
+    "intro": "Fort Smith\u2019s field animal-service requests and Animal Haven\u2019s lost-pet search have different entry points. The shelter operator directs service requests to Fort Smith Police, while owners looking for a pet can contact or visit Animal Haven on Black Bear Trail. Use the purpose of the request to choose the route.",
+    "sections": [
+      {
+        "heading": "Ask police for a field-service request",
+        "text": "Fort Smith Animal Haven\u2019s service page directs field requests to the police department and lists matters such as loose animals, bites and animal-welfare concerns. Give the incident location and circumstances; asking about an adoption is not the same as requesting an officer response.",
+        "sources": [
+          "https://fsmah.org/services/"
+        ]
+      },
+      {
+        "heading": "Search the shelter during the reunion stage",
+        "text": "Animal Haven\u2019s lost-pet page encourages owners to contact staff and check the animals in person. It distinguishes the lost-or-stray holding stage from later adoption and foster arrangements. Confirm the animal\u2019s record and status promptly rather than assuming every animal visible online is already available to a new owner.",
+        "sources": [
+          "https://fsmah.org/lost-a-pet/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I contact only the adoption desk to request help with a loose animal in Fort Smith?",
+        "answer": "The operator\u2019s service instructions direct field-service requests to Fort Smith Police. Use Animal Haven\u2019s lost-pet route when checking for an animal already received.",
+        "sources": [
+          "https://fsmah.org/services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://fsmah.org/services/",
+        "label": "fsmah.org \u2014 services"
+      },
+      {
+        "url": "https://fsmah.org/lost-a-pet/",
+        "label": "fsmah.org \u2014 lost a pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

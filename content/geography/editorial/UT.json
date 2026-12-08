@@ -1,0 +1,710 @@
+{
+  "Salt Lake City": {
+    "intro": "Salt Lake City is served by Salt Lake County Animal Services, but that county agency does not cover every city in the valley. For walks, the city also distinguishes full-time off-leash areas from time-limited dog parks. Check both the service-area list and the particular park’s signs before assuming a regional pet resource applies everywhere.",
+    "sections": [
+      {
+        "heading": "Use the county service for city animal matters",
+        "text": "Salt Lake County’s current service list explicitly includes Salt Lake City and identifies dispatch for routine complaints and animal emergencies. Give the incident location when calling so staff can confirm the request belongs in its area. The county name alone does not establish responsibility for every neighboring municipality.",
+        "sources": [
+          "https://www.saltlakecounty.gov/animal-services/"
+        ]
+      },
+      {
+        "heading": "Check the off-leash timetable",
+        "text": "Salt Lake City Public Lands identifies time-limited dog parks as a separate category. A place that permits off-leash play during designated hours may require a leash at other times. Read the current site-specific instructions and keep a leash ready for arrival, departure and any adjoining ordinary park paths.",
+        "sources": [
+          "https://www.slc.gov/parks/salt-lake-city-off-leash-dog-areas/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does “dog park” always mean off leash at any hour in Salt Lake City?",
+        "answer": "No. Public Lands lists time-limited dog parks separately. Check the designated hours and posted rules for the park you plan to visit.",
+        "sources": [
+          "https://www.slc.gov/parks/salt-lake-city-off-leash-dog-areas/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.saltlakecounty.gov/animal-services/",
+        "label": "Salt Lake City — Use the county service for city animal matters"
+      },
+      {
+        "url": "https://www.slc.gov/parks/salt-lake-city-off-leash-dog-areas/",
+        "label": "Salt Lake City — Check the off-leash timetable"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "West Valley City": {
+    "intro": "West Valley City Animal Services has separate licensing, return-to-owner, community-cat and adoption contacts. Its return-to-owner process can begin online, but staff ask people to call to arrange pickup. Use the found-animal search and an in-person shelter check when a pet disappears rather than limiting the search to adoptable pets.",
+    "sections": [
+      {
+        "heading": "Arrange the reclaim visit",
+        "text": "The city offers a return-to-owner form and asks callers to coordinate pickup. Have photographs, tag or chip details and ownership records ready when discussing a possible match. Completing a form is not the same as confirming the animal’s identity or arranging release.",
+        "sources": [
+          "https://www.wvc-ut.gov/government/department_list/animal_services/"
+        ]
+      },
+      {
+        "heading": "Treat community cats as a separate program",
+        "text": "The city’s community-cat guidance describes a trap-neuter-return pathway and distinguishes it from ordinary stray intake. Contact the program before trapping or transporting a free-roaming cat. A healthy community cat, an identified missing pet and an injured animal can require different decisions.",
+        "sources": [
+          "https://www.wvc-ut.gov/government/department_list/animal_services/community_feral_stray_cat_program.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I collect a West Valley City pet just by submitting the return-to-owner form?",
+        "answer": "The city asks people to call to make pickup arrangements as well. Coordinate identification and release with staff.",
+        "sources": [
+          "https://www.wvc-ut.gov/government/department_list/animal_services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wvc-ut.gov/government/department_list/animal_services/",
+        "label": "West Valley City — Arrange the reclaim visit"
+      },
+      {
+        "url": "https://www.wvc-ut.gov/government/department_list/animal_services/community_feral_stray_cat_program.php",
+        "label": "West Valley City — Treat community cats as a separate program"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "West Jordan": {
+    "intro": "West Jordan runs its own city animal shelter and participates in a narrowly defined urban-wildlife assistance program. That program is for skunks and raccoons only; the city says other animals and roadkill are not included. Identify the species and request before assuming an animal-shelter or wildlife-removal service can handle it.",
+    "sections": [
+      {
+        "heading": "Start with the city-owned shelter",
+        "text": "West Jordan’s Animal Services page identifies its shelter as city-owned and operated. Use that local starting point for a missing-pet inquiry or city service question rather than assuming Salt Lake County’s agency covers every valley city. Provide the actual incident address when asking for field assistance.",
+        "sources": [
+          "https://www.westjordan.utah.gov/animal-services/"
+        ]
+      },
+      {
+        "heading": "Read the urban-wildlife limits",
+        "text": "The city’s assistance instructions concern skunks and raccoons and describe a specific trap and collection process. Ask for current instructions before beginning; do not apply that procedure to other wildlife or a domestic animal. A routine wildlife encounter and an animal creating an immediate threat need different reporting decisions.",
+        "sources": [
+          "https://www.westjordan.utah.gov/animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does West Jordan’s urban-wildlife program collect every kind of animal?",
+        "answer": "No. The city explicitly limits that program to skunks and raccoons and excludes other animals and roadkill.",
+        "sources": [
+          "https://www.westjordan.utah.gov/animal-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.westjordan.utah.gov/animal-services/",
+        "label": "West Jordan — Start with the city-owned shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Provo": {
+    "intro": "Provo requires licensing for dogs, cats and chickens and partners with South Utah Valley Animal Shelter for shelter-related services and clinic opportunities. Its online animal-control contact is intended for information, follow-up and non-urgent reports. Keep that distinction in mind when an animal needs an immediate field response.",
+    "sections": [
+      {
+        "heading": "Use the Provo licensing and partner route",
+        "text": "The city’s Animal Control page explicitly includes cats and chickens as well as dogs in licensing. It identifies South Utah Valley Animal Shelter as a partner for vaccination, licensing and microchip events. Confirm the current event requirements and local registration process rather than assuming a North Utah Valley shelter serves the same municipalities.",
+        "sources": [
+          "https://www.provo.gov/790/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Do not send an urgent request only as online information",
+        "text": "Provo labels its online service for information requests, follow-up and non-urgent reporting. Use the page’s direct response contacts when the concern is happening now. Include the precise location and animal description so staff can distinguish a city incident from a surrounding county or neighboring-city matter.",
+        "sources": [
+          "https://www.provo.gov/790/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Provo pet licensing limited to dogs?",
+        "answer": "No. The city’s Animal Control page specifically says dogs, cats and chickens must be licensed. Check the process for the animal you keep.",
+        "sources": [
+          "https://www.provo.gov/790/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.provo.gov/790/Animal-Control",
+        "label": "Provo — Use the Provo licensing and partner route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. George": {
+    "intro": "St. George, Utah operates its own city animal shelter as part of the Police Department. Animal Service Officers respond in the community, while shelter technicians care for housed animals. When adopting, ask about the participating-veterinarian examination included with the shelter’s process and the time allowed to use it.",
+    "sections": [
+      {
+        "heading": "Match the request to officers or shelter staff",
+        "text": "The city describes separate field and shelter roles within the same Police Department service. Give the incident location when asking for an officer, and identify the animal when checking a shelter listing. A general adoption inquiry is not automatically a request for a response elsewhere in the city.",
+        "sources": [
+          "https://www.sgcityutah.gov/departments/police_department/animal_services___shelter.php"
+        ]
+      },
+      {
+        "heading": "Plan the post-adoption examination",
+        "text": "The shelter page describes an examination at participating local veterinarians within five working days of adoption. Ask staff which practices participate and obtain the individual animal’s records and instructions. Confirm the current arrangement before booking; a general adoption benefit does not replace a confirmed appointment.",
+        "sources": [
+          "https://www.sgcityutah.gov/departments/police_department/animal_services___shelter.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is St. George’s shelter a separate private rescue?",
+        "answer": "The city identifies it as city-owned and operated, with employees in the St. George Police Department. Contact that municipal service for its shelter and field processes.",
+        "sources": [
+          "https://www.sgcityutah.gov/departments/police_department/animal_services___shelter.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sgcityutah.gov/departments/police_department/animal_services___shelter.php",
+        "label": "St. George — Match the request to officers or shelter staff"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lehi": {
+    "intro": "Lehi dog licensing runs through the North Utah Valley Animal Shelter, with online applications and tags mailed to owners. Dogs four months and older require a license, and the license cannot extend beyond the rabies vaccination expiration. Prepare the actual certificate before choosing a license term.",
+    "sections": [
+      {
+        "heading": "Use the city-linked shelter licensing route",
+        "text": "Lehi’s Animal Control Services page points to the shelter’s online process and an in-person shelter option in Lindon. Keep the current veterinary rabies certificate ready. A mailed tag may arrive after an online transaction, so retain the confirmation and ask about processing if you need proof while waiting.",
+        "sources": [
+          "https://www.lehi-ut.gov/departments/lehi-police/animal-control-services/"
+        ]
+      },
+      {
+        "heading": "Check the household limit separately",
+        "text": "The city page describes ordinary limits for adult dogs and cats, with exceptions governed by city code. Buying another license does not by itself establish permission for a larger household. Ask Lehi Animal Control about the specific situation before adding animals or relying on a neighboring town’s rules.",
+        "sources": [
+          "https://www.lehi-ut.gov/departments/lehi-police/animal-control-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a Lehi dog license outlast its rabies vaccination?",
+        "answer": "Lehi’s published guidance says the animal-license term cannot be longer than the rabies vaccination expiration date. Use the certificate to choose the valid term.",
+        "sources": [
+          "https://www.lehi-ut.gov/departments/lehi-police/animal-control-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lehi-ut.gov/departments/lehi-police/animal-control-services/",
+        "label": "Lehi — Use the city-linked shelter licensing route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Orem": {
+    "intro": "Orem’s Animal Control service operates through the Police Department and directs non-emergency complaints through dispatch. For off-leash exercise, the city identifies the dog-park area at Timpanogos Park as its designated option. Ordinary city parks do not become off-leash spaces simply because a dog is well behaved.",
+    "sections": [
+      {
+        "heading": "Use dispatch for a complaint",
+        "text": "Orem asks callers to file animal complaints through non-emergency dispatch and says an Animal Control or Police officer will investigate. The city specifically notes that the exact address of a problem dog helps. Keep a concrete location and description with the report rather than sending only a broad neighborhood name.",
+        "sources": [
+          "https://orem.gov/animal-control/"
+        ]
+      },
+      {
+        "heading": "Choose the designated dog-park area",
+        "text": "Orem’s guidance says dogs must be leashed in most city parks and identifies the Timpanogos Park dog area for running free. Keep the leash for adjoining routes and entrances, and read the site’s posted rules. Check the actual park section rather than assuming the whole property follows the dog-area rules.",
+        "sources": [
+          "https://orem.gov/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I let my dog off leash in any Orem park?",
+        "answer": "The city’s Animal Control guidance identifies the dog-park area at Timpanogos Park as the designated option and says dogs must be leashed in most other parks.",
+        "sources": [
+          "https://orem.gov/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://orem.gov/animal-control/",
+        "label": "Orem — Use dispatch for a complaint"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sandy": {
+    "intro": "Sandy maintains its own municipal animal-service and licensing process. Its pet-permit guidance distinguishes a standard household from a qualifying Dog Hobby permit, which is the stated exception to the ordinary adult-dog limit. Check that process before assuming several ordinary licenses authorize a larger group of dogs at home.",
+    "sections": [
+      {
+        "heading": "Ask about permits before adding dogs",
+        "text": "Sandy’s License & Permits page describes the Dog Hobby permit and its qualifying-property requirement. Talk to Animal Services about eligibility before acquiring additional adult dogs. A license records an individual pet; it does not automatically replace a permit that governs how many animals may be kept at the property.",
+        "sources": [
+          "https://sandy.utah.gov/license-permits"
+        ]
+      },
+      {
+        "heading": "Use Sandy’s city service",
+        "text": "The city’s Animal Services hub is the local starting point for shelter and animal-service questions. Give the exact incident address when asking for field help, and identify the animal when checking shelter records. A regional lost-pet platform can broaden the search but does not establish which municipal agency is responsible.",
+        "sources": [
+          "https://sandy.utah.gov/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an ordinary Sandy dog license allow a hobby-sized household?",
+        "answer": "Sandy describes a separate Dog Hobby permit for qualifying property as its exception to the ordinary adult-dog limit. Ask Animal Services about that permit rather than relying on individual licenses alone.",
+        "sources": [
+          "https://sandy.utah.gov/license-permits"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sandy.utah.gov/license-permits",
+        "label": "Sandy — Ask about permits before adding dogs"
+      },
+      {
+        "url": "https://sandy.utah.gov/animal-services",
+        "label": "Sandy — Use Sandy’s city service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Ogden": {
+    "intro": "Ogden maintains city Animal Control officers and distinguishes domestic-pet complaints from wildlife concerns. Its walking guidance requires leashes in public places, with the fenced designated dog-park area as the exception. A dog being on a quiet walkway or in a large park does not make the ordinary leash rule disappear.",
+    "sections": [
+      {
+        "heading": "Keep the leash outside the designated enclosure",
+        "text": "Ogden’s Animal Control page lists parks, walkways, playgrounds, streets and common areas in its public leash guidance. Use the fenced dog-park area for off-leash play and keep the leash for travel to and from it. Check posted requirements before entering the enclosure with your dog.",
+        "sources": [
+          "https://www.ogdencity.gov/290/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Route wildlife questions by species",
+        "text": "The city directs issues with wild animals such as deer and rattlesnakes to Utah wildlife authorities, while nuisance skunk or raccoon problems may require a commercial pest-control service. Describe the species and situation before assuming a domestic-animal officer will remove it. Do not attempt an unsafe capture while seeking advice.",
+        "sources": [
+          "https://www.ogdencity.gov/290/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Ogden animal-control officers the removal service for every wild animal?",
+        "answer": "No. The city distinguishes domestic-pet enforcement from wildlife-authority and commercial pest-control routes. Use its species-specific guidance for the concern you have.",
+        "sources": [
+          "https://www.ogdencity.gov/290/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ogdencity.gov/290/Animal-Control",
+        "label": "Ogden — Keep the leash outside the designated enclosure"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "South Jordan": {
+    "intro": "South Jordan’s pet-license process requires more than payment: the city’s licensing page directs supporting documents to Animal Services by email. It also states a household limit of two cats and two dogs. Confirm the documentation and property situation before assuming that a completed payment alone licenses every animal at home.",
+    "sections": [
+      {
+        "heading": "Send the supporting records",
+        "text": "The city’s Licensing & Other Fees page identifies the email route for documents. Keep vaccination and other requested records ready and ask staff to confirm the application is complete. A payment confirmation and an accepted license application are different records, particularly if paperwork has not reached the service.",
+        "sources": [
+          "https://sjc.utah.gov/265/Licensing-Other-Fees"
+        ]
+      },
+      {
+        "heading": "Use South Jordan’s own shelter information",
+        "text": "South Jordan’s Animal Services hub links its local service and shelter resources. Use that city starting point for a lost-pet check or adoption inquiry rather than assuming West Jordan’s shelter serves the same community. Similar names do not establish the same animal-control jurisdiction.",
+        "sources": [
+          "https://www.sjc.utah.gov/250/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does paying South Jordan’s license fee finish the process without records?",
+        "answer": "The city’s licensing page directs required supporting documents to Animal Services by email. Confirm staff have the paperwork and that the application is complete.",
+        "sources": [
+          "https://sjc.utah.gov/265/Licensing-Other-Fees"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sjc.utah.gov/265/Licensing-Other-Fees",
+        "label": "South Jordan — Send the supporting records"
+      },
+      {
+        "url": "https://www.sjc.utah.gov/250/Animal-Services",
+        "label": "South Jordan — Use South Jordan’s own shelter information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Layton": {
+    "intro": "Animal Care of Davis County explicitly includes Layton in its field-service area. Its licensing guidance covers cats as well as dogs over four months that reside in the county beyond the stated temporary-stay period. Use the county service’s online, mail or in-person route and keep the relevant pet records ready.",
+    "sections": [
+      {
+        "heading": "License cats as well as dogs",
+        "text": "The county field-service FAQ separately confirms dog and cat licensing requirements. Do not assume a cat is outside the system because it does not go on walks. Ask staff about any applicable exception and use the current county process rather than a neighboring county’s application.",
+        "sources": [
+          "https://www.daviscountyutah.gov/animalcare/field-services/animal-control"
+        ]
+      },
+      {
+        "heading": "Give evidence with a welfare report",
+        "text": "Animal Care says photographs, video and documentation can help officers assess suspected cruelty or neglect. Report the actual location and observable conditions through its contact route. Gather information only from a safe, lawful position and distinguish a current welfare concern from an ordinary licensing question.",
+        "sources": [
+          "https://www.daviscountyutah.gov/animalcare/field-services/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Davis County Animal Care cover Layton field calls?",
+        "answer": "Yes. Its current field-services page explicitly lists Layton among the cities it serves. Give the incident address so staff can route the request.",
+        "sources": [
+          "https://www.daviscountyutah.gov/animalcare/field-services/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.daviscountyutah.gov/animalcare/field-services/animal-control",
+        "label": "Layton — License cats as well as dogs"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Eagle Mountain": {
+    "intro": "Eagle Mountain offers two dog-license purchase routes: the North Utah Valley Animal Shelter’s online service and the Utility Billing office at City Hall. That city-office option can save a separate trip to the shelter for a routine registration task. Check the current documentation and select Eagle Mountain in the licensing process.",
+    "sections": [
+      {
+        "heading": "Choose the city-office or online route",
+        "text": "The city FAQ identifies Utility Billing at City Hall as an in-person dog-license location and links the regional shelter for online purchase. Ask what records are needed before visiting. Paying a utility bill and applying for a pet license are different transactions even though the same office can assist with both.",
+        "sources": [
+          "https://eaglemountain.gov/faq/"
+        ]
+      },
+      {
+        "heading": "Keep a lost-pet inquiry separate",
+        "text": "A license purchase updates the pet’s registration; it does not by itself file a missing-animal report. If the pet is lost, tell the city service or shelter explicitly and provide a photo and last-seen location. Use the city-linked North Utah Valley shelter route rather than a similarly named South Utah Valley resource.",
+        "sources": [
+          "https://eaglemountain.gov/faq/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I buy an Eagle Mountain dog license at City Hall?",
+        "answer": "Yes. The city FAQ identifies the Utility Billing office as an in-person option, alongside online licensing through North Utah Valley Animal Shelter.",
+        "sources": [
+          "https://eaglemountain.gov/faq/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://eaglemountain.gov/faq/",
+        "label": "Eagle Mountain — Choose the city-office or online route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Millcreek": {
+    "intro": "Millcreek is included in Salt Lake County Animal Services’ current coverage and licensing list. The agency serves several cities, but local animal ordinances remain community-specific. Use the county’s Millcreek links when asking about permits or animals kept on a property rather than applying Salt Lake City’s rules to a Millcreek address.",
+    "sections": [
+      {
+        "heading": "Use the county’s Millcreek licensing selection",
+        "text": "The county licensing page explicitly lists Millcreek among its served cities. Follow the official online service and confirm the address attached to the pet. A private microchip profile and a local license are separate records, so update both sets of contact details after a move.",
+        "sources": [
+          "https://www.saltlakecounty.gov/animal-services/licensing/"
+        ]
+      },
+      {
+        "heading": "Check Millcreek rules for permits",
+        "text": "The county’s laws collection links individual community ordinances, and its permits page identifies the cities it serves. Use the Millcreek-specific rules for a household-animal or special-permit question. Sharing a field agency does not mean every city has identical limits or property requirements.",
+        "sources": [
+          "https://prod.saltlakecounty.gov/animal-services/laws/",
+          "https://www.saltlakecounty.gov/animal-services/permits/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the same county agency mean Millcreek and Salt Lake City have identical animal rules?",
+        "answer": "No. The county directs readers to community-specific ordinances. Use the Millcreek entry for a Millcreek property or permit question.",
+        "sources": [
+          "https://prod.saltlakecounty.gov/animal-services/laws/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.saltlakecounty.gov/animal-services/licensing/",
+        "label": "Millcreek — Use the county’s Millcreek licensing selection"
+      },
+      {
+        "url": "https://prod.saltlakecounty.gov/animal-services/laws/",
+        "label": "Millcreek — Check Millcreek rules for permits"
+      },
+      {
+        "url": "https://www.saltlakecounty.gov/animal-services/permits/",
+        "label": "Millcreek — Check Millcreek rules for permits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Herriman": {
+    "intro": "Herriman operates its own Animal Services unit with pet licensing, a lost-or-nuisance reporting route and a separate non-emergency dispatch contact. Its current hub includes live-trap loans and community support as well as shelter services. Start with that city page rather than relying on older regional shelter lists that may reflect previous service arrangements.",
+    "sections": [
+      {
+        "heading": "Choose a report or a direct response",
+        "text": "Herriman links a Report Lost or Nuisance Animal form and publishes both an office contact and dispatch information. Describe whether you are checking an already-received pet, reporting a recurring disturbance or requesting response to a live incident. A submitted licensing application does not serve those reporting purposes.",
+        "sources": [
+          "https://www.herriman.gov/animal-services"
+        ]
+      },
+      {
+        "heading": "Ask before using a trap or arranging intake",
+        "text": "The city lists live-trap loans among its services. Contact staff about suitability, safe use and the plan for any animal caught before beginning. Also ask for current arrangements when a found pet needs shelter; do not assume a private rescue or an older county-directory entry is the city’s receiving location.",
+        "sources": [
+          "https://www.herriman.gov/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I use an old county shelter list for Herriman service?",
+        "answer": "Start with Herriman’s current city Animal Services page. It publishes its own licensing, reporting and dispatch routes, which should take priority over an older regional directory.",
+        "sources": [
+          "https://www.herriman.gov/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.herriman.gov/animal-services",
+        "label": "Herriman — Choose a report or a direct response"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Saratoga Springs": {
+    "intro": "Saratoga Springs offers dog registration online through North Utah Valley Animal Shelter or in person at city offices. The city says the local-office option uses the same shelter pricing and requires current rabies documentation plus spay or neuter information where applicable. Choose the route that fits your access, with the paperwork ready.",
+    "sections": [
+      {
+        "heading": "Prepare the registration evidence",
+        "text": "The city’s Animal Control information asks for current rabies documentation and altered-status records. Have those ready before visiting city offices or starting the shelter’s online application. A tag or a remembered vaccination date may not provide the documentation staff need to complete a license.",
+        "sources": [
+          "https://saratogasprings-ut.gov/272/Parking-Enforcement-Animal-Control"
+        ]
+      },
+      {
+        "heading": "Use city offices as an access option",
+        "text": "Saratoga Springs explicitly provides in-person licensing at city offices for people unable to use the online process. That is a registration service, not a substitute for arranging shelter intake or filing an animal complaint. Tell staff which task you need so the request reaches the right service.",
+        "sources": [
+          "https://saratogasprings-ut.gov/272/Parking-Enforcement-Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I have to travel to the shelter to register a Saratoga Springs dog?",
+        "answer": "No. The city offers online shelter registration and an in-person option at city offices. Bring the required rabies and altered-status documentation for the local-office route.",
+        "sources": [
+          "https://saratogasprings-ut.gov/272/Parking-Enforcement-Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://saratogasprings-ut.gov/272/Parking-Enforcement-Animal-Control",
+        "label": "Saratoga Springs — Prepare the registration evidence"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Taylorsville": {
+    "intro": "Taylorsville’s official animal-services page directs residents to the Taylorsville–West Valley City service and offers licensing at Taylorsville City Hall, West Valley Animal Shelter or West Valley City Hall. Online payment still needs the required vaccination and altered-status records. Select the correct license before submitting: the city warns that wrong-license purchases are not refunded.",
+    "sections": [
+      {
+        "heading": "Complete the paperwork as well as payment",
+        "text": "Taylorsville asks applicants to attach or mail the recent rabies certificate and, if applicable, sterilization proof. Its page warns that missing paperwork can cause an application to expire. Retain the submission confirmation and check that staff have the required documents rather than assuming payment alone completes registration.",
+        "sources": [
+          "https://www.taylorsvilleut.gov/services/animal-services"
+        ]
+      },
+      {
+        "heading": "Use the shared shelter’s lost-pet process",
+        "text": "The city links its West Valley partner, whose lost-pet guidance recommends checking animals in person because online descriptions may differ from an owner’s. Check the named service while reporting the loss rather than relying solely on a regional social-media post or a nearby private rescue.",
+        "sources": [
+          "https://www.taylorsvilleut.gov/services/animal-services",
+          "https://www.wvc-ut.gov/government/department_list/animal_services/lost_found/index.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a Taylorsville license payment proceed without the vaccination certificate?",
+        "answer": "The city requires the supporting records and warns that paperwork not received within its stated period causes the application to expire. Submit and confirm the documents as well as payment.",
+        "sources": [
+          "https://www.taylorsvilleut.gov/services/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.taylorsvilleut.gov/services/animal-services",
+        "label": "Taylorsville — Complete the paperwork as well as payment"
+      },
+      {
+        "url": "https://www.wvc-ut.gov/government/department_list/animal_services/lost_found/index.php",
+        "label": "Taylorsville — Use the shared shelter’s lost-pet process"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Logan": {
+    "intro": "Logan Police Animal Control transports dogs it takes into custody to Cache County Sheriff Animal Services for temporary shelter. The city’s current cat guidance is different: officers may respond to scan a stray or feral cat for identification, so do not assume every roaming cat follows the same impound route as a dog.",
+    "sections": [
+      {
+        "heading": "Check the county shelter after a city pickup",
+        "text": "Logan’s Animal Control page identifies Cache County Sheriff Animal Services as the temporary shelter for dogs collected by city officers. Tell both the city service and receiving shelter what the missing dog looks like and where it disappeared. Searching only adoption advertisements can miss the owner-search stage.",
+        "sources": [
+          "https://www.loganutah.gov/government/departments/police/patrol/animal_control.php"
+        ]
+      },
+      {
+        "heading": "Ask about the specific cat situation",
+        "text": "The city says it may respond to stray or feral-cat incidents as appropriate, mainly to check for a microchip. Contact staff before trapping or transporting a cat and describe any identification, injury or immediate concern. Do not automatically treat a healthy outdoor cat as an owner-surrendered pet.",
+        "sources": [
+          "https://www.loganutah.gov/government/departments/police/patrol/animal_control.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where do dogs picked up by Logan Animal Control go?",
+        "answer": "Logan identifies Cache County Sheriff Animal Services as the temporary shelter for dogs taken into city custody. Check that receiving service while reporting the loss.",
+        "sources": [
+          "https://www.loganutah.gov/government/departments/police/patrol/animal_control.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.loganutah.gov/government/departments/police/patrol/animal_control.php",
+        "label": "Logan — Check the county shelter after a city pickup"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Murray": {
+    "intro": "Murray’s official Animal Control directory points to Salt Lake County Animal Services. That is separate from Humane Society of Utah’s clinic in Murray, which tells clients to obtain pet licenses through their local animal-control agency. Being at a veterinary clinic in Murray does not automatically complete the municipal licensing process.",
+    "sections": [
+      {
+        "heading": "Use the city-linked county service",
+        "text": "Murray’s directory lists the county animal-service address and contact, and the county licensing page explicitly includes Murray. Use that route for local registration questions or a municipal animal-service inquiry. Give the real incident location when requesting response rather than assuming every animal found in the valley belongs to the same agency.",
+        "sources": [
+          "https://www.murray.utah.gov/m/directory/department?did=45",
+          "https://www.saltlakecounty.gov/animal-services/licensing/"
+        ]
+      },
+      {
+        "heading": "Do not confuse clinic care with a license",
+        "text": "Humane Society of Utah’s Murray clinic FAQ directs licensing back to the city or county where the owner lives. Ask for the vaccination record after a clinic visit and then complete any required local license separately. A paid medical service and a city registration are different records.",
+        "sources": [
+          "https://www.utahhumane.org/clinic-locations/murray-clinic/faq"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I assume a visit to Humane Society of Utah’s Murray clinic licenses my pet?",
+        "answer": "No. The clinic FAQ directs owners to the local animal-control service for licensing. Obtain the relevant medical records and complete the local registration separately.",
+        "sources": [
+          "https://www.utahhumane.org/clinic-locations/murray-clinic/faq"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.murray.utah.gov/m/directory/department?did=45",
+        "label": "Murray — Use the city-linked county service"
+      },
+      {
+        "url": "https://www.saltlakecounty.gov/animal-services/licensing/",
+        "label": "Murray — Use the city-linked county service"
+      },
+      {
+        "url": "https://www.utahhumane.org/clinic-locations/murray-clinic/faq",
+        "label": "Murray — Do not confuse clinic care with a license"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Draper": {
+    "intro": "Draper has its own dog-license process and limits that service to Draper residents with a Draper address on the application. A current rabies vaccination through a licensed veterinarian is required first. Use the city’s official animal-services route rather than a neighboring shelter’s payment link simply because it is closer.",
+    "sections": [
+      {
+        "heading": "Verify address and vaccination before applying",
+        "text": "The city dog-license page explicitly requires a Draper address and prior rabies vaccination. Keep the certificate available and confirm the correct jurisdiction for the property. A regional mailing address or a microchip profile does not by itself establish that Draper’s license is the appropriate one.",
+        "sources": [
+          "https://www.draperutah.gov/living-in-draper-city/animal-services/dog-licenses/"
+        ]
+      },
+      {
+        "heading": "Use the local service directory carefully",
+        "text": "Draper’s Animal Services hub lists its own contact alongside neighboring cities’ services. Those entries help identify alternatives by jurisdiction; they do not make the agencies interchangeable. Describe the actual location of a found animal or complaint before arranging an officer response or shelter visit.",
+        "sources": [
+          "https://www.draperutah.gov/living-in-draper-city/animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a nonresident buy a Draper dog license through the city process?",
+        "answer": "The city says its licensing service is only available to Draper residents and requires a Draper address on the application. Confirm the correct agency for your home.",
+        "sources": [
+          "https://www.draperutah.gov/living-in-draper-city/animal-services/dog-licenses/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.draperutah.gov/living-in-draper-city/animal-services/dog-licenses/",
+        "label": "Draper — Verify address and vaccination before applying"
+      },
+      {
+        "url": "https://www.draperutah.gov/living-in-draper-city/animal-services/",
+        "label": "Draper — Use the local service directory carefully"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

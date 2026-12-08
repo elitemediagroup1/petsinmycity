@@ -1,7 +1,7 @@
 [build]
   publish = "dist"
   functions = "netlify/functions"
-  command = "npm run check:syntax && npm run build:site"
+  command = "npm run check:syntax && npm run check:editorial && npm run build:site"
 
 # Pinned Node runtime.
 #

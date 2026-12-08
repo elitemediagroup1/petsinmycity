@@ -1,0 +1,360 @@
+{
+  "Charleston": {
+    "intro": "Charleston dog-park information separates fenced spaces from unfenced off-leash areas and warns that athletic fields are not dog runs. Found-animal services also depend on the actual city boundary. Check the receiving operator before transporting a dog: a directory referral may not reflect a temporary intake restriction.",
+    "sections": [
+      {
+        "heading": "Choose the kind of dog area deliberately",
+        "text": "The city’s park directory names fenced destinations such as Ackerman Park and separate unfenced areas such as Brittlebank. Some off-leash areas have restricted time windows. Read the particular location and posted signs instead of assuming every open city field is available for free-running exercise.",
+        "sources": [
+          "https://charleston-sc.gov/2797/City-Dog-Parks"
+        ]
+      },
+      {
+        "heading": "City and unincorporated county intake differ",
+        "text": "Charleston Animal Society lists its Remount Road facility for City of Charleston animals and Pet Helpers for unincorporated Charleston County. However, Pet Helpers currently reports a temporary moratorium on stray and found dog intake. Use the precise found address and contact the receiving operator for current help before traveling; the directory listing alone does not establish that a dog can be accepted.",
+        "sources": [
+          "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/",
+          "https://pethelpers.org/lost-and-found-pets/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Charleston County found location automatically have the same intake route as Charleston city?",
+        "answer": "City of Charleston and unincorporated Charleston County have different found-animal routes. Pet Helpers currently reports a temporary restriction on found-dog intake; confirm the actual found address and current receiving arrangements before transporting a dog.",
+        "sources": [
+          "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/",
+          "https://pethelpers.org/lost-and-found-pets/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://charleston-sc.gov/2797/City-Dog-Parks",
+        "label": "charleston-sc.gov — City Dog Parks"
+      },
+      {
+        "url": "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/",
+        "label": "charlestonanimalsociety.org — where to take found stray animals"
+      },
+      {
+        "url": "https://pethelpers.org/lost-and-found-pets/",
+        "label": "Pet Helpers current found-pet and canine-intake notice"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Columbia": {
+    "intro": "Columbia Animal Services publishes the city shelter resource, while Richland County Animal Services describes a different enforcement service area. A Columbia mailing address is not enough to merge those roles. Identify whether you need shelter assistance or enforcement at the incident address before selecting a contact.",
+    "sections": [
+      {
+        "heading": "Use the city shelter’s own information",
+        "text": "Columbia’s Animal Services site describes its shelter role within Richland County. Check the current service and visit instructions for the animal and task you have in mind. A general open-admission description should not be treated as an unscheduled appointment or confirmation that every transaction is available immediately.",
+        "sources": [
+          "https://animalservices.columbiasc.gov/"
+        ]
+      },
+      {
+        "heading": "Check county enforcement coverage separately",
+        "text": "Richland County’s Animal Services page identifies unincorporated county areas and named municipalities including Arcadia Lakes, Blythewood, Eastover, Forest Acres and Irmo. That list is a service-area statement, not proof that every address using Columbia is handled by county field enforcement. Give the precise incident location when asking who should respond.",
+        "sources": [
+          "https://www.richlandcountysc.gov/Government/Organization/Departments/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I infer animal-service responsibility from Columbia appearing in the mailing address?",
+        "answer": "Check the actual jurisdiction and task. The city shelter resource and the county’s published enforcement coverage describe different functions and service areas.",
+        "sources": [
+          "https://animalservices.columbiasc.gov/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalservices.columbiasc.gov/",
+        "label": "animalservices.columbiasc.gov — animalservices.columbiasc.gov"
+      },
+      {
+        "url": "https://www.richlandcountysc.gov/Government/Organization/Departments/Animal-Services",
+        "label": "richlandcountysc.gov — Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "North Charleston": {
+    "intro": "Charleston Animal Society’s found-animal directory names North Charleston as its own intake category. It also makes exceptions for places outside North Charleston in neighboring counties. Use the city boundary and found address rather than a county label alone when asking where a stray should go.",
+    "sections": [
+      {
+        "heading": "Read the North Charleston entry in the receiving list",
+        "text": "The operator directs North Charleston found animals to its Remount Road facility and distinguishes Dorchester County outside North Charleston from that city route. Confirm the current intake instructions with the receiving team before transporting an animal. A nearby county shelter is not automatically the right destination.",
+        "sources": [
+          "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/"
+        ]
+      },
+      {
+        "heading": "Use the public entrance for a shelter visit",
+        "text": "Charleston Animal Society’s contact page places the shelter at 2455 Remount Road and specifically asks visitors to use the front entrance there. It warns that mapping directions can send people around the back. Keep the animal’s record and appointment details with the correct entrance instructions.",
+        "sources": [
+          "https://charlestonanimalsociety.org/contact-us/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a North Charleston visitor simply follow any map route to the shelter?",
+        "answer": "The operator specifically identifies its public entrance on Remount Road and warns that some mapping directions may route visitors around the back.",
+        "sources": [
+          "https://charlestonanimalsociety.org/contact-us/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/",
+        "label": "charlestonanimalsociety.org — where to take found stray animals"
+      },
+      {
+        "url": "https://charlestonanimalsociety.org/contact-us/",
+        "label": "charlestonanimalsociety.org — contact us"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mount Pleasant": {
+    "intro": "Mount Pleasant Police has animal-control officers for both domestic and wildlife concerns, with an on-call arrangement in addition to the ordinary duty roster. Shelter intake is a separate question: Charleston Animal Society’s found-animal directory names the town and its receiving location. Choose response or shelter contact according to what needs to happen.",
+    "sections": [
+      {
+        "heading": "Use the police animal-control route for an incident",
+        "text": "The town’s Animal Control page identifies its officers, includes cruelty and neglect investigations and links a way to queue a service call. Provide the location and what you observed. An adoption message to a shelter does not itself request the town’s animal-control response.",
+        "sources": [
+          "https://www.tompsc.com/393/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Confirm the found animal’s receiving destination",
+        "text": "Charleston Animal Society lists Town of Mount Pleasant found animals with its Remount Road facility. Use the exact address where the pet was found and ask about the current intake process. Do not assume an animal’s town of origin means the receiving shelter is physically inside Mount Pleasant.",
+        "sources": [
+          "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Mount Pleasant shelter inquiry automatically put a police animal-control call in the queue?",
+        "answer": "No. The town publishes its own animal-control contact and service-call route, separately from the shelter’s intake information.",
+        "sources": [
+          "https://www.tompsc.com/393/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tompsc.com/393/Animal-Control",
+        "label": "tompsc.com — Animal Control"
+      },
+      {
+        "url": "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/",
+        "label": "charlestonanimalsociety.org — where to take found stray animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rock Hill": {
+    "intro": "Rock Hill offers an Animal Complaint option through police online reporting and a separate dog-park destination at Spencer Park. Those resources solve different needs. Use the reporting route for a neighborhood concern and the parks information for an outing, rather than assuming a park contact is an animal-control desk.",
+    "sections": [
+      {
+        "heading": "Choose the police report category",
+        "text": "The municipal Online Reporting page includes an Animal Complaint route. Read its current eligibility and reporting instructions and include the location and nature of the concern. An online form should not be assumed to provide an immediate response; use the police contact appropriate to an urgent situation.",
+        "sources": [
+          "https://www.cityofrockhill.com/departments/police-department/online-reporting"
+        ]
+      },
+      {
+        "heading": "Keep the dog area distinct from the neighborhood park",
+        "text": "Rock Hill lists Spencer Park and Dog Park at 1036 Eastwood Drive, alongside other amenities including a playground and basketball courts. Check the dog area and its posted rules instead of treating every part of the park as the same space. Read the city’s current facility information before a visit.",
+        "sources": [
+          "https://www.cityofrockhill.com/Home/Components/FacilityDirectory/FacilityDirectory/157/173"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Rock Hill list an online animal-complaint option?",
+        "answer": "It appears in the Police Department’s Online Reporting resources, separately from parks and facility information.",
+        "sources": [
+          "https://www.cityofrockhill.com/departments/police-department/online-reporting"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofrockhill.com/departments/police-department/online-reporting",
+        "label": "cityofrockhill.com — online reporting"
+      },
+      {
+        "url": "https://www.cityofrockhill.com/Home/Components/FacilityDirectory/FacilityDirectory/157/173",
+        "label": "cityofrockhill.com — 173"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Greenville": {
+    "intro": "Greenville makes an unusual licensing distinction: its municipal Animal Control page says the current qualifying veterinary rabies tag serves as the dog or cat license. The city also has its own Animal Control Unit and contact. Check that local rule rather than assuming a separate registration purchase is required everywhere in the county.",
+    "sections": [
+      {
+        "heading": "Read the city’s rabies-tag rule",
+        "text": "Greenville says a current metal rabies tag issued by a licensed South Carolina veterinarian is considered the license within city limits. Keep the applicable certificate and tag associated with the correct animal. That city explanation should not be extended automatically to a neighboring municipality with another licensing system.",
+        "sources": [
+          "https://www.greenvillesc.gov/animal-control"
+        ]
+      },
+      {
+        "heading": "Use the city response contact for city concerns",
+        "text": "The municipal contact page provides the Animal Control number and separately lists other Greenville County law-enforcement agencies. Give the actual incident location when reporting. A county-named search result or a private shelter’s adoption contact does not establish who handles a city enforcement request.",
+        "sources": [
+          "https://www.greenvillesc.gov/contact-us?contentId=b3b3a597-cefc-4554-a5e4-7cb0a2b9ca45"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Greenville describe a separate license tag in addition to the qualifying veterinary rabies tag?",
+        "answer": "The city’s Animal Control explanation says the current qualifying veterinary rabies tag is the pet’s license within city limits.",
+        "sources": [
+          "https://www.greenvillesc.gov/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.greenvillesc.gov/animal-control",
+        "label": "greenvillesc.gov — animal control"
+      },
+      {
+        "url": "https://www.greenvillesc.gov/contact-us?contentId=b3b3a597-cefc-4554-a5e4-7cb0a2b9ca45",
+        "label": "greenvillesc.gov — contact us?contentId=b3b3a597 cefc 4554 a5e4 7cb0a2b9ca45"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Summerville": {
+    "intro": "Dorchester Paws is a Summerville-area shelter resource serving Dorchester County, and its history under the name Frances R. Willis SPCA still appears in older searches. Found-animal routing should be checked by the actual county and municipal location rather than the postal city alone. Ask the receiving team about the specific address and situation.",
+    "sections": [
+      {
+        "heading": "Recognize the shelter’s current name",
+        "text": "The operator identifies Dorchester Paws as the organization formerly called Frances R. Willis SPCA and names Summerville among the communities it serves. Use its current contact and intake information rather than relying on an old directory’s opening times or organization name.",
+        "sources": [
+          "https://dorchesterpaws.org/about/"
+        ]
+      },
+      {
+        "heading": "Check the found-location category before transport",
+        "text": "The regional found-stray directory names Dorchester Paws for Dorchester County outside North Charleston and gives a different route for North Charleston. Describe the precise found location and confirm the current receiving arrangement before taking an animal anywhere. A Summerville mailing address is not enough to skip the jurisdiction check.",
+        "sources": [
+          "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Frances R. Willis SPCA a completely unrelated name when researching Dorchester Paws?",
+        "answer": "The operator says Dorchester Paws was formerly known as Frances R. Willis SPCA. Use the current organization’s information for today’s arrangements.",
+        "sources": [
+          "https://dorchesterpaws.org/about/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dorchesterpaws.org/about/",
+        "label": "dorchesterpaws.org — about"
+      },
+      {
+        "url": "https://charlestonanimalsociety.org/where-to-take-found-stray-animals/",
+        "label": "charlestonanimalsociety.org — where to take found stray animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Goose Creek": {
+    "intro": "Goose Creek’s residential pet-limit rule counts dogs and cats together. The city describes a permit process above three animals, with a stated upper limit and annual requirements. This is a household animal-control permit question, distinct from assuming each dog or cat has the same individual licensing process as a nearby city.",
+    "sections": [
+      {
+        "heading": "Count the combined household total",
+        "text": "The city’s Pet Regulations page explains that the threshold concerns the total number of dogs and cats at a residence, not three of each. Read the current rule and discuss the proposed household with the city before adding animals on the assumption that separate species are counted independently.",
+        "sources": [
+          "https://www.goosecreeksc.gov/government/departments/administration/pet-regulations"
+        ]
+      },
+      {
+        "heading": "Use the current permit and renewal process",
+        "text": "Goose Creek provides an Animal Control Permit Renewal route, and its codified rule describes additional-animal permits and annual fees. Confirm the current application and conditions with the city; finding an online form is not proof that a particular household has already been authorized.",
+        "sources": [
+          "https://www.goosecreeksc.gov/government/departments/administration/pet-regulations",
+          "https://codelibrary.amlegal.com/codes/goosecreek/latest/goosecreek_sc/0-0-0-2193"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Goose Creek’s three-animal threshold mean three dogs plus three cats without a permit?",
+        "answer": "No. The municipal description counts the total dogs and cats together when describing the threshold for an additional-animal permit.",
+        "sources": [
+          "https://www.goosecreeksc.gov/government/departments/administration/pet-regulations"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.goosecreeksc.gov/government/departments/administration/pet-regulations",
+        "label": "goosecreeksc.gov — pet regulations"
+      },
+      {
+        "url": "https://codelibrary.amlegal.com/codes/goosecreek/latest/goosecreek_sc/0-0-0-2193",
+        "label": "codelibrary.amlegal.com — 0 0 0 2193"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Greer": {
+    "intro": "Greer Police temporarily houses collected dogs in a city kennel before reunion or transfer to Greenville County Animal Care. Community cats follow another process: the city says it no longer picks them up under ordinary animal-control calls and points residents to the county diversion program. Identify the animal and task before requesting a response.",
+    "sections": [
+      {
+        "heading": "Check whether the dog is still in the city kennel",
+        "text": "Greer’s police service description explains the temporary kennel and the contract for later sheltering through Greenville County Animal Care. Ask which organization currently holds the animal and keep its identifying details with the inquiry. A county adoption listing is not the only place a newly collected dog might be.",
+        "sources": [
+          "https://www.cityofgreersc.gov/o/greersc/page/police-operational-support"
+        ]
+      },
+      {
+        "heading": "Use community-cat guidance rather than assuming pickup",
+        "text": "The city’s police information says residents with community-cat issues should follow Greenville County Animal Care’s diversion guidelines and describes a trap-borrowing option. Ask about the current program and the animal’s circumstances before arranging transport. Do not turn a general neighborhood-cat concern into an assumed pickup appointment.",
+        "sources": [
+          "https://www.cityofgreer.org/page/police-department"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does every Greer animal-control call lead to the same shelter process?",
+        "answer": "No. The city describes temporary dog kenneling and later county sheltering separately from its community-cat diversion approach.",
+        "sources": [
+          "https://www.cityofgreersc.gov/o/greersc/page/police-operational-support"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofgreersc.gov/o/greersc/page/police-operational-support",
+        "label": "cityofgreersc.gov — police operational support"
+      },
+      {
+        "url": "https://www.cityofgreer.org/page/police-department",
+        "label": "cityofgreer.org — police department"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

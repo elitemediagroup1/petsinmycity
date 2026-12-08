@@ -1,0 +1,455 @@
+{
+  "Virginia Beach": {
+    "intro": "Virginia Beach separates animal enforcement from sheltering within its Animal Services Bureau. Requests for an officer go through dispatch, while the bureau’s email is for other nonemergency inquiries and is not monitored continuously. Choose the response route when an animal concern needs attention rather than assuming an email to shelter staff will summon an officer.",
+    "sections": [
+      {
+        "heading": "Request an officer through dispatch",
+        "text": "The Police animal-services page directs calls for officer response to dispatch. Staff gather incident information and send an officer when available. Explain the animal’s location and the concern so dispatch can distinguish a routine complaint from an emergency.",
+        "sources": [
+          "https://police.virginiabeach.gov/services/animal-control"
+        ]
+      },
+      {
+        "heading": "Use email for the intended inquiry",
+        "text": "The bureau states that its email inbox is not monitored 24/7 and reserves it for other nonemergency inquiries. Licensing is coordinated separately through the Treasurer, according to the city’s pet-services overview, so a shelter or enforcement conversation is not automatically a licensing transaction.",
+        "sources": [
+          "https://police.virginiabeach.gov/services/animal-control",
+          "https://virginiabeach.gov/services/animals-pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does emailing the Animal Services Bureau request immediate officer response?",
+        "answer": "The city directs officer-response requests through dispatch and says its email is not monitored around the clock. Use the published dispatch route for response.",
+        "sources": [
+          "https://police.virginiabeach.gov/services/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://police.virginiabeach.gov/services/animal-control",
+        "label": "Virginia Beach Police: Animal Services"
+      },
+      {
+        "url": "https://virginiabeach.gov/services/animals-pets",
+        "label": "Virginia Beach: Animals & Pets"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Chesapeake": {
+    "intro": "Chesapeake Animal Services asks city residents to schedule owned-pet surrender and bring proof of residency. Home pickup is a separate, lower-priority service that depends on staffing and emergency calls. Discuss the urgency and the animal’s needs with staff before deciding how to transport it, especially if the animal is livestock rather than a dog or cat.",
+    "sections": [
+      {
+        "heading": "Arrange admission and eligibility",
+        "text": "The city’s surrender page asks for an appointment and Chesapeake residency proof. It directs people with an emergent situation to speak with staff so they can advise on assistance. An open-admission role does not guarantee a particular adoption outcome after surrender.",
+        "sources": [
+          "https://www.cityofchesapeake.net/1265/Surrender"
+        ]
+      },
+      {
+        "heading": "Ask before planning pickup or livestock intake",
+        "text": "CAS describes surrender pickup as dependent on staffing and lower priority than emergencies. It also says livestock surrenders are assessed case by case because the facility lacks livestock housing. Confirm the specific arrangement rather than assuming every animal can enter through the same process.",
+        "sources": [
+          "https://www.cityofchesapeake.net/1265/Surrender"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I assume Chesapeake will send immediate home pickup for an owner surrender?",
+        "answer": "No. The city describes surrender pickup as lower priority and dependent on available staff and emergency calls. Discuss timing directly with CAS.",
+        "sources": [
+          "https://www.cityofchesapeake.net/1265/Surrender"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofchesapeake.net/1265/Surrender",
+        "label": "Chesapeake: Surrender"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Richmond": {
+    "intro": "Richmond Animal Care & Control investigates suspected cruelty and neglect within the City of Richmond. Its reporting guidance permits anonymity but asks for as much detail as possible, with contact information useful for follow-up. Describe observations and the actual location rather than assuming an online adoption inquiry or a nearby county’s animal office will create a city investigation.",
+    "sections": [
+      {
+        "heading": "Make a detailed city report",
+        "text": "RACC asks witnesses to call its animal-control contact with a detailed account. A caller may remain anonymous, but staff emphasize useful specifics and a callback number when possible. Explain what was observed, when and where, so officers have information to investigate.",
+        "sources": [
+          "https://rva.gov/animal-care-control/animal-control"
+        ]
+      },
+      {
+        "heading": "Discuss tethering concerns accurately",
+        "text": "Richmond’s published guidance addresses cumulative tethering time, an absent custodian and adverse weather as separate restrictions. Give officers the circumstances rather than labeling every tether as the same violation. The city Animal Control page provides the relevant local rules and reporting route.",
+        "sources": [
+          "https://rva.gov/animal-care-control/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Must a Richmond cruelty reporter publicly identify themselves?",
+        "answer": "RACC says reporters may remain anonymous, while encouraging detailed information and contact details for follow-up when possible.",
+        "sources": [
+          "https://rva.gov/animal-care-control/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://rva.gov/animal-care-control/animal-control",
+        "label": "Richmond: Animal Control and Cruelty Reporting"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Norfolk": {
+    "intro": "Norfolk Animal Care Center distinguishes adoption viewing from administrative services such as surrender appointments, licensing and pet-support guidance. Its Wednesday lost-and-found assistance also has a phone route despite the public viewing closure. Check the service needed before traveling, and use Police nonemergency dispatch for an urgent animal-protection matter rather than waiting for ordinary shelter correspondence.",
+    "sections": [
+      {
+        "heading": "Match the visit to the service",
+        "text": "The city publishes separate adoption-viewing and administrative schedules. Administrative service includes owner-surrender appointments, license questions, donations and pantry guidance. For Wednesday lost-and-found help, the center specifically asks people to call the shelter while staff are on site.",
+        "sources": [
+          "https://norfolk.gov/6397/Norfolk-Animal-Care-Center"
+        ]
+      },
+      {
+        "heading": "Arrange an owned-pet surrender",
+        "text": "NACC schedules surrenders to manage kennel capacity and asks owners to explain any urgent emergency. Bring veterinary records and information about the animal’s personality to the appointment. Staff also offer pet-retention and direct-rehoming resources for households seeking alternatives.",
+        "sources": [
+          "https://www.norfolk.gov/1267/Resources-and-Information"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Wednesday viewing closure mean Norfolk has no lost-pet assistance?",
+        "answer": "No. The city specifically provides shelter-phone assistance for lost and found pets on Wednesdays. Check its current contact instructions.",
+        "sources": [
+          "https://norfolk.gov/6397/Norfolk-Animal-Care-Center"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://norfolk.gov/6397/Norfolk-Animal-Care-Center",
+        "label": "Norfolk: Animal Care Center Service Schedules"
+      },
+      {
+        "url": "https://www.norfolk.gov/1267/Resources-and-Information",
+        "label": "Norfolk: Resources and Owner Surrender Information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Newport News": {
+    "intro": "Newport News owners searching for a missing pet should check Peninsula Regional Animal Shelter’s stray records rather than only its adoption listings. PRAS receives animals from Newport News, Hampton, Poquoson and York County. The shelter encourages owners to identify pets in person because breed labels and written descriptions can be approximate, even when the animal is already there.",
+    "sections": [
+      {
+        "heading": "Search the stray category",
+        "text": "PRAS distinguishes animals held for possible owners from animals available for adoption. Its lost-and-found page provides the stray list and a separate adoption search. Check identifying features and visit to compare a possible match instead of ruling it out solely on the listed breed.",
+        "sources": [
+          "https://www.nnva.gov/2336/Lost-Found-Animals"
+        ]
+      },
+      {
+        "heading": "Record finder interest through the shelter",
+        "text": "A person turning in a found animal may be listed as an interested finder for a possible later adoption. The shelter says it does not disclose the animal’s subsequent status to that finder, and any adoption depends on availability through its process.",
+        "sources": [
+          "https://www.nnva.gov/2336/Lost-Found-Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does being an interested finder guarantee updates or adoption?",
+        "answer": "No. PRAS says it does not disclose the animal’s later status and will contact an interested finder only if the animal becomes available through its adoption process.",
+        "sources": [
+          "https://www.nnva.gov/2336/Lost-Found-Animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nnva.gov/2336/Lost-Found-Animals",
+        "label": "Peninsula Regional Animal Shelter: Lost & Found Animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Alexandria": {
+    "intro": "An Alexandria mailing address does not always put a found animal inside the City of Alexandria. Animal Welfare League of Alexandria accepts city strays and specifically distinguishes nearby Fairfax County addresses. Use its boundary lookup before choosing the receiving shelter, then describe any injury or danger through the published Police nonemergency connection to Animal Services.",
+    "sections": [
+      {
+        "heading": "Confirm the actual city boundary",
+        "text": "AWLA’s found-animal page links jurisdiction boundaries and an address search. It notes that some places called Alexandria are in Fairfax County and served by that county’s shelter. Use where the animal was found, rather than the finder’s home address, to establish the appropriate shelter.",
+        "sources": [
+          "https://alexandriaanimals.org/found-an-animal/"
+        ]
+      },
+      {
+        "heading": "Describe condition before requesting help",
+        "text": "AWLA provides a shelter contact for ordinary found-pet questions and Police nonemergency for injured, dangerous or other emergency circumstances. Its guidance also notes that an identified outdoor cat may live nearby, so discuss the situation rather than assuming every cat outdoors needs admission.",
+        "sources": [
+          "https://alexandriaanimals.org/found-an-animal/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will AWLA accept a stray simply because its location has an Alexandria postal address?",
+        "answer": "Check the boundary first. AWLA distinguishes the independent city from Fairfax County areas with Alexandria addresses and serves city strays.",
+        "sources": [
+          "https://alexandriaanimals.org/found-an-animal/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://alexandriaanimals.org/found-an-animal/",
+        "label": "Animal Welfare League of Alexandria: Found an Animal"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hampton": {
+    "intro": "Hampton is served by Peninsula Regional Animal Shelter for municipal sheltering, with the facility located in Newport News. Its managed owner-admission process is separate from Peninsula SPCA’s nonprofit intake. For a Hampton pet needing a new home, discuss the regional shelter’s appointment and support options before assuming a similarly named organization has accepted the animal.",
+    "sections": [
+      {
+        "heading": "Use the regional eligibility rules",
+        "text": "PRAS serves Hampton, Newport News, Poquoson and York County and excludes routine intake from other jurisdictions. Its Resources and Rehoming page describes appointment-based owner surrender and asks residents with urgent behavior or severe medical circumstances to discuss exigent admission directly.",
+        "sources": [
+          "https://www.nnva.gov/2337/Resources-and-Rehoming"
+        ]
+      },
+      {
+        "heading": "Explore help before transferring ownership",
+        "text": "The shelter links a local resource booklet and Home to Home for direct rehoming without shelter admission. It also invites residents to ask staff for additional resources. Explain whether the household needs assistance, a new permanent home or urgent intake so the next step fits.",
+        "sources": [
+          "https://www.nnva.gov/2337/Resources-and-Rehoming"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Peninsula SPCA the same municipal shelter serving Hampton?",
+        "answer": "No. Hampton participates in PRAS, and Peninsula SPCA’s own intake guidance identifies the regional shelter as the municipal stray facility.",
+        "sources": [
+          "https://www.hampton.gov/1465/Animal-Response",
+          "https://peninsulaspca.org/program-services/animal-intake/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nnva.gov/2337/Resources-and-Rehoming",
+        "label": "PRAS: Resources and Rehoming"
+      },
+      {
+        "url": "https://www.hampton.gov/1465/Animal-Response",
+        "label": "Hampton: Animal Response"
+      },
+      {
+        "url": "https://peninsulaspca.org/program-services/animal-intake/",
+        "label": "Peninsula SPCA: Animal Intake"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Suffolk": {
+    "intro": "Suffolk’s Animal Care Center houses animals collected by city Animal Control and handles local lost-and-found files, reclaim and adoption. The city separates those shelter transactions from enforcement and emergency response. When a pet is missing, ask about the animal record and receiving center instead of treating a report about a loose animal as confirmation that it has already arrived.",
+    "sections": [
+      {
+        "heading": "Check the city shelter record",
+        "text": "The city identifies its Animal Care facility as the place for redemption, adoption and lost-and-found information. Its pet guidance says animals picked up by a Suffolk officer are brought to the center. Give distinguishing features and pickup details when asking about a possible match.",
+        "sources": [
+          "https://www.suffolkva.us/153/Animal-Care-and-Control",
+          "https://www.suffolkva.us/159/Pet-Tips"
+        ]
+      },
+      {
+        "heading": "Use the response service for an active concern",
+        "text": "Suffolk Animal Control investigates cruelty, licensing and running-at-large matters within city boundaries and has emergency animal response. That coverage is separate from public shelter visiting times, so use the current response contact rather than assuming the adoption desk is open continuously.",
+        "sources": [
+          "https://www.suffolkva.us/153/Animal-Care-and-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Suffolk say its officers take collected animals?",
+        "answer": "The city’s published guidance identifies Suffolk Animal Care Center as the receiving facility. Confirm the individual animal’s record and reclaim process with staff.",
+        "sources": [
+          "https://www.suffolkva.us/159/Pet-Tips"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.suffolkva.us/153/Animal-Care-and-Control",
+        "label": "Suffolk: Animal Care and Control"
+      },
+      {
+        "url": "https://www.suffolkva.us/159/Pet-Tips",
+        "label": "Suffolk: Impoundment Information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Roanoke": {
+    "intro": "Roanoke city animal-control concerns go through Roanoke Police’s Animal Protection & Services Unit, while the Regional Center for Animal Care and Protection serves as a shared receiving shelter. Roanoke County is a separate enforcement jurisdiction. Give the city location and report a safely contained stray to the regional center for tracking, even if you have not taken it there.",
+    "sections": [
+      {
+        "heading": "Use city enforcement for a city address",
+        "text": "Roanoke Police identifies its Animal Wardens as the city service. Roanoke County’s own page directs city concerns to the city Police Department, so a shared regional shelter should not be confused with a single city-and-county dispatch agency.",
+        "sources": [
+          "https://www.roanokeva.gov/1868/Animal-Protection-Services-Unit",
+          "https://www.roanokecountyva.gov/240/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Report a contained stray for tracking",
+        "text": "The city instructs anyone who catches a stray pet to contact RCACP immediately for tracking purposes. The regional center’s found-animal page identifies the participating jurisdictions it receives from. Ask about the next step rather than assuming temporary possession makes the animal available to rehome.",
+        "sources": [
+          "https://www.roanokeva.gov/1868/Animal-Protection-Services-Unit",
+          "https://rcacp.org/159/Found-Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Roanoke city complaint use the county Animal Control office?",
+        "answer": "Roanoke County explicitly directs animal-control issues within the City of Roanoke to Roanoke City Police. Both may use the regional shelter, but enforcement contacts differ.",
+        "sources": [
+          "https://www.roanokecountyva.gov/240/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.roanokeva.gov/1868/Animal-Protection-Services-Unit",
+        "label": "Roanoke City: Animal Protection & Services Unit"
+      },
+      {
+        "url": "https://www.roanokecountyva.gov/240/Animal-Control",
+        "label": "Roanoke County: Jurisdiction Guidance"
+      },
+      {
+        "url": "https://rcacp.org/159/Found-Animals",
+        "label": "RCACP: Found Animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Portsmouth": {
+    "intro": "Portsmouth Humane asks finders to begin with a found-pet report and allows coordinated owner searches while a pet remains with the finder. Its public report helps missing-pet owners search online, and a volunteer can follow up with guidance. Report the location where the animal was found instead of assuming a regional social post substitutes for the city’s lost-animal record.",
+    "sections": [
+      {
+        "heading": "Create the found-pet record first",
+        "text": "Portsmouth Humane’s guidance starts with its found-pet report and says found animals must be reported in the city where they were found. It describes volunteer follow-up to support the process, making the report useful even when the animal is temporarily outside the shelter.",
+        "sources": [
+          "https://portsmouthhumanesociety.org/found-animals/"
+        ]
+      },
+      {
+        "heading": "Coordinate safe finder care or shelter arrival",
+        "text": "The organization says a finder comfortable caring for the animal may keep it temporarily while searching neighbors and posting notices. Pets found in Portsmouth can also enter through its lost-and-found service. Confirm current intake arrangements and identify the animal as found, rather than as your owned pet.",
+        "sources": [
+          "https://portsmouthhumanesociety.org/found-animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does temporarily keeping a Portsmouth found pet remove the reporting step?",
+        "answer": "No. Portsmouth Humane starts its instructions with a found-pet report, even when a finder can safely care for the animal during the search.",
+        "sources": [
+          "https://portsmouthhumanesociety.org/found-animals/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://portsmouthhumanesociety.org/found-animals/",
+        "label": "Portsmouth Humane: Lost and Found Animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lynchburg": {
+    "intro": "Lynchburg’s Animal Control page provides dispatch for immediate service and identifies a separate destination for injured city strays: Lake Forest Animal Hospital. A missing animal needing treatment may therefore involve both an officer record and a veterinary facility. Use the city’s route to establish what happened before assuming every collected animal went directly to a shelter adoption area.",
+    "sections": [
+      {
+        "heading": "Use dispatch for immediate service",
+        "text": "The city publishes Animal Control dispatch as the immediate-service route. Its Animal Wardens have regular coverage, with Police responding to animal-related emergencies at other times. Describe the urgency and the actual city location rather than assuming ordinary office contact is continuously staffed.",
+        "sources": [
+          "https://www.lynchburgva.gov/605/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Ask about an injured stray’s destination",
+        "text": "Lynchburg says injured stray pets found in the city are taken to Lake Forest Animal Hospital for treatment. When tracing a collected animal, tell dispatch if it was injured and ask about the destination before traveling to a shelter or hospital without confirmation.",
+        "sources": [
+          "https://www.lynchburgva.gov/605/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lynchburg identify a special receiving location for injured city strays?",
+        "answer": "Yes. Its Animal Control page names Lake Forest Animal Hospital for treatment of injured stray pets found in the city. Confirm the particular animal’s whereabouts through the city.",
+        "sources": [
+          "https://www.lynchburgva.gov/605/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lynchburgva.gov/605/Animal-Control",
+        "label": "Lynchburg: Animal Control and Injured Strays"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Harrisonburg": {
+    "intro": "Harrisonburg dog owners can obtain city licenses at the Treasurer’s Office, at the listed SPCA location or by mail. Each dog needs a valid rabies certificate signed by a veterinarian. The city’s published payment instructions exclude credit and debit cards, so prepare the correct paperwork and payment method before making the licensing trip.",
+    "sections": [
+      {
+        "heading": "Choose a city licensing location",
+        "text": "The city names the Treasurer’s Office on South Main Street and the SPCA on Old Furnace Road as license outlets. Use Harrisonburg city instructions for a city household and bring the rabies certificate for each dog being licensed.",
+        "sources": [
+          "https://www.harrisonburgva.gov/dog-license"
+        ]
+      },
+      {
+        "heading": "Prepare a complete mailed application",
+        "text": "For postal registration, Harrisonburg asks for a copy of the rabies certificate, its dog-license purchase form and payment sent to the Treasurer. Its page specifies cash or check and says cards are not accepted; check the current instructions before choosing a payment method or mailing the packet.",
+        "sources": [
+          "https://www.harrisonburgva.gov/dog-license"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I expect to pay Harrisonburg dog-license fees by card under the published instructions?",
+        "answer": "The city page says only cash or check payments are accepted and credit or debit cards are not. Confirm current arrangements before visiting.",
+        "sources": [
+          "https://www.harrisonburgva.gov/dog-license"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.harrisonburgva.gov/dog-license",
+        "label": "Harrisonburg: Dog Licenses"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

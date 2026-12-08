@@ -1,0 +1,907 @@
+{
+  "Detroit": {
+    "intro": "Detroit has municipal animal services through DACC and separate nonprofit support through Friends of DACC and Michigan Humane. For a found dog, use the city’s stray-animal route. For an owned pet needing a new home, establish which organization can accept it before traveling: a nonprofit contact form is not automatically a surrender appointment.",
+    "sections": [
+      {
+        "heading": "Report a Detroit stray",
+        "text": "The city’s Animal Control page provides a stray-animal reporting route. Friends of DACC also directs finders of Detroit stray dogs to DACC. Include where the animal was found so staff can distinguish a city stray from an owned-pet surrender.",
+        "sources": [
+          "https://detroitmi.gov/departments/general-services-department/detroit-animal-care-and-control/animal-control",
+          "https://www.friendsofdacc.org/contact-us"
+        ]
+      },
+      {
+        "heading": "Contact the organization handling intake",
+        "text": "Friends of DACC states that its general contact form is not a way to surrender a dog or cat. Michigan Humane publishes a separate appointment route for animal surrender. Check the receiving organization’s current instructions instead of assuming these connected names share one intake desk.",
+        "sources": [
+          "https://www.friendsofdacc.org/contact-us",
+          "https://michiganhumane.org/locations-and-hours/detroit/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I surrender a pet through Friends of DACC’s contact form?",
+        "answer": "No. The organization specifically excludes dog and cat surrender from that form. Contact the relevant receiving organization to discuss intake arrangements.",
+        "sources": [
+          "https://www.friendsofdacc.org/contact-us"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://detroitmi.gov/departments/general-services-department/detroit-animal-care-and-control/animal-control",
+        "label": "Detroit: Animal Control"
+      },
+      {
+        "url": "https://www.friendsofdacc.org/contact-us",
+        "label": "Friends of DACC: Contact Us"
+      },
+      {
+        "url": "https://michiganhumane.org/locations-and-hours/detroit/",
+        "label": "Michigan Humane: Detroit Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Grand Rapids": {
+    "intro": "A found pet in Grand Rapids can be checked for a microchip even when the Kent County shelter’s public lobby is closed. The county provides an outdoor scanning station at its Fuller Avenue shelter, available around the clock. Pair that identification step with a lost-and-found report so an owner searching shelter records can connect with the finder.",
+    "sections": [
+      {
+        "heading": "Use the Fuller Avenue scanner",
+        "text": "Kent County lists a free, 24-hour microchip scanning station at the Animal Shelter, 740 Fuller Avenue NE. The weatherproof station includes instructions in English and Spanish. Scanner access is distinct from being able to enter the shelter or complete an intake.",
+        "sources": [
+          "https://www.kentcountymi.gov/1562/Microchip-Scanning-Stations"
+        ]
+      },
+      {
+        "heading": "Check the county’s stray listings",
+        "text": "The county’s Lost & Found page links animals currently at the shelter. Review those listings when a pet is missing and contact shelter staff about a possible match; a microchip scan at an outdoor station does not by itself create a shelter admission record.",
+        "sources": [
+          "https://www.kentcountymi.gov/188/Lost-Found"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the outdoor scanner mean the shelter lobby is open all night?",
+        "answer": "No. The county describes the scanning station as available 24/7. Shelter visiting and intake arrangements are separate.",
+        "sources": [
+          "https://www.kentcountymi.gov/1562/Microchip-Scanning-Stations"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kentcountymi.gov/1562/Microchip-Scanning-Stations",
+        "label": "Kent County: Microchip Scanning Stations"
+      },
+      {
+        "url": "https://www.kentcountymi.gov/188/Lost-Found",
+        "label": "Kent County: Lost & Found"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Warren": {
+    "intro": "Warren dog owners use the City Clerk’s licensing process rather than Macomb County’s ordinary licensing counter. For a missing animal, the city also warns that animals recovered by Warren are relocated to a shelter in Mount Clemens. Start with Warren Animal Control to establish the pickup details before setting out to search at a receiving facility.",
+    "sections": [
+      {
+        "heading": "License through the Clerk",
+        "text": "Warren’s guide directs dog-license applicants to the Clerk’s Office on City Hall’s second floor. Bring the rabies certificate; the available license term depends on when that vaccination expires. Confirm the current application and payment details with the Clerk.",
+        "sources": [
+          "https://www.cityofwarren.org/guide-to-city-hall/"
+        ]
+      },
+      {
+        "heading": "Trace a recovered pet through Warren",
+        "text": "The Police Department advises owners who think Animal Control collected their pet to contact Warren Animal Control promptly. The city says recovered animals are relocated to a Mount Clemens shelter, so ask where the particular animal was taken and how reclaim is arranged.",
+        "sources": [
+          "https://www.cityofwarren.org/departments/police-department/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Warren dog owner start with Macomb County for a routine license?",
+        "answer": "Macomb County excludes Warren from its ordinary resident licensing service. Warren directs applicants to its City Clerk’s Office.",
+        "sources": [
+          "https://www.cityofwarren.org/guide-to-city-hall/",
+          "https://www.macombgov.org/index.php/departments/animal-control/dog-license-information"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofwarren.org/guide-to-city-hall/",
+        "label": "Warren: Guide to City Hall"
+      },
+      {
+        "url": "https://www.cityofwarren.org/departments/police-department/",
+        "label": "Warren Police Department: Animal Control"
+      },
+      {
+        "url": "https://www.macombgov.org/index.php/departments/animal-control/dog-license-information",
+        "label": "Macomb County: Dog License Information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sterling Heights": {
+    "intro": "Sterling Heights’ dog park requires an annual pass and approved registration for each visiting dog. Parks & Recreation collects license and vaccination paperwork, but does not issue the dog license itself. Prepare both transactions before planning an off-leash visit, and check the child-age rules if the outing will include younger family members.",
+    "sections": [
+      {
+        "heading": "Finish the access paperwork",
+        "text": "The city requests photo identification, vaccination records, current dog-license paperwork and an initialed Code of Conduct with the application. Parks & Recreation accepts documents through its listed email, mail and in-person routes. Only pass holders and their registered dogs may enter.",
+        "sources": [
+          "https://www.sterlingheights.gov/1722/Dog-Park"
+        ]
+      },
+      {
+        "heading": "Keep licensing and family access separate",
+        "text": "The park page directs dog licensing to PetData and the City Clerk’s information, rather than the parks counter. It also excludes children under six; children aged six through seventeen must accompany an adult pass holder.",
+        "sources": [
+          "https://www.sterlingheights.gov/1722/Dog-Park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Parks & Recreation issue the license needed for my park application?",
+        "answer": "No. Its dog-park page specifically says the department does not issue dog licenses and provides the separate licensing route.",
+        "sources": [
+          "https://www.sterlingheights.gov/1722/Dog-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sterlingheights.gov/1722/Dog-Park",
+        "label": "Sterling Heights: Dog Park Registration"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Ann Arbor": {
+    "intro": "Ann Arbor Police partners with Humane Society of Huron Valley for animal services, while HSHV distinguishes injured-animal rescue from collecting a healthy stray. Describe the animal’s condition and the location when asking for help. A missing dog’s release may also require current city licensing and vaccination documentation, so gather those records while confirming the animal’s whereabouts.",
+    "sections": [
+      {
+        "heading": "Choose the right response for the animal",
+        "text": "HSHV’s emergency rescue guidance says it does not pick up healthy stray animals and directs those pickup requests to local police or animal control. Use the rescue guidance for a sick or injured animal rather than assuming every loose dog requires the same team.",
+        "sources": [
+          "https://www.hshv.org/help-rescue/emergency-rescue"
+        ]
+      },
+      {
+        "heading": "Prepare for an impound release",
+        "text": "Ann Arbor’s city page identifies HSHV as the stray housing partner. It says a dog without a current Ann Arbor license needs current rabies proof and a dog license before release. Ask staff what documentation applies to the individual reclaim.",
+        "sources": [
+          "https://www.a2gov.org/police-department/police-services/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does HSHV’s rescue team collect every healthy loose dog?",
+        "answer": "No. Its published emergency rescue page directs healthy-stray pickup requests to local animal control or police.",
+        "sources": [
+          "https://www.hshv.org/help-rescue/emergency-rescue"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hshv.org/help-rescue/emergency-rescue",
+        "label": "HSHV: Emergency Rescue"
+      },
+      {
+        "url": "https://www.a2gov.org/police-department/police-services/animal-control/",
+        "label": "Ann Arbor: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lansing": {
+    "intro": "Capital Area Humane Society near Lansing accepts owned-pet surrender requests by appointment, but does not take strays. The society instead directs found animals to animal control in the county where they were found. That county distinction matters around Lansing, where a regional shelter name does not establish which agency is responsible for a particular street.",
+    "sections": [
+      {
+        "heading": "Request an owned-pet appointment",
+        "text": "CAHS asks owners to begin with a surrender request and wait for an appointment; walk-ins are not accepted. Pet history forms follow the scheduled appointment instructions. The society notes that space and a handling assessment affect admission, so an appointment is not an unconditional acceptance guarantee.",
+        "sources": [
+          "https://adoptlansing.org/pet-services/surrender/"
+        ]
+      },
+      {
+        "heading": "Ask about support before surrender",
+        "text": "CAHS lists a behavior help line and a temporary pet food bank among its assistance options. Explain the actual obstacle to keeping the animal so staff can discuss a relevant program rather than treating every request as immediate shelter admission.",
+        "sources": [
+          "https://adoptlansing.org/pet-services/surrender/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring a found dog to CAHS as a surrender?",
+        "answer": "No. CAHS says it does not accept strays and identifies county animal-control routes for Ingham, Eaton and Clinton counties.",
+        "sources": [
+          "https://adoptlansing.org/pet-services/surrender/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://adoptlansing.org/pet-services/surrender/",
+        "label": "Capital Area Humane Society: Surrender and Assistance"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dearborn": {
+    "intro": "Dearborn dog licensing can be handled through the City Clerk or Friends for Animals of Metro Detroit, according to the city’s resident newsletter. FAMD also operates local shelter services, but a licensing transaction and an animal emergency are different requests. Use the organization’s contact guidance to establish which team should help before visiting the adoption center.",
+    "sections": [
+      {
+        "heading": "Choose a Dearborn licensing route",
+        "text": "The city describes annual dog licensing through either the Clerk’s Office or Friends for Animals of Metro Detroit. Check the current requirements with the chosen office and keep vaccination documents available before starting the transaction.",
+        "sources": [
+          "https://dearborn.gov/sites/default/files/2026-05/FINAL%20cod-newsletter_SS26_1.2%20DIGITAL.pdf"
+        ]
+      },
+      {
+        "heading": "Use the emergency contact instructions",
+        "text": "FAMD’s contact page directs an animal emergency to Dearborn Police when the shelter cannot be reached. That fallback is for getting the concern to the right responder, rather than waiting for an ordinary shelter message or assuming the adoption center is continuously staffed for public visits.",
+        "sources": [
+          "https://www.metrodetroitanimals.org/contact/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Clerk the only place Dearborn lists for dog licenses?",
+        "answer": "No. The city also identifies Friends for Animals of Metro Detroit as a dog-licensing route.",
+        "sources": [
+          "https://dearborn.gov/sites/default/files/2026-05/FINAL%20cod-newsletter_SS26_1.2%20DIGITAL.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dearborn.gov/sites/default/files/2026-05/FINAL%20cod-newsletter_SS26_1.2%20DIGITAL.pdf",
+        "label": "Dearborn: Spring/Summer 2026 Resident Newsletter"
+      },
+      {
+        "url": "https://www.metrodetroitanimals.org/contact/",
+        "label": "Friends for Animals of Metro Detroit: Contact Us"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Livonia": {
+    "intro": "Livonia does not maintain a shelter for animals collected by its Animal Control service. The Police Department says those animals are transported to Michigan Humane in Westland. Report a missing or found pet locally as well as checking the receiving organization, since the city’s incident record and the shelter’s animal record answer different parts of the search.",
+    "sections": [
+      {
+        "heading": "File the Livonia report",
+        "text": "The Police Department asks people to report missing or found dogs and cats to the Public Service Division. Give identifying details and where the animal disappeared or was found, so the local report can be compared with pickup information.",
+        "sources": [
+          "https://livoniapolice.com/bureaus/animal-control/"
+        ]
+      },
+      {
+        "heading": "Check Michigan Humane in Westland",
+        "text": "Livonia identifies Michigan Humane’s Berman Center for Animal Care as the receiving shelter. Confirm current visiting and reclaim arrangements with Michigan Humane before traveling; the absence of a Livonia shelter does not mean the city has no animal-control response.",
+        "sources": [
+          "https://livoniapolice.com/bureaus/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I look for a city-run Livonia shelter after an Animal Control pickup?",
+        "answer": "The city says it has no shelter and transports collected animals to Michigan Humane. Start with the city report and confirm the receiving location.",
+        "sources": [
+          "https://livoniapolice.com/bureaus/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://livoniapolice.com/bureaus/animal-control/",
+        "label": "Livonia Police: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Troy": {
+    "intro": "Troy residents can obtain dog licenses at the Police Records public counter, while animal-control assistance is directed to Oakland County. The city’s new-resident guide separates those two services and reminds owners to leash dogs in public places. Handle the administrative visit and any field-service concern through their respective routes rather than assuming one city counter does both.",
+    "sections": [
+      {
+        "heading": "Take licensing to Police Records",
+        "text": "Troy’s resident packet identifies the Police Records public counter as a place to purchase dog licenses. Check its current counter arrangements before arriving, and ask what records are needed for your dog’s license term.",
+        "sources": [
+          "https://cms6.revize.com/revize/citytroymi/Departments/Community%20Affairs/New%20Resident%20Packet/Full%20Packet_News%20for%20New%20Residents.pdf"
+        ]
+      },
+      {
+        "heading": "Use the county for animal control",
+        "text": "The same city guide directs Troy residents to Oakland County Animal Control for service needs. It also names city parks, school grounds and sidewalks among public places where dogs should be leashed, making an ordinary neighborhood outing different from designated off-leash recreation.",
+        "sources": [
+          "https://cms6.revize.com/revize/citytroymi/Departments/Community%20Affairs/New%20Resident%20Packet/Full%20Packet_News%20for%20New%20Residents.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does visiting Troy Police Records request an animal-control officer?",
+        "answer": "The city lists Police Records for dog-license purchases and Oakland County for animal-control needs. Use the county service contact for an animal incident.",
+        "sources": [
+          "https://cms6.revize.com/revize/citytroymi/Departments/Community%20Affairs/New%20Resident%20Packet/Full%20Packet_News%20for%20New%20Residents.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cms6.revize.com/revize/citytroymi/Departments/Community%20Affairs/New%20Resident%20Packet/Full%20Packet_News%20for%20New%20Residents.pdf",
+        "label": "Troy: News for New Residents"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Farmington Hills": {
+    "intro": "William Grace Dog Park in Farmington Hills requires an orientation and registration before entry. The city offers several ways to view the mandatory orientation, including options at the Costick Center, and directs registration paperwork to The Hawk. Prepare the license, vaccination records and waiver before expecting to receive the park’s access credentials.",
+    "sections": [
+      {
+        "heading": "Complete orientation first",
+        "text": "The required orientation explains dog behavior, visitor responsibilities and the fob-and-tag process. The city provides it online, as a checkout DVD and through the Costick Center’s Conway Hall computer lab. Choose that step before completing the membership visit.",
+        "sources": [
+          "https://www.fhgov.com/facilities/dog-park/"
+        ]
+      },
+      {
+        "heading": "Submit a complete registration packet",
+        "text": "The Hawk accepts the application, waiver and required records through the city’s registration process. The page requests vaccination proof and a current Oakland County dog license, with residency documentation for the local registration route. Check the current resident and nonresident pass options directly.",
+        "sources": [
+          "https://www.fhgov.com/facilities/dog-park/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I report a formal incident at William Grace Dog Park?",
+        "answer": "The city provides a park incident form and asks registered members to complete it within 48 hours. Follow its submission instructions; that administrative report is separate from obtaining urgent assistance.",
+        "sources": [
+          "https://www.fhgov.com/facilities/dog-park/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fhgov.com/facilities/dog-park/",
+        "label": "Farmington Hills: William Grace Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Westland": {
+    "intro": "Michigan Humane’s Berman Center in Westland includes both veterinary services and shelter operations, with distinct entrances and schedules described by the operator. Decide which service you need before arriving. The presence of a shelter does not turn a clinic visit into a surrender appointment, and the veterinary center’s published services should be discussed through its own booking process.",
+    "sections": [
+      {
+        "heading": "Identify the clinic destination",
+        "text": "Michigan Humane’s Westland page distinguishes the veterinary center entrance from the Berman Center shelter lobby. Use the service-specific directions and appointment information when arranging care rather than assuming the adoption entrance is the veterinary reception desk.",
+        "sources": [
+          "https://michiganhumane.org/locations-and-hours/westland/"
+        ]
+      },
+      {
+        "heading": "Check the correct center listing",
+        "text": "Michigan Humane’s location directory identifies Westland’s Berman Center separately from its Detroit, Rochester Hills and Sterling Heights operations. Confirm the Westland location when discussing an appointment or a shelter animal; a system-wide phone number does not establish that every service occurs at every center.",
+        "sources": [
+          "https://michiganhumane.org/locations-and-hours/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Westland’s shelter and clinic schedules interchangeable?",
+        "answer": "No. The operator publishes separate clinic and shelter schedules and identifies their entrances separately. Check the details for the service you intend to use.",
+        "sources": [
+          "https://michiganhumane.org/locations-and-hours/westland/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://michiganhumane.org/locations-and-hours/westland/",
+        "label": "Michigan Humane: Westland Veterinary Center and Berman Center"
+      },
+      {
+        "url": "https://michiganhumane.org/locations-and-hours/",
+        "label": "Michigan Humane: Locations & Hours"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Flint": {
+    "intro": "In the Flint area, Genesee County Animal Control and Humane Society of Genesee County are separate organizations. The humane society’s surrender guidance points people needing immediate intake toward the county facility on Pasadena Avenue, while its own capacity must be discussed first. Confirm the intended organization before transporting an owned pet or asking about public veterinary care.",
+    "sections": [
+      {
+        "heading": "Discuss humane society intake before arrival",
+        "text": "Humane Society of Genesee County describes its surrender process and directs people needing immediate surrender to Genesee County Animal Control in Flint. Ask each organization about the current intake process; a referral is not confirmation that an unannounced admission has been accepted.",
+        "sources": [
+          "https://geneseehumane.org/services/bringing-in-an-animal/"
+        ]
+      },
+      {
+        "heading": "Do not mistake shelter care for a public clinic",
+        "text": "The humane society states that it does not provide veterinary care or sterilization for animals outside its own organization. A pet owner seeking those services needs a separate provider arrangement rather than assuming shelter medical work is available as a public appointment.",
+        "sources": [
+          "https://geneseehumane.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I book my own pet’s veterinary treatment through HSGC?",
+        "answer": "The organization says it does not perform veterinary care for animals that do not belong to it. Contact an appropriate veterinary provider instead.",
+        "sources": [
+          "https://geneseehumane.org/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://geneseehumane.org/services/bringing-in-an-animal/",
+        "label": "Humane Society of Genesee County: Surrender"
+      },
+      {
+        "url": "https://geneseehumane.org/",
+        "label": "Humane Society of Genesee County: Public Service Notice"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Wyoming": {
+    "intro": "Wyoming Dog Park at Marquette Park requires preregistration, including more than vaccination proof. The city asks for a negative fecal examination from the past year and a current county dog license, along with its forms. Arrange registration with Parks & Recreation before visiting the Nagel Avenue enclosure, and plan to collect the access fob in person.",
+    "sections": [
+      {
+        "heading": "Assemble the full dog record",
+        "text": "The membership requirements include listed vaccination records, a completed registration and waiver, a current county license and the negative fecal examination. Review the city’s packet before submitting, since a rabies certificate alone does not complete this park’s paperwork.",
+        "sources": [
+          "https://www.wyomingmi.gov/dogpark"
+        ]
+      },
+      {
+        "heading": "Collect the key before the outing",
+        "text": "The city accepts records and forms through its listed remote submission routes but says key fobs cannot be mailed. The park has separate large- and small-dog runs; all dogs using either run must already be registered members.",
+        "sources": [
+          "https://www.wyomingmi.gov/dogpark",
+          "https://www.wyomingmi.gov/About-Wyoming/City-Departments/Parks-and-Recreation/Parks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Wyoming mail my dog-park key fob after I email the forms?",
+        "answer": "The city specifically says dog-park key fobs cannot be mailed. Arrange collection with Parks & Recreation before your first visit.",
+        "sources": [
+          "https://www.wyomingmi.gov/dogpark"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wyomingmi.gov/dogpark",
+        "label": "Wyoming: Dog Park Registration"
+      },
+      {
+        "url": "https://www.wyomingmi.gov/About-Wyoming/City-Departments/Parks-and-Recreation/Parks",
+        "label": "Wyoming: Parks and Dog Park Facilities"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rochester Hills": {
+    "intro": "Michigan Humane’s Rochester Hills location is a veterinary center with its own appointment process. Its operator describes general practice, wellness packages, surgery and dentistry there, rather than presenting the location as interchangeable with every Michigan Humane adoption center. Confirm the service and center name when booking so a system-wide inquiry reaches the team you need.",
+    "sections": [
+      {
+        "heading": "Ask for the Rochester Hills service",
+        "text": "The clinic page describes general veterinary practice and lists services organized around puppies, kittens and adult pets. Discuss the individual pet and requested appointment with the clinic; published package descriptions do not establish what treatment a particular animal needs.",
+        "sources": [
+          "https://michiganhumane.org/locations-and-hours/rochester-hills-veterinary-clinic/"
+        ]
+      },
+      {
+        "heading": "Prepare for procedure booking",
+        "text": "Michigan Humane’s veterinary-care guidance requires a deposit when booking sterilization and dental procedure appointments. Ask about the current forms, estimate and deposit for the Rochester Hills appointment before arranging transport or assuming an inquiry has secured a procedure date.",
+        "sources": [
+          "https://michiganhumane.org/vet-care/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a general inquiry reserve a Rochester Hills dental procedure?",
+        "answer": "Michigan Humane says a deposit is required to book dental and spay/neuter procedure appointments. Confirm the booking steps with the veterinary team.",
+        "sources": [
+          "https://michiganhumane.org/vet-care/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://michiganhumane.org/locations-and-hours/rochester-hills-veterinary-clinic/",
+        "label": "Michigan Humane: Rochester Hills Veterinary Center"
+      },
+      {
+        "url": "https://michiganhumane.org/vet-care/",
+        "label": "Michigan Humane: Veterinary Care"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Southfield": {
+    "intro": "Southfield city pet licensing covers cats as well as dogs and is handled through the Police Records Bureau. The city Animal Warden is a separate police service for animal complaints. Use the City of Southfield instructions for a city address: Southfield Township’s animal-control arrangements belong to a different jurisdiction despite the similar name.",
+    "sections": [
+      {
+        "heading": "License both cats and dogs with the city",
+        "text": "Southfield directs residents to Police Records for city cat and dog licenses. This is distinct from a general Oakland County dog-license transaction or a Southfield Township application. Check the city’s current records guidance and gather the documents it requests.",
+        "sources": [
+          "https://www.cityofsouthfield.com/departments/police-department/animal-control"
+        ]
+      },
+      {
+        "heading": "Describe where wildlife is causing trouble",
+        "text": "The city Animal Warden lists wildlife in living areas among its concerns, while ordinary outdoor wildlife complaints generally receive deterrence advice rather than removal. Explain whether the animal is inside a living area or simply visiting a yard when requesting guidance.",
+        "sources": [
+          "https://www.cityofsouthfield.com/departments/police-department/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Southfield’s city licensing rules include cats?",
+        "answer": "Yes. The City of Southfield explicitly requires both cats and dogs to be licensed through its Police Records Bureau.",
+        "sources": [
+          "https://www.cityofsouthfield.com/departments/police-department/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofsouthfield.com/departments/police-department/animal-control",
+        "label": "City of Southfield: Animal Control and Pet Licensing"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kalamazoo": {
+    "intro": "Kalamazoo County’s lost-pet guidance includes a useful first check for a found dog wearing a county license: its online license lookup can help identify the owner. Keep that reunion task separate from surrendering an owned pet. The county describes surrender intake as dependent on space, so completing a request does not create unlimited walk-in capacity.",
+    "sections": [
+      {
+        "heading": "Use a visible county license",
+        "text": "The county’s Lost & Found guidance points finders to its Dog License Lookup Tool when an animal wears a Kalamazoo County tag. Owners can also check with Animal Services & Enforcement about animals brought in. Describe the tag and animal carefully when seeking a match.",
+        "sources": [
+          "https://www.kalcounty.gov/ac/Lost_Found_Pets.htm"
+        ]
+      },
+      {
+        "heading": "Confirm owned-pet intake arrangements",
+        "text": "The surrender page says pets are accepted as space permits and explains that ownership transfers to Animal Services upon surrender. Discuss options and the actual intake arrangement before bringing an owned animal, especially when seeking help rather than transferring ownership.",
+        "sources": [
+          "https://www.kalcounty.gov/196/Surrender-Your-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a surrender request guarantee immediate space at the county shelter?",
+        "answer": "No. Kalamazoo County says surrendered-pet intake depends on available space. Confirm arrangements directly before transporting the animal.",
+        "sources": [
+          "https://www.kalcounty.gov/196/Surrender-Your-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kalcounty.gov/ac/Lost_Found_Pets.htm",
+        "label": "Kalamazoo County: Lost & Found Pets"
+      },
+      {
+        "url": "https://www.kalcounty.gov/196/Surrender-Your-Pet",
+        "label": "Kalamazoo County: Surrender Your Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Novi": {
+    "intro": "Novi Dog Park access starts with an orientation video, quiz and membership application. The city also requires current vaccination and dog-license records before issuing the entry fob. Located behind the Novi Ice Arena, the enclosure includes a small or timid dog area, making the registration process and choice of space part of planning the visit.",
+    "sections": [
+      {
+        "heading": "Finish the course and records",
+        "text": "New members watch the city’s video, take its quiz and submit the application with vaccination proof and a current dog license. Renewal also requires updated records, including a license tag image or receipt showing the current license number.",
+        "sources": [
+          "https://cityofnovi.org/parks/parks-and-recreation-facilities/parks-list/novi-dog-park/"
+        ]
+      },
+      {
+        "heading": "Plan the gate and dog area",
+        "text": "The city describes key-fob entry and a separate area for small or timid dogs. Parking is available at the park and the Novi Ice Arena. Obtain the fob through the membership process before expecting to enter the enclosure.",
+        "sources": [
+          "https://cityofnovi.org/parks/parks-and-recreation-facilities/parks-list/novi-dog-park/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do renewals require a current dog-license record?",
+        "answer": "Yes. Novi asks renewing members for vaccination records and a tag picture or receipt showing the current county or city dog-license number.",
+        "sources": [
+          "https://cityofnovi.org/parks/parks-and-recreation-facilities/parks-list/novi-dog-park/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cityofnovi.org/parks/parks-and-recreation-facilities/parks-list/novi-dog-park/",
+        "label": "Novi: Dog Park Membership"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pontiac": {
+    "intro": "Michigan Animal Rescue League in Pontiac arranges animal meetings only after reviewing an adoption application. Applying does not reserve the pet: MARL accepts multiple applications and says it cannot hold animals. Start with the individual animal’s listing, then wait for the adoption team to discuss availability and arrange a meeting rather than planning a walk-in introduction.",
+    "sections": [
+      {
+        "heading": "Apply for the animal that interests you",
+        "text": "MARL’s process starts with its online application. The team reviews the information and contacts the applicant about next steps or a change in the animal’s availability. Some animals have additional placement requirements, so read the individual listing closely.",
+        "sources": [
+          "https://marl.org/adopt/process-application/"
+        ]
+      },
+      {
+        "heading": "Wait for the scheduled introduction",
+        "text": "All animal visits and adoptions are by appointment arranged after application review. MARL bases placement on the individual animal’s needs and says submitting a form guarantees neither a hold nor adoption. Applicants must also meet its identification and minimum-age requirements.",
+        "sources": [
+          "https://marl.org/adopt/process-application/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will MARL hold a Pontiac adoption pet while my application is reviewed?",
+        "answer": "No. MARL states that it cannot hold animals and may consider multiple applications for the same pet.",
+        "sources": [
+          "https://marl.org/adopt/process-application/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://marl.org/adopt/process-application/",
+        "label": "Michigan Animal Rescue League: Process & Application"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Taylor": {
+    "intro": "Taylor operates its own municipal animal shelter, with services that include lost-and-found intake, adoption, licensing and city animal rescue. For an animal-control concern outside shelter business hours, the city publishes a separate Police nonemergency route. Distinguish that response request from visiting to meet an adoptable animal, especially because different city pages can list different visiting schedules.",
+    "sections": [
+      {
+        "heading": "Start with the municipal shelter",
+        "text": "Taylor’s Animal Shelter page identifies city services for loose or neglected animals as well as shelter intake and adoption. Tell staff whether you are reporting an animal concern, checking for your missing pet or asking about an adoption; those requests need different follow-up.",
+        "sources": [
+          "https://www.cityoftaylor.com/220/Animal-Shelter"
+        ]
+      },
+      {
+        "heading": "Use the after-hours contact route",
+        "text": "The city’s shelter directory directs animal-control concerns outside business hours to Taylor Police’s nonemergency line. For an adoption visit, check the current Animals Available for Adoption page and confirm with staff before traveling rather than relying on an older FAQ schedule.",
+        "sources": [
+          "https://cityoftaylor.com/m/directory/department?did=70",
+          "https://www.cityoftaylor.com/1177/Animals-Available-for-Adoption"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Whom does Taylor list for animal-control concerns after shelter hours?",
+        "answer": "The city’s Animal Shelter directory directs those concerns to Taylor Police nonemergency dispatch. Use the current directory contact.",
+        "sources": [
+          "https://cityoftaylor.com/m/directory/department?did=70"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoftaylor.com/220/Animal-Shelter",
+        "label": "Taylor: Animal Shelter"
+      },
+      {
+        "url": "https://cityoftaylor.com/m/directory/department?did=70",
+        "label": "Taylor: Animal Shelter Directory"
+      },
+      {
+        "url": "https://www.cityoftaylor.com/1177/Animals-Available-for-Adoption",
+        "label": "Taylor: Animals Available for Adoption"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dearborn Heights": {
+    "intro": "Dearborn Heights sends strays to Michigan Humane in Westland for holding, according to the city’s Ordinance Enforcement and Animal Control page. That receiving arrangement differs from nearby Dearborn’s shelter partner. Begin with the correct city incident location, then check Michigan Humane’s reclaim information if your animal may have been collected in Dearborn Heights.",
+    "sections": [
+      {
+        "heading": "Check the Westland holding partner",
+        "text": "The city names Michigan Humane’s Westland location as its stray holding facility. Contact the receiving organization about a possible match and current reclaim arrangements rather than assuming the animal remains at a Dearborn Heights municipal shelter.",
+        "sources": [
+          "https://www.dearbornheightsmi.gov/307/Ordinance-Enforcement-Animal-Control"
+        ]
+      },
+      {
+        "heading": "Separate domestic-animal concerns from wildlife",
+        "text": "Dearborn Heights says its Animal Control service does not handle nuisance wildlife such as raccoons or groundhogs and directs those matters to private assistance. Its page separately links Michigan Humane’s community-cat resources for residents asking about colony management.",
+        "sources": [
+          "https://www.dearbornheightsmi.gov/307/Ordinance-Enforcement-Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Dearborn Heights lost pet necessarily go to the Dearborn shelter?",
+        "answer": "No. Dearborn Heights identifies Michigan Humane in Westland as its stray holding partner. Use the actual pickup city when tracing the animal.",
+        "sources": [
+          "https://www.dearbornheightsmi.gov/307/Ordinance-Enforcement-Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dearbornheightsmi.gov/307/Ordinance-Enforcement-Animal-Control",
+        "label": "Dearborn Heights: Ordinance Enforcement and Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Clair Shores": {
+    "intro": "St. Clair Shores dog licensing uses Macomb County’s system. The city’s online service guide explains the documents for online or mailed applications, while its Police page also describes local issuance on the county’s behalf. Use St. Clair Shores and Macomb County guidance together; St. Clair County is a different county with a similarly named animal-control service.",
+    "sections": [
+      {
+        "heading": "Gather the licensing documents",
+        "text": "The city’s licensing guide requests a current rabies certificate and evidence of sterilization when that information is not on the certificate. Its online route permits electronic payment, while the mail route requires the corresponding paperwork and payment to the county.",
+        "sources": [
+          "https://stclairshoresmi.qscend.com/311/knowledgebase/article/588"
+        ]
+      },
+      {
+        "heading": "Check the chosen submission route",
+        "text": "St. Clair Shores Police describes an agreement to issue dog licenses for Macomb County and notes that county application cards can also be mailed directly. Confirm the current local counter arrangements before visiting, or follow the county-linked online instructions.",
+        "sources": [
+          "https://scsmi.net/240/Police"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should St. Clair Shores residents use St. Clair County Animal Control for this license?",
+        "answer": "No. St. Clair Shores’ own guide identifies Macomb County Animal Control as its dog-licensing agency.",
+        "sources": [
+          "https://stclairshoresmi.qscend.com/311/knowledgebase/article/588"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://stclairshoresmi.qscend.com/311/knowledgebase/article/588",
+        "label": "St. Clair Shores: Apply for a Dog License"
+      },
+      {
+        "url": "https://scsmi.net/240/Police",
+        "label": "St. Clair Shores Police: Dog Licensing"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Royal Oak": {
+    "intro": "Royal Oak Animal Shelter operates by appointment for lost-pet reunions, approved adoption meetings and donations. The city separates shelter appointments from reports needing animal-control response, which go through Police nonemergency dispatch. If your pet is missing, the shelter also requests a PawBoost post link by email so staff can share the report and compare incoming information.",
+    "sections": [
+      {
+        "heading": "Send the shelter a searchable lost-pet report",
+        "text": "Royal Oak asks owners to post their missing animal on PawBoost and email the link to the shelter. Staff describe sharing that post and contacting owners when an intake or other information matches. Arrange reclaim with the shelter instead of assuming an unrestricted walk-in visit.",
+        "sources": [
+          "https://romi.gov/362/Animal-Shelter"
+        ]
+      },
+      {
+        "heading": "Request the correct appointment",
+        "text": "Adoption, foster and volunteer applications and animal meetings are arranged by email. The shelter currently states that it is not accepting surrenders and offers rehoming suggestions by email, so an adoption appointment should not be used as an owned-pet intake plan.",
+        "sources": [
+          "https://romi.gov/362/Animal-Shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I email the shelter to report a loose dog needing response?",
+        "answer": "Royal Oak directs stray-dog and animal complaint reports to Police nonemergency dispatch. Shelter email is used for its listed appointment and information requests.",
+        "sources": [
+          "https://romi.gov/362/Animal-Shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://romi.gov/362/Animal-Shelter",
+        "label": "Royal Oak: Animal Shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kentwood": {
+    "intro": "Kentwood residents are within Kent County Animal Control’s service area, which the Sheriff’s Office describes as covering every city and township in the county. The county also distinguishes its officers from the Animal Shelter. Decide whether you need a response at an address, information about an animal already housed, or a local barking-complaint route before contacting an office.",
+    "sections": [
+      {
+        "heading": "Request field assistance through the county",
+        "text": "Kent County’s Animal Control page provides Sheriff’s dispatch information for nonemergency concerns and a specific route for found dogs. It identifies the Animal Control officers and the Animal Shelter as separate services, even though both are involved in reuniting pets with owners.",
+        "sources": [
+          "https://www.kentcountymi.gov/913/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Route a barking complaint locally",
+        "text": "The county says barking complaints are usually handled by the local city, village or township and directs residents to local law enforcement. Describe the Kentwood address and type of complaint instead of treating every recurring noise issue as a shelter intake question.",
+        "sources": [
+          "https://www.kentcountymi.gov/913/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Kent County Animal Control exclude Kentwood because it is a city?",
+        "answer": "No. The county states that its officers serve all Kent County cities and townships. Its guidance still distinguishes local barking complaints and shelter business from field service.",
+        "sources": [
+          "https://www.kentcountymi.gov/913/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kentcountymi.gov/913/Animal-Control",
+        "label": "Kent County Sheriff: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Battle Creek": {
+    "intro": "Battle Creek’s city licensing requirement includes cats as well as dogs. The city uses DocuPet for online registration and also offers phone and City Hall options, so residents can choose a route that fits their household. Keep the city process distinct from a general Calhoun County dog-license application when licensing a pet kept inside Battle Creek city limits.",
+    "sections": [
+      {
+        "heading": "Choose the city registration channel",
+        "text": "Battle Creek links its DocuPet portal and downloadable application, provides a phone route and identifies the Treasurer’s Office at City Hall for in-person service. Check the current required documents and term options through those city-linked instructions.",
+        "sources": [
+          "https://www.battlecreekmi.gov/673/Pet-Licensing-Dogs-Cats"
+        ]
+      },
+      {
+        "heading": "Include the household’s cats",
+        "text": "The city’s pet-licensing page expressly applies to both dogs and cats, with annual and three-year licensing described. Do not assume a county dog-license reminder covers the complete city household requirement; review each pet’s city registration and current records.",
+        "sources": [
+          "https://www.battlecreekmi.gov/673/Pet-Licensing-Dogs-Cats"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Battle Creek cats included in pet licensing?",
+        "answer": "Yes. Battle Creek states that dogs and cats within city limits must be licensed. Its linked city portal and Treasurer’s Office instructions provide the registration routes.",
+        "sources": [
+          "https://www.battlecreekmi.gov/673/Pet-Licensing-Dogs-Cats"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.battlecreekmi.gov/673/Pet-Licensing-Dogs-Cats",
+        "label": "Battle Creek: Pet Licensing, Dogs & Cats"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

@@ -1,0 +1,2265 @@
+{
+  "Jacksonville": {
+    "intro": "Jacksonville Animal Care & Protective Services combines shelter care with field animal-service response. The city also provides a community missing-animal section with map locations. Start with that lost-and-found information for a missing pet, and use the officer service for an animal incident rather than treating every request as an adoption inquiry.",
+    "sections": [
+      {
+        "heading": "Use the community missing-pet information",
+        "text": "Jacksonville describes a section where residents can see animals reported missing and their map locations. Check that information alongside shelter records; a community report and an animal physically at the shelter are different kinds of evidence.",
+        "sources": [
+          "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/"
+        ]
+      },
+      {
+        "heading": "Field calls are prioritized through dispatch",
+        "text": "The city explains that its dispatcher connects public reports with Animal Services Officers. Give the animal’s condition and exact location so staff can distinguish a welfare concern, an injured stray and another type of service request.",
+        "sources": [
+          "https://www.jacksonville.gov/departments/administrative-services/animal-care-and-protective-services/shelter-info/animal-services-officers"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is ACPS only an adoption shelter?",
+        "answer": "No. Jacksonville describes it as an animal-welfare and public-safety agency with field officers and dispatch as well as shelter programs.",
+        "sources": [
+          "https://www.jacksonville.gov/departments/administrative-services/animal-care-and-protective-services/shelter-info/animal-services-officers"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.jacksonville.gov/departments/administrative-services/animal-care-and-protective-services/shelter-info/animal-services-officers",
+        "label": "Jacksonville.gov - Animal Services Officers"
+      },
+      {
+        "url": "https://www.jacksonville.gov/departments/office-of-administrative-services/animal-care-and-protective-services/",
+        "label": "Jacksonville.gov - Animal Care and Protective Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Miami": {
+    "intro": "Miami-Dade Animal Services publishes contacts organized by task, including adoption, lost pets and other animal-service requests. Use the relevant department before making a trip: county services can involve different facilities and visit arrangements. A pet-adoption location listed for the region is not automatically the correct destination for reclaim or owner surrender.",
+    "sections": [
+      {
+        "heading": "Choose the service before the destination",
+        "text": "The county contact page identifies its Pet Adoption and Protection Center and other animal-resource contacts. Tell staff whether you are looking for your own pet, asking about an available animal or arranging another service so they can confirm the destination.",
+        "sources": [
+          "https://www.miamidade.gov/global/animals/contact.page"
+        ]
+      },
+      {
+        "heading": "Ask for accessibility help when needed",
+        "text": "Miami-Dade publishes an assistance contact for people needing disability-related help to participate in Animal Services programs. Arrange that support with the department before a visit rather than relying on a third-party listing’s access description.",
+        "sources": [
+          "https://www.miamidade.gov/global/animals/contact.page"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I use any Miami-Dade adoption location for every animal-service task?",
+        "answer": "Do not assume so. The county publishes task-specific contacts; confirm the receiving facility and visit arrangements for your request.",
+        "sources": [
+          "https://www.miamidade.gov/global/animals/contact.page"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.miamidade.gov/global/animals/contact.page",
+        "label": "Contact Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tampa": {
+    "intro": "Tampa’s city website directs animal-related enforcement to Hillsborough County’s Animal Control Division of Code Enforcement. That service includes Tampa, Temple Terrace and Plant City. For a city animal complaint, use the county response route rather than expecting the City of Tampa’s ordinary property-code report to handle animal welfare.",
+    "sections": [
+      {
+        "heading": "Use the county enforcement route",
+        "text": "Tampa identifies injured or sick strays, bite and dangerous-dog reports, and cruelty or neglect among the county division’s work. Describe the location and incident so staff can identify the appropriate response.",
+        "sources": [
+          "https://www.tampa.gov/service/animal-services-hillsborough-county"
+        ]
+      },
+      {
+        "heading": "Plan pet evacuation separately",
+        "text": "Tampa’s hurricane page says county pet-friendly public shelters are a last resort with limited capacity. It also warns that pets may be housed separately from their owners, so arrange a pet evacuation plan before a storm instead of treating a shelter listing as a boarding reservation.",
+        "sources": [
+          "https://www.tampa.gov/emergency-management/hurricane-information/hurricanes"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Tampa’s animal-enforcement route include city addresses?",
+        "answer": "Yes. The city’s page explicitly includes Tampa within the Hillsborough County animal-enforcement service it describes.",
+        "sources": [
+          "https://www.tampa.gov/service/animal-services-hillsborough-county"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tampa.gov/service/animal-services-hillsborough-county",
+        "label": "Tampa — Hillsborough County animal-service route"
+      },
+      {
+        "url": "https://www.tampa.gov/emergency-management/hurricane-information/hurricanes",
+        "label": "Tampa — hurricane and pet-shelter planning"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Orlando": {
+    "intro": "Orlando’s guide to city codes identifies Orange County Animal Control as the agency regulating animal issues within Orlando. That helps separate an animal complaint from an ordinary city code-enforcement case. Use the county animal-service contact for the animal issue and confirm any shelter visit with Orange County Animal Services.",
+    "sections": [
+      {
+        "heading": "Animal issues have a county route",
+        "text": "The city’s code guide explicitly directs animal-control violation questions to Orange County. Do not assume an Orlando property-code report also requests an animal-control officer.",
+        "sources": [
+          "https://www.orlando.gov/Our-Government/Departments-Offices/Economic-Development/Code-Enforcement/Citizens-Guide-to-City-of-Orlando-Codes"
+        ]
+      },
+      {
+        "heading": "Use the county shelter’s own information",
+        "text": "Orange County Animal Services publishes its animal-welfare and shelter services on OCnetPets. Choose the county’s current information when asking about animals in care rather than relying on a rescue directory labeled simply “Orlando.”",
+        "sources": [
+          "https://www.ocnetpets.com/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Orlando identify a city or county animal-control agency?",
+        "answer": "Its city code guide identifies Orange County Animal Control for animal issues in Orlando.",
+        "sources": [
+          "https://www.orlando.gov/Our-Government/Departments-Offices/Economic-Development/Code-Enforcement/Citizens-Guide-to-City-of-Orlando-Codes"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.orlando.gov/Our-Government/Departments-Offices/Economic-Development/Code-Enforcement/Citizens-Guide-to-City-of-Orlando-Codes",
+        "label": "Orlando — city code guide and animal-control referral"
+      },
+      {
+        "url": "https://www.ocnetpets.com/",
+        "label": "Orange County Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Port St. Lucie": {
+    "intro": "Port St. Lucie’s pet-emergency guidance makes a practical point for storm planning: city Animal Control does not board pets. Arrange a boarding or evacuation option separately, and keep the animal’s identification and veterinary records ready. The city’s Animal Control service is distinct from a commercial kennel or the county humane society.",
+    "sections": [
+      {
+        "heading": "Reserve care rather than assuming boarding",
+        "text": "The city advises owners to ask a veterinarian or boarding facility about availability and pickup arrangements before a storm. Its own Animal Control operation is not an emergency boarding business.",
+        "sources": [
+          "https://www.cityofpsl.com/Government/Your-City-Government/Departments/Emergency-Management/Hurricanes-and-Storms/Pets-and-Animals"
+        ]
+      },
+      {
+        "heading": "Put identification on the carrier",
+        "text": "Port St. Lucie recommends a carrier identification card with owner contact details and vaccination records in the pet kit. Check the microchip registration as well: the city says animals turned in to Animal Control are scanned for contact information.",
+        "sources": [
+          "https://www.cityofpsl.com/Government/Your-City-Government/Departments/Emergency-Management/Hurricanes-and-Storms/Pets-and-Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Port St. Lucie Animal Control board my pet during a storm?",
+        "answer": "The city’s pet-emergency page expressly says Animal Control does not board animals.",
+        "sources": [
+          "https://www.cityofpsl.com/Government/Your-City-Government/Departments/Emergency-Management/Hurricanes-and-Storms/Pets-and-Animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofpsl.com/Government/Your-City-Government/Departments/Emergency-Management/Hurricanes-and-Storms/Pets-and-Animals",
+        "label": "Port St. Lucie — pets, identification and evacuation planning"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Petersburg": {
+    "intro": "Pinellas County’s pet-license directory lists participating veterinary offices in St. Petersburg, offering a local way to obtain a county license while arranging veterinary care. Check participation before a visit; appearing in that directory describes a licensing service, not a PetsInMyCity clinical recommendation or a promise that a practice accepts new patients.",
+    "sections": [
+      {
+        "heading": "Ask whether the veterinary office issues tags",
+        "text": "The county identifies participating clinics as a route to a pet license and includes St. Petersburg addresses. Ask the office which documentation it needs and whether it still handles the county transaction.",
+        "sources": [
+          "https://pinellas.gov/vetpetlicenses/"
+        ]
+      },
+      {
+        "heading": "Lost-pet searching is a separate task",
+        "text": "Pinellas County’s lost-and-found page links a photo-based reporting and search service. Use that report and shelter checks for a missing animal; visiting a license reseller does not tell you whether the animal has entered a shelter.",
+        "sources": [
+          "https://pinellas.gov/lost-and-found"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the county list St. Petersburg offices selling pet licenses?",
+        "answer": "Yes. Pinellas County’s veterinary license directory includes St. Petersburg practices; confirm current participation directly.",
+        "sources": [
+          "https://pinellas.gov/vetpetlicenses/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pinellas.gov/vetpetlicenses/",
+        "label": "Pinellas County — veterinary pet-license participants"
+      },
+      {
+        "url": "https://pinellas.gov/lost-and-found",
+        "label": "Pinellas County — lost-and-found resources"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cape Coral": {
+    "intro": "Cape Coral distinguishes dead-animal removal on public land from removal on private property. Public-road and right-of-way reports can go through the city’s 311 process; private-property removal is the owner’s responsibility. Live domestic-animal concerns have a separate Lee County Animal Services route that explicitly includes Cape Coral.",
+    "sections": [
+      {
+        "heading": "Give the exact public location",
+        "text": "The city’s dead-animal guidance identifies roads, rights-of-way, parks and other public land for its reporting process. Say whether the animal is on the road, the public verge or private property so staff can identify responsibility.",
+        "sources": [
+          "https://www.capecoral.gov/departments/public_works/general_support_services_division/solid_waste/dead_animal_removal.php"
+        ]
+      },
+      {
+        "heading": "Use animal services for a live animal",
+        "text": "Lee County names Cape Coral in its domestic-animal service area. A live injured or stray animal needs that service’s instructions rather than a sanitation removal request.",
+        "sources": [
+          "https://www.leefl.gov/184/Learn-About-Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will the city collect a dead animal from private property?",
+        "answer": "Cape Coral’s published guidance says private-property removal is the property owner’s responsibility.",
+        "sources": [
+          "https://www.capecoral.gov/departments/public_works/general_support_services_division/solid_waste/dead_animal_removal.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.capecoral.gov/departments/public_works/general_support_services_division/solid_waste/dead_animal_removal.php",
+        "label": "Dead Animal Removal | Cape Coral, FL"
+      },
+      {
+        "url": "https://www.leefl.gov/184/Learn-About-Animal-Services",
+        "label": "Learn About Animal Services | Lee County, FL"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hialeah": {
+    "intro": "Hialeah’s animal-abuse page directs residents to Miami-Dade Animal Services’ Anti-Cruelty Investigations Unit. That county investigative route is different from asking about an adoptable animal. Describe what happened and where the animal is located, and use the official reporting instructions rather than treating a shelter listing as a complaint channel.",
+    "sections": [
+      {
+        "heading": "Use the anti-cruelty reporting route",
+        "text": "The city identifies the county unit as responding across Miami-Dade to suspected abuse or neglect. Keep the incident location and factual observations together when reporting so staff can distinguish the welfare concern from a general animal inquiry.",
+        "sources": [
+          "https://www.hialeahfl.gov/886/Report-Animal-Abuse"
+        ]
+      },
+      {
+        "heading": "Separate investigation from shelter intake",
+        "text": "Hialeah’s page also describes Miami-Dade’s Pet Adoption and Protection Center. Its role caring for lost or abandoned animals does not mean an adoption request is the correct way to initiate a cruelty investigation.",
+        "sources": [
+          "https://www.hialeahfl.gov/886/Report-Animal-Abuse"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which investigative service does Hialeah name for animal abuse?",
+        "answer": "The city’s reporting page identifies Miami-Dade Animal Services’ Anti-Cruelty Investigations Unit.",
+        "sources": [
+          "https://www.hialeahfl.gov/886/Report-Animal-Abuse"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hialeahfl.gov/886/Report-Animal-Abuse",
+        "label": "Reporting Animal Abuse & Neglect | Hialeah, FL"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tallahassee": {
+    "intro": "Tallahassee’s found-pet guidance asks finders to check identification, arrange a microchip scan and submit a found report with a photograph before rehoming an animal. If the finder cannot continue caring for it after those steps, the city asks them to call for an intake appointment. An online post alone does not complete that local process.",
+    "sections": [
+      {
+        "heading": "Create an identifiable found report",
+        "text": "Animal Services provides a Found Pet Report and an email route for the form and photograph. It also asks finders to search missing-animal descriptions so a pet may reconnect with an existing report.",
+        "sources": [
+          "https://wwwt.talgov.com/animals/asc-found"
+        ]
+      },
+      {
+        "heading": "Arrange intake rather than arriving unannounced",
+        "text": "The found-pet page directs finders who cannot keep caring for the animal to call and schedule surrender. It separately identifies Consolidated Dispatch for an after-hours emergency involving a sick or injured stray needing immediate care.",
+        "sources": [
+          "https://wwwt.talgov.com/animals/asc-found"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Tallahassee ask a finder to book shelter intake?",
+        "answer": "Yes. Its found-pet guidance says to call for an appointment if reunification steps are unsuccessful and the finder cannot care for the animal.",
+        "sources": [
+          "https://wwwt.talgov.com/animals/asc-found"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://wwwt.talgov.com/animals/asc-found",
+        "label": "Tallahassee — found-pet reports and intake steps"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fort Lauderdale": {
+    "intro": "Broward County Animal Care’s main shelter is in Fort Lauderdale, with separate adoption and admissions lobbies. Choose the task before planning a visit: adopting, finding a missing pet and arranging intake are different services. Check the county’s live notices for clinic availability rather than assuming a shelter’s public opening means every veterinary program is operating.",
+    "sections": [
+      {
+        "heading": "Adoptions and admissions are distinct",
+        "text": "The county’s location information labels the two public lobbies separately. Ask staff where to go for your animal and request instead of treating an adoption visit as confirmation of intake arrangements.",
+        "sources": [
+          "https://www.broward.org/Animal"
+        ]
+      },
+      {
+        "heading": "Check clinic notices before travel",
+        "text": "Broward’s page publishes program alerts as well as shelter details. Review the current clinic status and appointment instructions before making a veterinary-service trip; a program link is not a guaranteed appointment.",
+        "sources": [
+          "https://www.broward.org/Animal"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the shelter’s public opening guarantee a clinic appointment?",
+        "answer": "No. Broward publishes clinic availability separately; check the current program notice and appointment route.",
+        "sources": [
+          "https://www.broward.org/Animal"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.broward.org/Animal",
+        "label": "Broward County — Animal Care services and notices"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pembroke Pines": {
+    "intro": "Pembroke Pines Police’s Animal Assistance Program helps reunite pets rescued in the city with their owners and works with local rescues when owners cannot be found. If your pet is missing, the city specifically asks you to check with police and the Pooches in Pines information, alongside Broward County’s animal records.",
+    "sections": [
+      {
+        "heading": "Check the city’s police rescue program",
+        "text": "The program is run by volunteer employees of the police department. The city links Pooches in Pines for rescued and adoptable animals; a pet might be connected to that local effort before it appears in a county shelter search.",
+        "sources": [
+          "https://www.ppines.com/539/Animal-Assistance-Program"
+        ]
+      },
+      {
+        "heading": "Search more than one local record",
+        "text": "Pembroke Pines also recommends contacting Broward County Animal Control. Give the same photograph and last-seen details to both services so the city rescue inquiry and county search describe the same missing animal.",
+        "sources": [
+          "https://www.ppines.com/539/Animal-Assistance-Program"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is there a city-specific missing-pet contact beyond Broward County?",
+        "answer": "Yes. Pembroke Pines asks owners to contact police to see whether its Animal Assistance Program rescued the animal.",
+        "sources": [
+          "https://www.ppines.com/539/Animal-Assistance-Program"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ppines.com/539/Animal-Assistance-Program",
+        "label": "Pembroke Pines — Police Animal Assistance Program"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hollywood": {
+    "intro": "Hollywood routes a dead animal in a public right-of-way or swale to Public Works, while sick or injured animals have separate animal-care and police contacts. Private-property removal is the property owner’s responsibility. Describe both the animal’s condition and location so a sanitation request is not mistaken for a live-animal welfare report.",
+    "sections": [
+      {
+        "heading": "Public removal belongs with Public Works",
+        "text": "Hollywood’s contact page identifies public rights-of-way and swales for city dead-animal removal. It expressly distinguishes private property, where the city does not provide the same removal service.",
+        "sources": [
+          "https://hollywoodfl.org/110/Contact-Us"
+        ]
+      },
+      {
+        "heading": "Use the live-animal assistance route",
+        "text": "For sick or injured animals, the city lists Broward County Animal Care or Hollywood Police’s non-emergency contact, with separate after-hours instructions. Follow that current route instead of submitting only a road-maintenance report.",
+        "sources": [
+          "https://hollywoodfl.org/110/Contact-Us"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I report a sick animal as a Public Works pickup?",
+        "answer": "Hollywood gives sick or injured animals a separate animal-care/police contact route; Public Works removal concerns dead animals on public land.",
+        "sources": [
+          "https://hollywoodfl.org/110/Contact-Us"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hollywoodfl.org/110/Contact-Us",
+        "label": "Hollywood — animal removal and assistance contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gainesville": {
+    "intro": "Alachua County Animal Resources and Care publishes community-service information for Gainesville-area owners, including pet licensing, microchipping and rabies vaccination services. Ask the county office about the exact program and current arrangements before visiting. A shelter’s community program is different from a full-service veterinary practice or a guaranteed same-day appointment.",
+    "sections": [
+      {
+        "heading": "Ask about the specific community service",
+        "text": "The county resource page names licensing, microchipping and vaccination among its community services. Describe which task you need so staff can explain the current documentation, eligibility and visit arrangements.",
+        "sources": [
+          "https://origin.alachuacounty.gov/departments/animal-services/pet-resources/"
+        ]
+      },
+      {
+        "heading": "Keep identification tasks connected",
+        "text": "When arranging a microchip or license service, check the owner contact information on each record. The county lists those services separately, so completing one should not be assumed to update the other automatically.",
+        "sources": [
+          "https://origin.alachuacounty.gov/departments/animal-services/pet-resources/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the county publish microchipping information?",
+        "answer": "Yes. Alachua County’s pet-resource page lists microchipping among its community services and asks residents to contact the office for details.",
+        "sources": [
+          "https://origin.alachuacounty.gov/departments/animal-services/pet-resources/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://origin.alachuacounty.gov/departments/animal-services/pet-resources/",
+        "label": "Pet Resources | Alachua County"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Palm Bay": {
+    "intro": "Brevard County Sheriff’s Office Animal Services covers animal complaints across the county and publishes a separate pet-license service. Its licensing directory includes participating Palm Bay veterinary offices. Use the enforcement route for an animal concern, and confirm a participating office’s tag service when arranging registration.",
+    "sections": [
+      {
+        "heading": "Licensing can be a local veterinary-office task",
+        "text": "The Sheriff’s Office says tags are available through its named licensing provider and participating veterinarians. Check its current directory for Palm Bay locations and ask which records the office needs before visiting.",
+        "sources": [
+          "https://www.brevardsheriff.com/animal-services/animal-tags-licenses/"
+        ]
+      },
+      {
+        "heading": "Do not confuse tags with field response",
+        "text": "The county Animal Services unit includes investigators, enforcement officers and the Animal Care Center. A license reseller does not dispatch those officers; report an animal incident through the Sheriff’s Office’s published animal-service route.",
+        "sources": [
+          "https://www.brevardsheriff.com/animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I obtain a county tag through a Palm Bay veterinary office?",
+        "answer": "The Sheriff’s Office’s tag directory includes Palm Bay participants. Confirm current participation and application requirements with the office.",
+        "sources": [
+          "https://www.brevardsheriff.com/animal-services/animal-tags-licenses/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.brevardsheriff.com/animal-services/animal-tags-licenses/",
+        "label": "Brevard Sheriff — animal tags and participating offices"
+      },
+      {
+        "url": "https://www.brevardsheriff.com/animal-services/",
+        "label": "Brevard Sheriff — Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Miramar": {
+    "intro": "Miramar’s emergency-management contact directory lists Broward County Animal Care and Regulation separately from pet-friendly shelter information. Before a storm, establish whether you need an animal-service contact, a boarding arrangement or an evacuation shelter. A number in the city’s emergency directory is a starting point, not a reservation or confirmation that a shelter is open.",
+    "sections": [
+      {
+        "heading": "Identify the kind of shelter help",
+        "text": "Miramar lists pet-friendly shelter information and county Animal Care as separate directory entries. Ask about the particular program rather than assuming an animal-care facility offers overnight boarding for an owner’s pet.",
+        "sources": [
+          "https://www.miramarfl.gov/Departments/Fire-Rescue/About-Us/Divisions/Emergency-Management/Information-Hotlines"
+        ]
+      },
+      {
+        "heading": "Check activation before travel",
+        "text": "Use Miramar’s current emergency-management information to confirm which public shelters are operating during an event. Keep the pet’s records and transport plan ready so a last-minute directory search is not the entire evacuation plan.",
+        "sources": [
+          "https://www.miramarfl.gov/Departments/Fire-Rescue/About-Us/Divisions/Emergency-Management/Information-Hotlines"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Miramar’s pet-friendly shelter contact and county Animal Care listed as one service?",
+        "answer": "The city’s emergency directory lists them separately, so confirm the specific service and current arrangements.",
+        "sources": [
+          "https://www.miramarfl.gov/Departments/Fire-Rescue/About-Us/Divisions/Emergency-Management/Information-Hotlines"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.miramarfl.gov/Departments/Fire-Rescue/About-Us/Divisions/Emergency-Management/Information-Hotlines",
+        "label": "Miramar — emergency and animal-care contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Coral Springs": {
+    "intro": "Coral Springs’ pet-emergency guide asks owners to prepare vaccination records, current identification and a carrier before a storm. It also describes a pre-registration requirement for the pet-friendly shelter named on the page. Confirm current shelter activation and registration arrangements before an event instead of treating a published shelter name as guaranteed entry.",
+    "sections": [
+      {
+        "heading": "Keep a pet-specific document kit",
+        "text": "The city’s checklist includes a recent pet photograph, medical records and identification alongside food, water and other supplies. Prepare those records in advance so they are available if a boarding or shelter operator requests them.",
+        "sources": [
+          "https://www.coralsprings.gov/Government/Departments/Emergency-Management/Pet-Emergency-Preparedness"
+        ]
+      },
+      {
+        "heading": "Verify pre-registration and activation",
+        "text": "Coral Springs’ guide directs owners to ask about pet-friendly shelter registration because capacity is limited. Recheck the active emergency instructions before traveling; the preparation page is not a live announcement that the named school is open.",
+        "sources": [
+          "https://www.coralsprings.gov/Government/Departments/Emergency-Management/Pet-Emergency-Preparedness"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the city advise arranging pet-shelter access ahead of time?",
+        "answer": "Yes. Its preparedness page describes limited capacity and pre-registration for its named pet-friendly shelter.",
+        "sources": [
+          "https://www.coralsprings.gov/Government/Departments/Emergency-Management/Pet-Emergency-Preparedness"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.coralsprings.gov/Government/Departments/Emergency-Management/Pet-Emergency-Preparedness",
+        "label": "Pet Emergency Preparedness - City of Coral Springs"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "West Palm Beach": {
+    "intro": "Palm Beach County Animal Care and Control provides an adoption application that can be completed ahead of a shelter meeting. The county explicitly warns that submitting it does not guarantee an animal’s availability. Confirm the individual pet with staff and distinguish application preparation from a reserved adoption appointment.",
+    "sections": [
+      {
+        "heading": "An application can speed up review",
+        "text": "The county’s adoption instructions allow a completed application to be emailed for advance review. Staff can also handle an application during an in-person meet-and-greet, so check the current route matching your visit.",
+        "sources": [
+          "https://discover.pbc.gov/publicsafety/animalcare/Pages/default.aspx"
+        ]
+      },
+      {
+        "heading": "Do not treat submission as a reservation",
+        "text": "The county’s availability disclaimer is explicit. Contact the adoption team about the animal you hope to meet before making a trip or purchasing supplies for a specific pet.",
+        "sources": [
+          "https://discover.pbc.gov/publicsafety/animalcare/Pages/default.aspx"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an emailed application reserve a Palm Beach County shelter animal?",
+        "answer": "No. The county expressly says an online application does not guarantee that animal’s availability.",
+        "sources": [
+          "https://discover.pbc.gov/publicsafety/animalcare/Pages/default.aspx"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://discover.pbc.gov/publicsafety/animalcare/Pages/default.aspx",
+        "label": "Public Safety - Animal Care Home"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lakeland": {
+    "intro": "Lakeland divides animal complaints by subject. Barking, dangerous or stray animals go to the Polk County Sheriff’s Animal Control Section, while the city’s Code Enforcement office handles certain odor and prohibited-animal property concerns. Describe the actual issue before filing so the request reaches the service able to investigate it.",
+    "sections": [
+      {
+        "heading": "Use Sheriff’s Animal Control for strays",
+        "text": "Lakeland’s FAQ explicitly sends barking, dangerous and stray-animal concerns to the county Sheriff’s Office. A general city property-code submission should not be assumed to request an animal-control response.",
+        "sources": [
+          "https://www.lakelandgov.net/departments/community-economic-development/code-enforcement/faqs/"
+        ]
+      },
+      {
+        "heading": "Property-use concerns may stay with city code staff",
+        "text": "The city separately identifies odor and prohibited-animal issues, including livestock or chickens, as Code Enforcement matters. Explain the conditions observed rather than selecting a report category only from the animal’s species.",
+        "sources": [
+          "https://www.lakelandgov.net/departments/community-economic-development/code-enforcement/faqs/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lakeland Code Enforcement investigate every barking-dog complaint?",
+        "answer": "Its FAQ directs barking-dog, dangerous-animal and stray-animal complaints to Polk County Sheriff’s Animal Control.",
+        "sources": [
+          "https://www.lakelandgov.net/departments/community-economic-development/code-enforcement/faqs/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lakelandgov.net/departments/community-economic-development/code-enforcement/faqs/",
+        "label": "Lakeland — animal and property-code complaint routes"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pompano Beach": {
+    "intro": "Pompano Beach has a city Animal Control service and publishes detailed guidance for community-cat caregivers. For a barking complaint, the city explains why an anonymous report can limit enforcement: staff may need the affected resident’s participation to document the disturbance. Give the incident details and ask what evidence is required for the specific concern.",
+    "sections": [
+      {
+        "heading": "A barking report may need follow-up participation",
+        "text": "The city says it responds to anonymous complaints but may be unable to support a barking citation without the complainant. Ask staff what observations or testimony they need rather than assuming a warning and a court-ready complaint are the same outcome.",
+        "sources": [
+          "https://www.pompanobeachfl.gov/government/public-works/animal-control"
+        ]
+      },
+      {
+        "heading": "Community-cat care has its own framework",
+        "text": "Pompano’s Community Cats page describes caregiver guidelines and a role for registered caregivers in resolving neighborhood concerns. Read that process before arranging independent trapping or assuming the city operates every TNR activity itself.",
+        "sources": [
+          "https://www.pompanobeachfl.gov/government/public-works/animal-control/community-cats"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Pompano Beach itself perform every community-cat TNR activity?",
+        "answer": "The city describes its role as managing a framework for private TNR and caregiver participation, rather than being the participant in every activity.",
+        "sources": [
+          "https://www.pompanobeachfl.gov/government/public-works/animal-control/community-cats"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pompanobeachfl.gov/government/public-works/animal-control",
+        "label": "Pompano Beach — animal-control complaints"
+      },
+      {
+        "url": "https://www.pompanobeachfl.gov/government/public-works/animal-control/community-cats",
+        "label": "Pompano Beach — community-cat caregiver framework"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Clearwater": {
+    "intro": "Clearwater’s public resource directory separates animal control from wildlife-rescue organizations. Use that distinction when asking for help with a dog, cat, injured bird or marine animal. The city also publishes an animal-violation reporting route, so identify the problem before assuming a rescue organization will investigate a municipal complaint.",
+    "sections": [
+      {
+        "heading": "Use the city’s resource categories",
+        "text": "Clearwater’s Area Agencies and Resources page groups wildlife rescue and animal-control contacts. Select a service for the species and task instead of choosing the nearest organization whose name contains “animal.”",
+        "sources": [
+          "https://www.myclearwater.com/My-Government/Contact-Us/Area-Agencies-Resources"
+        ]
+      },
+      {
+        "heading": "Keep enforcement separate from rescue",
+        "text": "The city’s code-compliance guidance directs animal-violation reports through police. A rehabilitation or adoption organization in the resource list may provide care without being the city’s enforcement authority.",
+        "sources": [
+          "https://www.myclearwater.com/files/sharedassets/public/v/1/neighborhoods/documents/code_compliance_handbook.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a wildlife-rescue listing mean it handles city animal-code violations?",
+        "answer": "No. Clearwater publishes resource listings and a separate municipal violation-reporting route; confirm the task with the appropriate service.",
+        "sources": [
+          "https://www.myclearwater.com/My-Government/Contact-Us/Area-Agencies-Resources",
+          "https://www.myclearwater.com/files/sharedassets/public/v/1/neighborhoods/documents/code_compliance_handbook.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.myclearwater.com/My-Government/Contact-Us/Area-Agencies-Resources",
+        "label": "Clearwater — animal-control and wildlife resources"
+      },
+      {
+        "url": "https://www.myclearwater.com/files/sharedassets/public/v/1/neighborhoods/documents/code_compliance_handbook.pdf",
+        "label": "Clearwater — code-compliance handbook"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Miami Gardens": {
+    "intro": "Miami Gardens’ property-owner code guide distinguishes loose dogs from several other animal concerns. It directs loose-dog reports to 311 or Animal Control, while wildlife and other species may need different help. Do not assume every animal seen outdoors is a property-code violation or that city code officers provide routine wildlife removal.",
+    "sections": [
+      {
+        "heading": "Loose dogs have a stated report route",
+        "text": "The city’s guide names 311 and Animal Control for dogs on the loose. Include the location and animal description so the report concerns an identifiable situation rather than a general neighborhood complaint.",
+        "sources": [
+          "https://www.miamigardens-fl.gov/DocumentCenter/View/6946/Residential--Commercial-Property-Owners-Guide-to--Code-Compliance-01-08-25-PDF"
+        ]
+      },
+      {
+        "heading": "Species and location change the response",
+        "text": "The guide distinguishes wildlife, stray or feral cats, and dead animals from dog-control reports. It also directs a dead animal in the street to 311 and notes that the city has no in-house disposal agency.",
+        "sources": [
+          "https://www.miamigardens-fl.gov/DocumentCenter/View/6946/Residential--Commercial-Property-Owners-Guide-to--Code-Compliance-01-08-25-PDF"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is every free-roaming animal a city code violation?",
+        "answer": "No. Miami Gardens’ guide explicitly distinguishes loose dogs from wildlife, cats and other animal situations with different reporting or referral information.",
+        "sources": [
+          "https://www.miamigardens-fl.gov/DocumentCenter/View/6946/Residential--Commercial-Property-Owners-Guide-to--Code-Compliance-01-08-25-PDF"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.miamigardens-fl.gov/DocumentCenter/View/6946/Residential--Commercial-Property-Owners-Guide-to--Code-Compliance-01-08-25-PDF",
+        "label": "Miami Gardens — property-owner guide, animal-related complaints"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Davie": {
+    "intro": "Davie does not operate its own animal shelter or lost-and-found holding facility. Report a missing or found pet, livestock or horse through Davie Police’s published route, then ask about placement. The town may work with a finder, rescue, county shelter or temporary livestock holding option rather than receiving every animal at a municipal kennel.",
+    "sections": [
+      {
+        "heading": "Report before assuming a drop-off destination",
+        "text": "Davie’s Animal Resource Services page asks for a detailed animal description and owner or finder contact information. Because the town has no holding facility, establish the placement arrangement with staff before transporting the animal.",
+        "sources": [
+          "https://www.davie-fl.gov/1083/Animal-Resource-Services"
+        ]
+      },
+      {
+        "heading": "Livestock and road removal have separate instructions",
+        "text": "The town specifically addresses loose livestock and horses through police contacts. Dead animals on town roads and rights-of-way go to Public Works, while private-property removal remains the owner’s responsibility.",
+        "sources": [
+          "https://www.davie-fl.gov/1083/Animal-Resource-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I take a found animal to Davie’s own shelter?",
+        "answer": "Davie states that it has no municipal animal shelter or holding facility; report the animal and confirm the placement arrangement first.",
+        "sources": [
+          "https://www.davie-fl.gov/1083/Animal-Resource-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.davie-fl.gov/1083/Animal-Resource-Services",
+        "label": "Davie — animal reports and placement arrangements"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Palm Coast": {
+    "intro": "Palm Coast’s Animal Control service licenses city dogs and cats and provides local animal assistance, but it does not offer round-the-clock on-call service. The city gives separate after-hours instructions for routine messages and immediate emergencies. Choose that route by urgency rather than assuming a shelter or officer is always available.",
+    "sections": [
+      {
+        "heading": "Routine after-hours messages wait for follow-up",
+        "text": "The city asks residents with nonemergency after-hours concerns to leave details by voicemail or email for the next business day. Include the animal’s description, location and your contact information so staff can follow up.",
+        "sources": [
+          "https://www.palmcoast.gov/animal-control"
+        ]
+      },
+      {
+        "heading": "Keep the local license record current",
+        "text": "Palm Coast explains that licensing both dogs and cats helps officers reunite missing animals with owners. Registration and a request for field assistance are separate tasks, even though they appear under the same city division.",
+        "sources": [
+          "https://www.palmcoast.gov/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Palm Coast Animal Control provide 24/7 on-call service?",
+        "answer": "The city explicitly says it does not and publishes separate after-hours and emergency contact instructions.",
+        "sources": [
+          "https://www.palmcoast.gov/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.palmcoast.gov/animal-control",
+        "label": "Palm Coast — licenses, reports and after-hours service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Boca Raton": {
+    "intro": "Boca Raton distinguishes access to Mizner Bark from access to Bark Beach at Spanish River Park. The city publishes a dog-park vehicle permit for Mizner Bark and a separate dog-entry permit for the beach. Check which permit matches the outing rather than assuming one dog-related pass automatically covers both facilities.",
+    "sections": [
+      {
+        "heading": "Use the Mizner Bark permit information",
+        "text": "The city’s dog-park page describes vehicle-permit access to Mizner Bark on Banyan Trail. Confirm the current application and residency documents before visiting the permit office.",
+        "sources": [
+          "https://www.myboca.us/952/Dog-Park-Mizner-Bark"
+        ]
+      },
+      {
+        "heading": "Beach access is a different permit",
+        "text": "Boca Raton’s Bark Beach page identifies the designated area at Spanish River Park and its own dog-entry permit. Follow that page’s current access conditions instead of treating all Boca Raton beaches as off-leash dog space.",
+        "sources": [
+          "https://www.myboca.us/953/Bark-Beach-at-Spanish-River-Park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the dog-park vehicle permit the same as the Bark Beach permit?",
+        "answer": "The city publishes them as separate permits for different facilities; check the specific permit needed for your visit.",
+        "sources": [
+          "https://www.myboca.us/952/Dog-Park-Mizner-Bark",
+          "https://www.myboca.us/953/Bark-Beach-at-Spanish-River-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.myboca.us/952/Dog-Park-Mizner-Bark",
+        "label": "Boca Raton — Mizner Bark vehicle permit"
+      },
+      {
+        "url": "https://www.myboca.us/953/Bark-Beach-at-Spanish-River-Park",
+        "label": "Boca Raton — Bark Beach dog-entry permit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fort Myers": {
+    "intro": "Lee County’s animal-service referral list explicitly includes Fort Myers for stray domestic dogs and injured cats. Its Lost & Found Pet Center has a different purpose from the adoption center. If you recognize your missing pet online after hours, the county asks you to call its field-service option with the animal’s ID number.",
+    "sections": [
+      {
+        "heading": "Keep the online animal ID",
+        "text": "The county’s after-hours instructions ask owners to have the listed animal’s ID number ready. That ties the telephone inquiry to a specific record rather than relying only on a general color or breed description.",
+        "sources": [
+          "https://www.leefl.gov/186/Hours-Location"
+        ]
+      },
+      {
+        "heading": "Prepare proof for reclaim",
+        "text": "Lee County asks owners to bring ownership evidence to its Lost & Found Pet Center. Check its current reclaim schedule and instructions rather than planning solely around adoption-center hours.",
+        "sources": [
+          "https://www.leefl.gov/186/Hours-Location",
+          "https://www.leefl.gov/234/Nuisance-Injured-Dead-Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I report an online match after the shelter closes?",
+        "answer": "Lee County provides an after-hours field-service phone option and asks for the animal’s ID number.",
+        "sources": [
+          "https://www.leefl.gov/186/Hours-Location"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.leefl.gov/186/Hours-Location",
+        "label": "Lee County — lost-pet reclaim and after-hours instructions"
+      },
+      {
+        "url": "https://www.leefl.gov/234/Nuisance-Injured-Dead-Animals",
+        "label": "Lee County — Fort Myers animal-service referral"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Deltona": {
+    "intro": "Deltona’s current pet-ownership page says the city pet-license requirement was removed in April 2026 and city animal tags were discontinued. That is a local change worth checking before paying for an obsolete tag process. The city still publishes supervision and other pet-ownership rules, so the end of licensing does not mean pets may roam freely.",
+    "sections": [
+      {
+        "heading": "Do not use an old city-tag application",
+        "text": "Deltona’s own requirements page states that its animal tags have been permanently discontinued. Refer to that current city statement when an old directory or downloaded form suggests buying a Deltona tag.",
+        "sources": [
+          "https://www.deltonafl.gov/176/Requirements-of-Pet-Ownership"
+        ]
+      },
+      {
+        "heading": "Identification and supervision still matter",
+        "text": "The same page encourages microchipping through a veterinarian and says dogs and cats are not permitted to run at large. Check the remaining current requirements separately from the removed license process.",
+        "sources": [
+          "https://www.deltonafl.gov/176/Requirements-of-Pet-Ownership"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Deltona still issue its city pet tags?",
+        "answer": "The city’s current pet-ownership page says the licensing requirement was removed and city tags discontinued effective April 4, 2026.",
+        "sources": [
+          "https://www.deltonafl.gov/176/Requirements-of-Pet-Ownership"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.deltonafl.gov/176/Requirements-of-Pet-Ownership",
+        "label": "Deltona — current pet requirements and tag discontinuation"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Plantation": {
+    "intro": "Plantation publishes a parks map showing where dogs may and may not go. Its Parks & Recreation page specifically excludes dogs from several active parks and community-center sites. Check the chosen facility before heading out; an attractive walking path or broad “pet-friendly” city description is not permission to bring a dog to every park.",
+    "sections": [
+      {
+        "heading": "Read the city’s dog-access map",
+        "text": "Plantation links a map for dog access and names excluded facilities including Central Park, Pine Island Park and Volunteer Park. Use the map for the actual destination rather than assuming all municipal green space follows one rule.",
+        "sources": [
+          "https://www.plantation.org/government/departments/parks-recreation"
+        ]
+      },
+      {
+        "heading": "Animal-service resources are a separate directory",
+        "text": "The city’s Animal Corner points owners to Broward County pet tags and lost-and-found resources, along with wildlife information. Use those agency links for an animal-service task; the parks map is about recreation access.",
+        "sources": [
+          "https://www.plantation.org/visitors/animal-corner"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Plantation allow dogs in every city park?",
+        "answer": "No. Its parks page lists specific exclusions and links a map identifying where dogs can and cannot go.",
+        "sources": [
+          "https://www.plantation.org/government/departments/parks-recreation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.plantation.org/government/departments/parks-recreation",
+        "label": "Plantation — parks and dog-access map"
+      },
+      {
+        "url": "https://www.plantation.org/visitors/animal-corner",
+        "label": "Plantation — animal-service resources"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sunrise": {
+    "intro": "Pawgrass at Welleby Park gives Sunrise dogs three fenced off-leash areas with different weight limits. It is an unsupervised, self-directed facility, so the handler remains responsible throughout the visit. Pick the suitable enclosure and read the city’s rules before opening a gate rather than treating the park as staffed daycare.",
+    "sections": [
+      {
+        "heading": "Choose the correct weight area",
+        "text": "The city lists areas for dogs under ten pounds, under twenty-five pounds, and twenty-five pounds and above. Dogs exceeding an enclosure’s posted limit cannot enter that smaller-dog space.",
+        "sources": [
+          "https://www.sunrisefl.gov/Home/Components/FacilityDirectory/FacilityDirectory/112/258",
+          "https://www.sunrisefl.gov/departments-services/leisure-services/recreation-facilities/park-rules/dog-park-rules"
+        ]
+      },
+      {
+        "heading": "Keep control through the gates",
+        "text": "Sunrise requires leashes before entering and leaving, secure gates and active adult supervision. The city also warns that waste bags are not guaranteed, so bring your own rather than relying entirely on park dispensers.",
+        "sources": [
+          "https://www.sunrisefl.gov/departments-services/leisure-services/recreation-facilities/park-rules/dog-park-rules"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Pawgrass supervised by dog-care staff?",
+        "answer": "No. Sunrise describes it as an unsupervised, self-directed off-leash dog park, with responsibility remaining with owners and handlers.",
+        "sources": [
+          "https://www.sunrisefl.gov/Home/Components/FacilityDirectory/FacilityDirectory/112/258",
+          "https://www.sunrisefl.gov/departments-services/leisure-services/recreation-facilities/park-rules/dog-park-rules"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sunrisefl.gov/Home/Components/FacilityDirectory/FacilityDirectory/112/258",
+        "label": "Sunrise — Pawgrass at Welleby Park"
+      },
+      {
+        "url": "https://www.sunrisefl.gov/departments-services/leisure-services/recreation-facilities/park-rules/dog-park-rules",
+        "label": "Sunrise — dog-park rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "North Port": {
+    "intro": "North Port’s Animal Services page directs nonemergency wild or loose-animal concerns to Sarasota County Sheriff Animal Services. It also identifies wildlife resources, including the Wildlife Center of Southwest Florida. Start by describing the species and situation rather than assuming a city office or an adoption shelter handles every animal report.",
+    "sections": [
+      {
+        "heading": "Use the county sheriff’s animal-service route",
+        "text": "The city’s published referral covers nonemergency wild and loose-animal concerns. Give the location and whether the animal is contained or injured so the receiving service can identify the appropriate response.",
+        "sources": [
+          "https://www.northportfl.gov/City-Services-and-Safety/Residents/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Wildlife may need a specialized organization",
+        "text": "North Port notes that the type of animal can change the referral and names a wildlife center alongside state wildlife assistance. Confirm the receiving organization before transporting a wild animal.",
+        "sources": [
+          "https://www.northportfl.gov/City-Services-and-Safety/Residents/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does North Port identify a county service for loose-animal concerns?",
+        "answer": "Yes. The city directs nonemergency wild or loose-animal concerns to Sarasota County Sheriff Animal Services.",
+        "sources": [
+          "https://www.northportfl.gov/City-Services-and-Safety/Residents/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.northportfl.gov/City-Services-and-Safety/Residents/Animal-Services",
+        "label": "North Port — animal-service referrals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Daytona Beach": {
+    "intro": "Daytona Beach’s police animal-services page names New Hope Animal Shelter in DeLand as the receiving shelter for animals brought through city animal-control operations. Owner surrender follows a different route to private nonprofit shelters or rescues. Confirm the actual receiving location before traveling; a Daytona Beach impound may be housed outside the city.",
+    "sections": [
+      {
+        "heading": "Stray reports and receiving shelter are separate",
+        "text": "The city directs stray reports through the published nonemergency dispatch route, with patrol officers handling calls outside regular animal-control coverage. Ask which receiving facility has the animal rather than assuming a local adoption organization holds it.",
+        "sources": [
+          "https://daytonabeach.gov/175/Animal-Services-Unit"
+        ]
+      },
+      {
+        "heading": "Owner surrender is not the impound route",
+        "text": "Daytona’s page separately directs owners seeking to surrender pets to private nonprofit shelters and rescues. Arrange that intake conversation with the organization; a city animal-control report is not an owner-surrender appointment.",
+        "sources": [
+          "https://daytonabeach.gov/175/Animal-Services-Unit"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does the city identify sheltering for its animal-control operations?",
+        "answer": "Daytona Beach’s current page names New Hope Animal Shelter in DeLand.",
+        "sources": [
+          "https://daytonabeach.gov/175/Animal-Services-Unit"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://daytonabeach.gov/175/Animal-Services-Unit",
+        "label": "Daytona Beach — animal response and receiving shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Melbourne": {
+    "intro": "Brevard County Sheriff’s Office separates its Animal Care Center from field animal enforcement and licensing. The care center houses stray and adoptable animals, while officers handle complaints across the county. For a Melbourne-area missing pet, ask about the shelter record; for an active concern, use the Sheriff’s animal-enforcement contact.",
+    "sections": [
+      {
+        "heading": "Choose the animal’s care record",
+        "text": "The Sheriff’s Animal Care Center page identifies it as the home for adoptable and stray pets. Confirm the individual animal and reclaim arrangements before visiting, rather than treating an adoption gallery as a complete missing-pet report.",
+        "sources": [
+          "https://www.brevardsheriff.com/animal-services/animal-care-center/"
+        ]
+      },
+      {
+        "heading": "Give an incident location to enforcement",
+        "text": "The Sheriff’s enforcement unit describes animal-complaint and injured-animal response throughout Brevard County. Supply the precise Melbourne-area location so the report can be separated from a licensing or routine shelter inquiry.",
+        "sources": [
+          "https://www.brevardsheriff.com/animal-services/animal-enforcement-unit/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are the Animal Care Center and enforcement unit the same kind of contact?",
+        "answer": "They are parts of the Sheriff’s service with different functions: shelter care versus field complaints and enforcement.",
+        "sources": [
+          "https://www.brevardsheriff.com/animal-services/animal-care-center/",
+          "https://www.brevardsheriff.com/animal-services/animal-enforcement-unit/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.brevardsheriff.com/animal-services/animal-care-center/",
+        "label": "Brevard Sheriff — Animal Care Center"
+      },
+      {
+        "url": "https://www.brevardsheriff.com/animal-services/animal-enforcement-unit/",
+        "label": "Brevard Sheriff — animal enforcement"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Boynton Beach": {
+    "intro": "Boynton Beach Police’s Animal Services page distinguishes an animal complaint happening now from a past unleashed-animal complaint. Unless the issue is actively occurring, the department asks for unleashed-animal complaints by email. It also gives separate instructions for deceased animals depending on ownership and whether the animal is on public land.",
+    "sections": [
+      {
+        "heading": "Use email for a non-active unleashed complaint",
+        "text": "The department’s current page specifies this route unless the incident is actively occurring. Describe the location and observations clearly so staff can review the complaint without treating it as a live dispatch request.",
+        "sources": [
+          "https://www.bbpd.org/resources/animal_cruelty_information.php"
+        ]
+      },
+      {
+        "heading": "A dead animal has a separate removal route",
+        "text": "Boynton Beach puts removal with the owner or property owner when identified, and gives a dispatch contact for an unowned animal or one in a road or public right-of-way. The location matters as much as the species.",
+        "sources": [
+          "https://www.bbpd.org/resources/animal_cruelty_information.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does Boynton Beach ask me to report a past unleashed-animal issue?",
+        "answer": "Its Animal Services page says complaints should be emailed unless the incident is actively occurring.",
+        "sources": [
+          "https://www.bbpd.org/resources/animal_cruelty_information.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bbpd.org/resources/animal_cruelty_information.php",
+        "label": "Boynton Beach Police — animal-service reporting routes"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Doral": {
+    "intro": "Doral’s Trails & Tails Park provides separate small- and large-dog off-leash areas, with a dog-wash station and walking path among its amenities. Choose this designated facility for a dog-park outing rather than assuming every Doral park has the same pet rules. Check the live facility page for maintenance impacts before traveling.",
+    "sections": [
+      {
+        "heading": "Navigate to the dog-friendly facility",
+        "text": "The city identifies Trails & Tails on NW 50th Street and describes its separate off-leash areas. Use the official facility listing rather than a similarly named commercial map entry with a different street address.",
+        "sources": [
+          "https://www.cityofdoral.com/Departments/Parks-and-Recreation/Parks-and-Facilities/Trails-Tails-Park"
+        ]
+      },
+      {
+        "heading": "Check notices as well as amenities",
+        "text": "Doral publishes maintenance notices on the park page. An amenity appearing in the permanent facility list does not guarantee every section is accessible on a particular day.",
+        "sources": [
+          "https://www.cityofdoral.com/Departments/Parks-and-Recreation/Parks-and-Facilities/Trails-Tails-Park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Trails & Tails separate small and large dogs?",
+        "answer": "Yes. Doral’s official park description identifies separate small- and large-dog off-leash areas.",
+        "sources": [
+          "https://www.cityofdoral.com/Departments/Parks-and-Recreation/Parks-and-Facilities/Trails-Tails-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofdoral.com/Departments/Parks-and-Recreation/Parks-and-Facilities/Trails-Tails-Park",
+        "label": "Doral — Trails & Tails Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Miami Beach": {
+    "intro": "Miami Beach distinguishes county animal-control functions from city complaints such as off-leash dogs, uncollected waste and dune intrusions. Its animal-control page directs those public-space concerns to city Code Compliance dispatch. Community-cat work is another distinct program involving local nonprofit partners, so choose the route matching the actual issue.",
+    "sections": [
+      {
+        "heading": "Use city dispatch for public-space complaints",
+        "text": "The city’s page gives a Code Compliance dispatch route for off-leash dogs and related public-space violations. An adoption inquiry to Miami-Dade’s shelter should not be assumed to start that city complaint process.",
+        "sources": [
+          "https://www.miamibeachfl.gov/es/residents/animal-control/"
+        ]
+      },
+      {
+        "heading": "Community cats have named local partners",
+        "text": "Miami Beach identifies SoBe Cats Spay & Neuter and Saving Sage Animal Rescue among its partners for humane community-cat management. Ask about that program’s current process rather than arranging independent trapping based only on a general shelter listing.",
+        "sources": [
+          "https://www.miamibeachfl.gov/es/residents/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Miami Beach identify a city route for off-leash dog reports?",
+        "answer": "Yes. Its animal-control page directs them to the city’s Parking and Code Compliance dispatch.",
+        "sources": [
+          "https://www.miamibeachfl.gov/es/residents/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.miamibeachfl.gov/es/residents/animal-control/",
+        "label": "Miami Beach — animal-control and community-cat information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Largo": {
+    "intro": "Pinellas County Animal Services’ contact page gives Largo-area residents a direct customer-service route and explains a limit on anonymous complaints. The county says it cannot normally start an investigation from an anonymous complaint without an imminent public-health, safety or welfare threat. Ask about the appropriate report process rather than assuming an unsigned message opens a case.",
+    "sections": [
+      {
+        "heading": "Provide a report staff can follow up",
+        "text": "Use the county’s published contact choices and describe the animal, location and concern. Its page distinguishes customer-service questions from the information needed to investigate an animal complaint.",
+        "sources": [
+          "https://pinellas.gov/services/animal-services-contact-us-form"
+        ]
+      },
+      {
+        "heading": "Ask about confidentiality before assuming anonymity",
+        "text": "The county states the restriction on anonymous investigations on its contact page. If that affects whether you can report, discuss the current reporting options with staff rather than omitting details and assuming the case will proceed.",
+        "sources": [
+          "https://pinellas.gov/services/animal-services-contact-us-form"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will an anonymous message automatically start a county animal investigation?",
+        "answer": "The county’s contact page says anonymous complaints ordinarily cannot initiate investigation unless there is an imminent threat to public health, safety or welfare.",
+        "sources": [
+          "https://pinellas.gov/services/animal-services-contact-us-form"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pinellas.gov/services/animal-services-contact-us-form",
+        "label": "Pinellas County — Animal Services contact and complaint information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Cloud": {
+    "intro": "Osceola County publishes its Animal Services contact in St. Cloud and directs residents to its pet-services website for adoption, officer requests and fostering. Choose the task before visiting the county facility: requesting a field response and meeting a shelter animal are different processes even though both sit within the same department.",
+    "sections": [
+      {
+        "heading": "Use the officer-request option for a field concern",
+        "text": "The county explicitly identifies an animal-control officer request among its online pet services. Describe the incident and location through that route rather than using an adoption application to ask for assistance.",
+        "sources": [
+          "https://www.osceola.org/Government/Agencies-and-Departments-Directory/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Fostering is a separate way to help",
+        "text": "Osceola’s department page links foster information alongside adoption. Ask staff about the animal and current program requirements; volunteering to foster does not mean a particular pet is reserved for later adoption.",
+        "sources": [
+          "https://www.osceola.org/Government/Agencies-and-Departments-Directory/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Osceola County publish an officer-request route?",
+        "answer": "Yes. Its Animal Services page directs residents to its pet-services website to request an animal-control officer, as well as adopt or foster.",
+        "sources": [
+          "https://www.osceola.org/Government/Agencies-and-Departments-Directory/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.osceola.org/Government/Agencies-and-Departments-Directory/Animal-Services",
+        "label": "Osceola County — Animal Services and task-specific online routes"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tamarac": {
+    "intro": "Tamarac’s Gary B. Jones Park for People and Pups has separate dog areas named Tam-A-Bark Run and Wiggley Field. Its official facility page also lists a washing area and drinking fountains for people and dogs. Check the current park instructions and seasonal opening schedule before making this part of a regular walk.",
+    "sections": [
+      {
+        "heading": "Use the appropriate dog area",
+        "text": "The city identifies Tam-A-Bark Run as the larger-dog area and Wiggley Field for smaller dogs. Follow the posted weight limits at the entrance rather than assuming the shared park name means a single mixed-size enclosure.",
+        "sources": [
+          "https://www.tamarac.gov/1374/Gary-B-Jones-Park"
+        ]
+      },
+      {
+        "heading": "Check the seasonal schedule",
+        "text": "Tamarac publishes different closing times by season for the Southgate Boulevard park. Read the current listing before an evening outing, especially when daylight and maintenance arrangements change.",
+        "sources": [
+          "https://www.tamarac.gov/Facilities/Facility/Details/Gary-B-Jones-Park-for-People-and-Pups-3"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the park separate dog sizes?",
+        "answer": "Yes. Tamarac names separate larger- and smaller-dog areas, Tam-A-Bark Run and Wiggley Field.",
+        "sources": [
+          "https://www.tamarac.gov/1374/Gary-B-Jones-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tamarac.gov/1374/Gary-B-Jones-Park",
+        "label": "Tamarac — Gary B. Jones Park"
+      },
+      {
+        "url": "https://www.tamarac.gov/Facilities/Facility/Details/Gary-B-Jones-Park-for-People-and-Pups-3",
+        "label": "Tamarac — facility amenities and seasonal schedule"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Delray Beach": {
+    "intro": "Delray Beach’s evacuation page links pet-friendly shelter information separately from general-population and special-needs shelters. Palm Beach County operates the public shelters. Decide where the pet can go before an evacuation order, and use the current county activation information rather than assuming every listed public shelter accepts household pets.",
+    "sections": [
+      {
+        "heading": "Use the pet-friendly information and map",
+        "text": "The city provides dedicated links for pet-friendly shelter details and locations. Check those alongside the evacuation-zone map; knowing the nearest school is not enough to establish pet acceptance or that the site is open.",
+        "sources": [
+          "https://www.delraybeachfl.gov/government/city-departments/emergency-management/evacuations-shelters"
+        ]
+      },
+      {
+        "heading": "Distinguish evacuation and flood zones",
+        "text": "Delray’s page separately links evacuation, flood-zone and storm-surge information. Use the relevant current instructions when choosing a destination instead of assuming a property outside one map boundary is suitable for every storm scenario.",
+        "sources": [
+          "https://www.delraybeachfl.gov/government/city-departments/emergency-management/evacuations-shelters"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does every general-population shelter listing establish pet acceptance?",
+        "answer": "No. Delray Beach links pet-friendly shelter information separately; check the current county instructions for your household and pet.",
+        "sources": [
+          "https://www.delraybeachfl.gov/government/city-departments/emergency-management/evacuations-shelters"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.delraybeachfl.gov/government/city-departments/emergency-management/evacuations-shelters",
+        "label": "Delray Beach — evacuation and pet-friendly shelter planning"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Weston": {
+    "intro": "Weston’s animal-care page separates found-pet placement from public-road animal removal and recreation. For a found dog or cat, it recommends arranging an admissions appointment with Broward County Animal Care and provides an alternative field-service route when waiting is not possible. A gated community’s removal contact is different from the city’s public-road service.",
+    "sections": [
+      {
+        "heading": "Arrange a found-pet handoff",
+        "text": "The city directs finders to Broward admissions for an appointment and identifies county field services for stray pickup. Confirm which arrangement applies before transporting an animal or assuming a message has reserved intake.",
+        "sources": [
+          "https://www.westonfl.org/residents/animal-care-and-regulation"
+        ]
+      },
+      {
+        "heading": "Check the Paws-in-the-Parks map",
+        "text": "Weston links a map distinguishing dog access across city facilities and describes leashed access at most parks, with named exclusions on the map. Check the chosen park rather than treating every municipal facility as having identical pet access.",
+        "sources": [
+          "https://www.westonfl.org/residents/animal-care-and-regulation"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Weston publish a way to check which parks allow dogs?",
+        "answer": "Yes. Its animal-care page links the city’s Paws-in-the-Parks map and describes exceptions to general park access.",
+        "sources": [
+          "https://www.westonfl.org/residents/animal-care-and-regulation"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.westonfl.org/residents/animal-care-and-regulation",
+        "label": "Weston — found pets and park access"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sanford": {
+    "intro": "Seminole County Animal Services in Sanford uses an online shelter list for both adoption searches and missing-pet checks. If you recognize a missing pet, the county asks you to come to the shelter to identify it positively. Owner surrender requires contacting front-desk staff to make arrangements, rather than simply bringing an animal during adoption hours.",
+    "sections": [
+      {
+        "heading": "Identify a missing pet in person",
+        "text": "The county links its current animals through 24Petconnect and says a recognized lost pet must be positively identified at the shelter. Treat a photograph as a possible match, then contact staff about the record and reclaim requirements.",
+        "sources": [
+          "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services/"
+        ]
+      },
+      {
+        "heading": "Call before owner surrender",
+        "text": "Seminole’s page asks owners to contact the front desk about surrender. It publishes adoption hours separately from other operations, so a public adoption schedule should not be read as a confirmed intake appointment.",
+        "sources": [
+          "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does recognizing a pet online complete the reclaim process?",
+        "answer": "No. Seminole County asks owners to come to the shelter to positively identify the animal.",
+        "sources": [
+          "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/animal-services/",
+        "label": "Seminole County — shelter searches, identification and intake"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Port Orange": {
+    "intro": "Port Orange’s Animal Control Unit combines municipal enforcement with administration of the city’s Trap-Neuter-Return program. Its officers carry microchip readers to help identify found pets. A community-cat program question, an animal complaint and a missing-pet inquiry therefore need different information, even when they reach the same unit.",
+    "sections": [
+      {
+        "heading": "Ask about the city’s TNR process",
+        "text": "Port Orange identifies its Animal Control Unit as administrator of TNR. Contact the unit about current arrangements before organizing trapping or assuming an adoption shelter manages the city program.",
+        "sources": [
+          "https://www.port-orange.org/829/Animal-Control-Unit"
+        ]
+      },
+      {
+        "heading": "Include identification in a found-pet inquiry",
+        "text": "The city says officers have microchip readers to help reunite animals with owners. Give the pet’s visible description and found location, and ask how to arrange an identification check rather than assuming a collar-free animal has no owner.",
+        "sources": [
+          "https://www.port-orange.org/829/Animal-Control-Unit"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who does Port Orange identify as administrator of TNR?",
+        "answer": "The city’s Animal Control Unit page expressly assigns the Trap-Neuter-Return program to that unit.",
+        "sources": [
+          "https://www.port-orange.org/829/Animal-Control-Unit"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.port-orange.org/829/Animal-Control-Unit",
+        "label": "Port Orange — Animal Control Unit and TNR"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Wellington": {
+    "intro": "Wellington directs animal complaints within its municipal boundaries to Palm Beach County Animal Care and Control. Its page distinguishes cruelty or neglect reports from nuisance complaints, which have a specific affidavit process. Ask about the category and supporting information for the actual concern rather than assuming every anonymous report follows the same investigative route.",
+    "sections": [
+      {
+        "heading": "Nuisance complaints need the stated documentation",
+        "text": "Wellington’s page describes two sworn affidavits from unrelated residents in separate nearby dwellings for nuisance-animal complaints. Contact the county about the current forms and process before assuming one unsigned message completes the complaint.",
+        "sources": [
+          "https://www.wellingtonfl.gov/375/Animal-Complaints"
+        ]
+      },
+      {
+        "heading": "Use the county service for city animal concerns",
+        "text": "The village explicitly names the county animal-care division for complaints inside Wellington. That differs from ordinary property-maintenance reporting to a municipal code office.",
+        "sources": [
+          "https://www.wellingtonfl.gov/375/Animal-Complaints"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Wellington describe the same anonymous reporting process for every complaint?",
+        "answer": "No. Its page distinguishes cruelty or neglect from nuisance complaints and explains the additional documentation for nuisance cases.",
+        "sources": [
+          "https://www.wellingtonfl.gov/375/Animal-Complaints"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wellingtonfl.gov/375/Animal-Complaints",
+        "label": "Wellington — animal complaints and nuisance-report process"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Winter Haven": {
+    "intro": "Polk County Sheriff’s Animal Services FAQ distinguishes a pet’s rabies vaccination from its county license and explains when a three-year license is available. Use the Sheriff’s current application instructions and vaccination certificate when arranging registration. A longer tag term is tied to the qualifying vaccination record, not simply an owner’s preference.",
+    "sections": [
+      {
+        "heading": "Match the license term to the certificate",
+        "text": "The Sheriff’s FAQ says a three-year license is available only for a dog or cat with a three-year rabies vaccination. Check the record’s actual term before applying for a longer license.",
+        "sources": [
+          "https://www.polksheriff.org/animal-services/frequently-asked-questions"
+        ]
+      },
+      {
+        "heading": "Follow the county submission instructions",
+        "text": "The FAQ provides the Animal Control Section’s Winter Haven mailing destination and asks for a vaccination-certificate copy with the payment. Use the current office instructions rather than sending registration to an unrelated rescue organization.",
+        "sources": [
+          "https://www.polksheriff.org/animal-services/frequently-asked-questions"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can any Polk County pet receive a three-year license?",
+        "answer": "The Sheriff’s FAQ limits that option to dogs or cats with a three-year rabies vaccination.",
+        "sources": [
+          "https://www.polksheriff.org/animal-services/frequently-asked-questions"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.polksheriff.org/animal-services/frequently-asked-questions",
+        "label": "Polk Sheriff — pet-license terms and application information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "North Miami": {
+    "intro": "Miami-Dade’s dead-animal pickup page identifies North Miami as a municipal exception to the county’s general removal arrangements. Use North Miami’s city contact for that task rather than assuming the county request covers every road. Also distinguish a deceased animal on public land from one on private property or an animal that is still alive.",
+    "sections": [
+      {
+        "heading": "Use the municipal exception",
+        "text": "The county’s pickup instructions specifically list North Miami with its own city contact. Give a precise location and describe whether the animal is causing a road hazard when asking which service should respond.",
+        "sources": [
+          "https://www.miamidade.gov/global/service.page?Mduid_service=ser1599246234514709"
+        ]
+      },
+      {
+        "heading": "State the animal’s condition clearly",
+        "text": "The county page treats injured animals and dead-animal removal differently and limits its general collection to public rights-of-way. A live injured animal should not be reported merely as sanitation pickup.",
+        "sources": [
+          "https://www.miamidade.gov/global/service.page?Mduid_service=ser1599246234514709"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the county’s ordinary dead-animal pickup route automatically cover North Miami?",
+        "answer": "Its published instructions list North Miami among municipalities using their own contact arrangements.",
+        "sources": [
+          "https://www.miamidade.gov/global/service.page?Mduid_service=ser1599246234514709"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1599246234514709",
+        "label": "Miami-Dade — dead/injured animals and North Miami exception"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Coconut Creek": {
+    "intro": "Coconut Creek Police’s Animal Services Division offers a PetHub tag program intended to reunite pets with owners before a kennel or county-shelter stay. The city says the tags can be registered with the pet’s and owner’s details. Check the information attached to the tag, and do not confuse this reunification tool with completing every other pet-registration requirement.",
+    "sections": [
+      {
+        "heading": "Register the identification details",
+        "text": "Coconut Creek explains that its PetHub tags carry pet and owner information through registration. A tag without completed or current contact details cannot do the same job, so update the record after a move or changed phone number.",
+        "sources": [
+          "https://coconutcreek.gov/government/city-directory/police-department/services/animal-services"
+        ]
+      },
+      {
+        "heading": "Use the police community-service contact",
+        "text": "The city’s page identifies a Community Services Unit contact for pet and wildlife questions. Describe the animal and situation there instead of assuming the free-tag program is an adoption or boarding service.",
+        "sources": [
+          "https://coconutcreek.gov/government/city-directory/police-department/services/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the purpose of Coconut Creek’s PetHub program?",
+        "answer": "The city says it helps identify and return lost pets rapidly, potentially avoiding a kennel or county-shelter visit.",
+        "sources": [
+          "https://coconutcreek.gov/government/city-directory/police-department/services/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://coconutcreek.gov/government/city-directory/police-department/services/animal-services",
+        "label": "Coconut Creek Police — Animal Services and PetHub tags"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sarasota": {
+    "intro": "Sarasota County Sheriff’s Animal Services keeps both missing-animal and found-animal reports and provides a distinct reclaim-document list. For a missing pet in Sarasota, leave a report with a photograph and contact details, then ask about any matching shelter record. An online resemblance does not replace the proof needed to release an animal.",
+    "sections": [
+      {
+        "heading": "Include the last-seen location in the report",
+        "text": "The Sheriff’s guidance asks for the animal’s description, name, last-seen location and owner contact information. A photograph can be emailed with those details to help connect a report with an animal in care.",
+        "sources": [
+          "https://sarasotasheriff.org/programs_and_amp_services/animal_services/"
+        ]
+      },
+      {
+        "heading": "Prepare the reclaim evidence",
+        "text": "The published instructions ask for government-issued identification and evidence identifying the pet, such as veterinary records or photographs. Check the applicable vaccination and county-license records as well before making a collection trip.",
+        "sources": [
+          "https://sarasotasheriff.org/programs_and_amp_services/animal_services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Sarasota County keep reports of both missing and found animals?",
+        "answer": "Yes. The Sheriff’s Animal Services page describes both lists as part of its effort to match pets with families.",
+        "sources": [
+          "https://sarasotasheriff.org/programs_and_amp_services/animal_services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://sarasotasheriff.org/programs_and_amp_services/animal_services/",
+        "label": "Sarasota Sheriff — lost reports and reclaim documents"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bonita Springs": {
+    "intro": "Bonita Springs’ Bark-N-Play Park offers three fenced dog areas for small, medium and large dogs, with a wash station and a multi-use path. The park is a self-monitored off-leash setting, not staffed pet care. Check the current maintenance notice and rules, and keep the dog leashed outside the designated off-leash enclosure.",
+    "sections": [
+      {
+        "heading": "Choose the appropriate enclosure",
+        "text": "The city’s park rules divide the dog areas by size and require the handler to remain with and supervise the dog. Read the posted limits before entering a gate, even if your dog usually plays with larger animals.",
+        "sources": [
+          "https://www.bonitaspringsparks.org/bark_n_play_dog_park",
+          "https://www.bonitaspringsparks.org/UserFiles/Servers/Server_12690610/File/Dog%20Park/Dog-Park-Rules.pdf"
+        ]
+      },
+      {
+        "heading": "Keep the leash on for arrival and departure",
+        "text": "Bark-N-Play’s rules require leashes in parking areas and while entering or exiting. The off-leash permission applies to the designated dog areas, not automatically to every path or neighboring part of the site.",
+        "sources": [
+          "https://www.bonitaspringsparks.org/UserFiles/Servers/Server_12690610/File/Dog%20Park/Dog-Park-Rules.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Bark-N-Play a single mixed-size enclosure?",
+        "answer": "No. Bonita Springs describes separate small-, medium- and large-dog areas.",
+        "sources": [
+          "https://www.bonitaspringsparks.org/bark_n_play_dog_park",
+          "https://www.bonitaspringsparks.org/UserFiles/Servers/Server_12690610/File/Dog%20Park/Dog-Park-Rules.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bonitaspringsparks.org/bark_n_play_dog_park",
+        "label": "Bonita Springs — Bark-N-Play Park"
+      },
+      {
+        "url": "https://www.bonitaspringsparks.org/UserFiles/Servers/Server_12690610/File/Dog%20Park/Dog-Park-Rules.pdf",
+        "label": "Bonita Springs — Bark-N-Play rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pinellas Park": {
+    "intro": "Pinellas Park’s Mayors Park at Freedom Lake includes a dog park with separate small- and large-dog areas, alongside walking paths and other recreation. Choose the designated dog enclosure for an off-leash visit rather than assuming the park’s lakeside paths share the same permission. Use the city facility page to confirm the location and current conditions.",
+    "sections": [
+      {
+        "heading": "Separate the dog park from the broader site",
+        "text": "The city lists the dog area as one amenity within the larger Freedom Lake park. Follow the signs for the dog enclosure and keep the animal controlled while moving through shared recreation space.",
+        "sources": [
+          "https://www.pinellaspark.gov/Facilities/Facility/Details/Mayors-Park-at-Freedom-Lake-8"
+        ]
+      },
+      {
+        "heading": "Pick the appropriate dog area",
+        "text": "The official listing identifies separate small- and large-dog sections. Check the rules posted at the selected entrance before joining a group, rather than relying on a commercial map description of the entire park.",
+        "sources": [
+          "https://www.pinellaspark.gov/Facilities/Facility/Details/Mayors-Park-at-Freedom-Lake-8"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Freedom Lake’s dog park separate dog sizes?",
+        "answer": "Yes. Pinellas Park’s official facility description identifies separate areas for small and large dogs.",
+        "sources": [
+          "https://www.pinellaspark.gov/Facilities/Facility/Details/Mayors-Park-at-Freedom-Lake-8"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pinellaspark.gov/Facilities/Facility/Details/Mayors-Park-at-Freedom-Lake-8",
+        "label": "Pinellas Park — Mayors Park at Freedom Lake"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fort Pierce": {
+    "intro": "Fort Pierce has its own Animal Control Division and city animal-license forms. The division’s page distinguishes routine office inquiries from requests requiring field response and explains that a police officer may handle a call when an Animal Control Officer is unavailable. Use the city instructions rather than assuming the county’s service or tag process is identical.",
+    "sections": [
+      {
+        "heading": "Choose the city license application",
+        "text": "Fort Pierce Police publishes an Animal License Application with its animal-control forms. Use the form for the correct municipality and check the current supporting records before submitting it.",
+        "sources": [
+          "https://fppd.org/1113/Animal-Control-Forms"
+        ]
+      },
+      {
+        "heading": "Confirm the response route",
+        "text": "The city explains that some calls may be handled by a police officer or held until an Animal Control Officer is available. Give the circumstances and location through the route listed for that situation rather than assuming an office message guarantees immediate attendance.",
+        "sources": [
+          "https://www.fppd.org/332/Animal-Control-Division"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Fort Pierce publish its own animal-license form?",
+        "answer": "Yes. The police department’s Animal Control Forms page includes the Fort Pierce Animal License Application.",
+        "sources": [
+          "https://fppd.org/1113/Animal-Control-Forms"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fppd.org/332/Animal-Control-Division",
+        "label": "Fort Pierce Police — Animal Control Division"
+      },
+      {
+        "url": "https://fppd.org/1113/Animal-Control-Forms",
+        "label": "Fort Pierce Police — animal-control forms"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Deerfield Beach": {
+    "intro": "Woofing Waters at Quiet Waters Park is a seasonal, fee-based dog outing in Deerfield Beach, rather than an unrestricted year-round neighborhood enclosure. Broward County describes separate larger- and smaller-dog sections with water-play features. Check the current seasonal opening and membership or daily-entry arrangement before making a trip.",
+    "sections": [
+      {
+        "heading": "Check admission before departure",
+        "text": "Broward’s dog-park page says Woofing Waters requires a seasonal membership or daily fee and closes seasonally. A general Quiet Waters Park opening does not establish that the dog-water facility is operating.",
+        "sources": [
+          "https://www.broward.org/Parks/ThingsToDo/DogParks"
+        ]
+      },
+      {
+        "heading": "Choose the appropriate section",
+        "text": "The county describes separate dog-size areas, each with washing and drinking facilities. Follow the selected section’s current rules and keep supervising the dog; water-play equipment is an amenity, not a staffed pet-care service.",
+        "sources": [
+          "https://www.broward.org/Parks/ThingsToDo/DogParks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Woofing Waters open throughout the year?",
+        "answer": "Broward County identifies it as seasonal, so check current operating information before traveling.",
+        "sources": [
+          "https://www.broward.org/Parks/ThingsToDo/DogParks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.broward.org/Parks/ThingsToDo/DogParks",
+        "label": "Broward Parks — Woofing Waters seasonal dog park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Homestead": {
+    "intro": "Homestead identifies specific places for dog recreation rather than allowing pet dogs in every city park. Its Parks & Recreation FAQ names Losner Park and the dog parks at Mayor Roscoe Warren Municipal Park and James Archer Smith Park. Check the actual destination and posted rules before combining a dog outing with a visit to another recreation facility.",
+    "sections": [
+      {
+        "heading": "Choose a park the city identifies for dogs",
+        "text": "The municipal FAQ limits ordinary dog access to its named locations and separately recognizes service animals. Do not read a park’s walking-path or pavilion listing as blanket permission for household pets.",
+        "sources": [
+          "https://www.homesteadfl.gov/m/faq"
+        ]
+      },
+      {
+        "heading": "Roscoe Warren is a mixed-use park",
+        "text": "The official facility listing includes dog parks alongside sports, playground and picnic amenities. Use the designated dog space and its signs rather than assuming every field shares the same access rules.",
+        "sources": [
+          "https://www.homesteadfl.gov/facilities/facility/details/mayor-roscoe-warren-municipal-park-8"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are household dogs allowed in every Homestead park?",
+        "answer": "No. The city’s FAQ names specific dog-access locations, including Losner and the dog parks at Roscoe Warren and James Archer Smith.",
+        "sources": [
+          "https://www.homesteadfl.gov/m/faq"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.homesteadfl.gov/m/faq",
+        "label": "Homestead — Parks & Recreation pet-access FAQ"
+      },
+      {
+        "url": "https://www.homesteadfl.gov/facilities/facility/details/mayor-roscoe-warren-municipal-park-8",
+        "label": "Homestead — Mayor Roscoe Warren Municipal Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kissimmee": {
+    "intro": "Osceola County Animal Services distinguishes its animal-officer response from roadside deceased-animal removal inside Kissimmee. The city road department handles animal corpses on city rights-of-way. A live injured animal needs a different request, and the county’s after-hours field coverage is for emergencies rather than routine nuisance calls.",
+    "sections": [
+      {
+        "heading": "Match the request to the animal’s condition",
+        "text": "The county’s field-services page identifies Kissimmee’s road department for roadside deceased animals. State clearly whether an animal is alive and injured or deceased, and give the exact road location.",
+        "sources": [
+          "https://www.osceolacountypets.com/our-services/field-education-and-enforcement/"
+        ]
+      },
+      {
+        "heading": "Check the after-hours distinction",
+        "text": "Osceola describes after-hours emergency examples and says officers do not answer routine nonemergency calls then. Use its current instructions for the actual circumstances rather than expecting every stray sighting to receive the same overnight response.",
+        "sources": [
+          "https://www.osceolacountypets.com/our-services/field-education-and-enforcement/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who does the county name for deceased animals on Kissimmee city rights-of-way?",
+        "answer": "Its field-services guidance identifies the City of Kissimmee road department.",
+        "sources": [
+          "https://www.osceolacountypets.com/our-services/field-education-and-enforcement/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.osceolacountypets.com/our-services/field-education-and-enforcement/",
+        "label": "Osceola Animal Services — field response and Kissimmee road-removal route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lauderhill": {
+    "intro": "Lauderhill’s Code Compliance guidance explicitly addresses pet-waste cleanup on public property and on private property belonging to someone else. Plan walks with a bag supply and use the city’s current reporting instructions for a repeated concern. For recreation beyond city facilities, check the county’s distinct dog-access rules before choosing a park.",
+    "sections": [
+      {
+        "heading": "Cleanup applies beyond the sidewalk",
+        "text": "The city’s animal-control section identifies its waste-cleanup rule as applying to public land and other people’s property. A verge, shared landscaped area or neighboring lawn should not be treated as an exemption.",
+        "sources": [
+          "https://www.lauderhill-fl.gov/departments/code-enforcement/code-compliance-procedures"
+        ]
+      },
+      {
+        "heading": "Check regional-park leash conditions",
+        "text": "Broward’s dog-friendly park list includes Central Broward Regional Park in Lauderhill and describes leashed access. A dog-friendly listing is different from a designated off-leash enclosure.",
+        "sources": [
+          "https://www.broward.org/Parks/ThingsToDo/DogParks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lauderhill’s cleanup guidance stop at public property?",
+        "answer": "No. The city also identifies private property not belonging to the pet owner.",
+        "sources": [
+          "https://www.lauderhill-fl.gov/departments/code-enforcement/code-compliance-procedures"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lauderhill-fl.gov/departments/code-enforcement/code-compliance-procedures",
+        "label": "Lauderhill — code-compliance animal guidance"
+      },
+      {
+        "url": "https://www.broward.org/Parks/ThingsToDo/DogParks",
+        "label": "Broward Parks — dog-friendly regional parks"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Ocala": {
+    "intro": "Ocala’s Letty Towles Dog Park at Jervey Gantt Recreation Complex has separate small- and large-dog areas and scheduled grass-recovery closures. The city also publishes specific entry restrictions, including age limits for children and puppies. Read those rules before a family outing rather than assuming a fenced dog park admits every household member or pet.",
+    "sections": [
+      {
+        "heading": "Check the recovery-day schedule",
+        "text": "Ocala’s facility page identifies regular closure days so the grass can recover. Look at the current schedule before traveling; the larger recreation complex being open does not mean the dog park is accessible.",
+        "sources": [
+          "https://www.ocalafl.gov/government/city-departments-i-z/recreation-parks/parks/dog-park"
+        ]
+      },
+      {
+        "heading": "Review the entry restrictions",
+        "text": "The city’s rules exclude children under twelve and puppies under six months, along with other listed categories. Check that full list and use the designated dog-size area; do not rely only on a general “family park” description.",
+        "sources": [
+          "https://www.ocalafl.gov/government/city-departments-i-z/recreation-parks/parks/dog-park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the city schedule closures for the dog park’s grass?",
+        "answer": "Yes. Ocala’s Letty Towles page identifies regular grass-recovery closure days.",
+        "sources": [
+          "https://www.ocalafl.gov/government/city-departments-i-z/recreation-parks/parks/dog-park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ocalafl.gov/government/city-departments-i-z/recreation-parks/parks/dog-park",
+        "label": "Ocala — Letty Towles Dog Park access and rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Apopka": {
+    "intro": "Apopka’s Doctors’ Dog Park is off Highland Avenue behind Edwards Field. Its official listing describes water fountains, a pet shower and a memorial bridge, making it a specific destination to check for a dog outing. Use that named facility rather than assuming all Apopka parks or nearby wildlife trails provide the same pet access.",
+    "sections": [
+      {
+        "heading": "Use the Highland Avenue location",
+        "text": "Apopka lists Doctors’ Dog Park separately from Edwards Field and other recreation sites. Navigate to the dog-park entrance and read the current signs instead of stopping at the first sports-field entrance nearby.",
+        "sources": [
+          "https://apopka.gov/Facilities/Facility/Details/Doctors-Dog-Park-7"
+        ]
+      },
+      {
+        "heading": "Treat the amenity list as planning information",
+        "text": "The city identifies a pet shower and drinking facilities, but check current notices and bring the supplies your own dog needs. A listed amenity does not guarantee every fixture is available during maintenance.",
+        "sources": [
+          "https://apopka.gov/Facilities/Facility/Details/Doctors-Dog-Park-7"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Apopka place Doctors’ Dog Park?",
+        "answer": "The official facility listing identifies Highland Avenue, behind Edwards Field.",
+        "sources": [
+          "https://apopka.gov/Facilities/Facility/Details/Doctors-Dog-Park-7"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://apopka.gov/Facilities/Facility/Details/Doctors-Dog-Park-7",
+        "label": "Apopka — Doctors’ Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Palm Beach Gardens": {
+    "intro": "Palm Beach Gardens lists a dog park among Lilac Park’s amenities, alongside walking trails and other recreation. Use the designated dog area rather than assuming the entire mixed-use park allows off-leash activity. For care-related help, the county’s pet-resource directory is a separate starting point, with services and eligibility confirmed by each listed provider.",
+    "sections": [
+      {
+        "heading": "Check the dog area at Lilac Park",
+        "text": "The city lists the dog park separately from the walking/jogging trail and sports amenities. Follow the signs for the relevant space and contact Parks & Recreation if access conditions are unclear.",
+        "sources": [
+          "https://www.pbgfl.gov/1244/Lilac-Park"
+        ]
+      },
+      {
+        "heading": "Use provider information for care questions",
+        "text": "Palm Beach County’s local pet-resource page includes Palm Beach Gardens-area veterinary resources and says listed organizations are not county endorsements. Ask the provider about its current services, eligibility and appointments rather than treating a directory entry as a recommendation.",
+        "sources": [
+          "https://discover.pbc.gov/publicsafety/animalcare/Pages/localpetresources.aspx"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lilac Park’s general trail listing establish off-leash permission everywhere?",
+        "answer": "No. The city lists a distinct dog-park amenity; check the designated area and posted rules.",
+        "sources": [
+          "https://www.pbgfl.gov/1244/Lilac-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pbgfl.gov/1244/Lilac-Park",
+        "label": "Palm Beach Gardens — Lilac Park amenities"
+      },
+      {
+        "url": "https://discover.pbc.gov/publicsafety/animalcare/Pages/localpetresources.aspx",
+        "label": "Palm Beach County — local pet resources"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Jupiter": {
+    "intro": "Jupiter’s dog-friendly beach is a defined stretch between crossover markers 26 and 57, not every beach with a Jupiter address. The town allows suitable dogs off leash within that area but asks owners to leash them between the car and the beach. Check the current map before choosing an access point.",
+    "sections": [
+      {
+        "heading": "Stay within the marked stretch",
+        "text": "The town describes the dog-friendly section from Marcinski Road north to the Carlin Park property line. Use the crossover markers to orient yourself rather than assuming an adjoining beach follows the same policy.",
+        "sources": [
+          "https://www.jupiter.fl.us/437/Dogs-on-the-Beach"
+        ]
+      },
+      {
+        "heading": "Maintain control and share the beach",
+        "text": "Jupiter limits off-leash use to nonaggressive dogs that respond to voice commands and requires supervision. The space is shared with other beachgoers, so the permission is not equivalent to a private fenced dog run.",
+        "sources": [
+          "https://www.jupiter.fl.us/437/Dogs-on-the-Beach"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I leave the dog off leash between the car and the beach?",
+        "answer": "The town’s instructions say dogs should be leashed while walking from the car to the beach.",
+        "sources": [
+          "https://www.jupiter.fl.us/437/Dogs-on-the-Beach"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.jupiter.fl.us/437/Dogs-on-the-Beach",
+        "label": "Jupiter — dog-friendly beach boundaries and rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Margate": {
+    "intro": "Margate’s Firefighters Park includes a dog park within a larger recreation site on Rock Island Road. The municipal facility page also lists a walking trail, courts, playground and pavilions. Choose the dedicated dog space and check its posted access conditions rather than assuming the whole sports park provides the same off-leash permission.",
+    "sections": [
+      {
+        "heading": "Navigate to Firefighters Park",
+        "text": "Margate identifies the dog-park amenity at the Rock Island Road facility. Use the city listing to distinguish it from other parks with similar sports and picnic amenities.",
+        "sources": [
+          "https://www.margatefl.com/531/Firefighters-Park"
+        ]
+      },
+      {
+        "heading": "A pavilion rental is a different arrangement",
+        "text": "The city publishes field-permit and pavilion-rental information alongside the dog-park feature. A reservation elsewhere in the recreation site should not be assumed to reserve the dog area or change its posted rules.",
+        "sources": [
+          "https://www.margatefl.com/531/Firefighters-Park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Margate identify a dog park at Firefighters Park?",
+        "answer": "Yes. The official facility page lists a dog park among the Rock Island Road site’s amenities.",
+        "sources": [
+          "https://www.margatefl.com/531/Firefighters-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.margatefl.com/531/Firefighters-Park",
+        "label": "Margate — Firefighters Park amenities"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bradenton": {
+    "intro": "The dog park once called Happy Tails at G.T. Bray is now listed by Manatee County as Laurie Crawford Dog Park. That name change can help when comparing older directions with the current facility page. The county describes separate small- and large-dog spaces and publishes maintenance closures that affect different parts of the site.",
+    "sections": [
+      {
+        "heading": "Use the current facility name",
+        "text": "Manatee County identifies Laurie Crawford Dog Park as the former Happy Tails Canine Park in the northeast part of G.T. Bray. Check the county listing when an older map or guide uses the earlier name.",
+        "sources": [
+          "https://www.mymanatee.org/connect/locations/location-details/laurie-crawford-dog-park"
+        ]
+      },
+      {
+        "heading": "Check which areas are closed",
+        "text": "The county’s schedule distinguishes maintenance in different dog areas and periodic whole-site work. Read the live notice before departure rather than assuming the main G.T. Bray opening means every dog enclosure is available.",
+        "sources": [
+          "https://www.mymanatee.org/connect/locations/location-details/laurie-crawford-dog-park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Happy Tails a different park from Laurie Crawford Dog Park?",
+        "answer": "The county identifies Laurie Crawford as the former Happy Tails Canine Park at G.T. Bray.",
+        "sources": [
+          "https://www.mymanatee.org/connect/locations/location-details/laurie-crawford-dog-park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.mymanatee.org/connect/locations/location-details/laurie-crawford-dog-park",
+        "label": "Manatee County — Laurie Crawford Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pensacola": {
+    "intro": "Escambia County separates its Animal Shelter from its Animal Control office, with different contacts and locations in Pensacola. A missing-pet search belongs with the shelter records, while a stray or welfare complaint needs the response service. The county asks owners to identify a possible shelter match in person with ownership evidence and identification.",
+    "sections": [
+      {
+        "heading": "Search the correct 24Petconnect listing",
+        "text": "The county directs missing-pet owners to Escambia County Animal Services under the lost-pet option. Staff cannot conclusively identify the animal by phone or email, so bring photographs or other evidence for an in-person check.",
+        "sources": [
+          "https://myescambia.com/our-services/animal-welfare/animal-shelter"
+        ]
+      },
+      {
+        "heading": "Check the purpose and address before travel",
+        "text": "Escambia’s contact page lists Animal Control and Animal Shelter separately. Use the shelter address for a reclaim visit and ask the response service about an animal still in the community.",
+        "sources": [
+          "https://myescambia.com/our-services/animal-welfare/animal-shelter",
+          "https://myescambia.com/contact-us"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a phone description conclusively identify my pet at the county shelter?",
+        "answer": "The county says staff cannot identify an animal by phone or email and asks owners to visit with ownership evidence.",
+        "sources": [
+          "https://myescambia.com/our-services/animal-welfare/animal-shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://myescambia.com/our-services/animal-welfare/animal-shelter",
+        "label": "Escambia County — shelter lost-pet and reclaim information"
+      },
+      {
+        "url": "https://myescambia.com/contact-us",
+        "label": "Escambia County — distinct shelter and animal-control contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Clermont": {
+    "intro": "Clermont’s Lake Hiawatha Preserve includes two dog parks within a larger passive recreation site. Its trails, picnic pavilion and other amenities are separate from the designated dog spaces. Plan the visit around the dog-park entrances and current facility information rather than assuming every part of the preserve has identical pet-access conditions.",
+    "sections": [
+      {
+        "heading": "Choose the dog-space destination",
+        "text": "The city’s Lake Hiawatha listing specifically identifies two dog parks. Check the entrance signs to select the suitable area instead of releasing the dog on arrival in the broader preserve.",
+        "sources": [
+          "https://www.clermontfl.gov/facilities/facility/details/Lake-Hiawatha-32"
+        ]
+      },
+      {
+        "heading": "Use the city listing for the whole visit",
+        "text": "Clermont also lists the pavilion, playground and restrooms, useful when coordinating a household outing. Follow each area’s posted rules; a pavilion or playground amenity does not establish off-leash permission outside the dog parks.",
+        "sources": [
+          "https://www.clermontfl.gov/facilities/facility/details/Lake-Hiawatha-32"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Lake Hiawatha only a dog park?",
+        "answer": "No. Clermont describes a larger passive preserve with two dog parks and other recreation amenities.",
+        "sources": [
+          "https://www.clermontfl.gov/facilities/facility/details/Lake-Hiawatha-32"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.clermontfl.gov/facilities/facility/details/Lake-Hiawatha-32",
+        "label": "Clermont — Lake Hiawatha Preserve"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Ocoee": {
+    "intro": "Ocoee’s Code Enforcement page explicitly sends animal-related complaints to Orange County Animal Services. That is distinct from the city’s ordinary property-code reporting form. For recreation, Ocoee lists a dog park at Montgomery Park; check its current signs and access rules rather than assuming every municipal walking track has off-leash permission.",
+    "sections": [
+      {
+        "heading": "Use the county route for an animal complaint",
+        "text": "Ocoee identifies Orange County Animal Services as the animal-complaint service. Describe the animal and incident location through that route rather than assuming a city property-code submission requests an officer.",
+        "sources": [
+          "https://www.ocoee.org/1207/Code-Enforcement"
+        ]
+      },
+      {
+        "heading": "Find the Montgomery Park dog amenity",
+        "text": "The city facility page lists a dog park alongside a walking track, pavilion and play areas at Montgomery Avenue. Use the designated dog space and posted rules; those amenities do not make the whole site an off-leash enclosure.",
+        "sources": [
+          "https://www.ocoee.org/894/Montgomery-Park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should Ocoee animal complaints use the ordinary city code-report form?",
+        "answer": "The city’s Code Enforcement page directs animal-related complaints to Orange County Animal Services.",
+        "sources": [
+          "https://www.ocoee.org/1207/Code-Enforcement"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ocoee.org/1207/Code-Enforcement",
+        "label": "Ocoee — animal-complaint referral"
+      },
+      {
+        "url": "https://www.ocoee.org/894/Montgomery-Park",
+        "label": "Ocoee — Montgomery Park dog amenity"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

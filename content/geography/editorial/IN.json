@@ -1,0 +1,820 @@
+{
+  "Indianapolis": {
+    "intro": "For Indianapolis families struggling to keep a pet, IndyCARES is a practical first stop before requesting shelter admission. The program serves Marion County residents at risk of surrendering to Indianapolis Animal Care Services. Its assistance route and surrender request are connected, but submitting information starts a conversation about options rather than confirming an immediate drop-off.",
+    "sections": [
+      {
+        "heading": "Ask about keeping your pet",
+        "text": "Explain what is making pet ownership difficult when contacting IndyCARES. The city describes assistance for owners facing surrender, so a request can explore support or rehoming options before a shelter appointment becomes necessary.",
+        "sources": [
+          "https://www.indy.gov/activity/assistance-for-owned-pets"
+        ]
+      },
+      {
+        "heading": "Send a useful intake request",
+        "text": "The surrender page asks for your name, contact details and home address, along with the pet’s species, age, sex, background and reason for surrender. Include those details at the start so the team can assess the situation and advise on the next step.",
+        "sources": [
+          "https://www.indy.gov/activity/surrender-an-animal"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does emailing IndyCARES book a shelter drop-off?",
+        "answer": "No. The city describes a review of the request followed by guidance on next steps. Wait for the team’s instructions before taking an owned pet to the shelter.",
+        "sources": [
+          "https://www.indy.gov/activity/surrender-an-animal"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.indy.gov/activity/assistance-for-owned-pets",
+        "label": "Indianapolis: Assistance for Owned Pets"
+      },
+      {
+        "url": "https://www.indy.gov/activity/surrender-an-animal",
+        "label": "Indianapolis: Surrender an Animal"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fort Wayne": {
+    "intro": "A found dog in Fort Wayne needs the city’s lost-pet procedure, especially when Animal Care & Control is closed. The city describes officer pickup for Fort Wayne residents during its service coverage and specifically warns that the emergency veterinary hospital is not an after-hours holding site for strays. Plan around that distinction before transporting an animal.",
+    "sections": [
+      {
+        "heading": "Check officer coverage first",
+        "text": "Fort Wayne Animal Care & Control limits stray response outside regular coverage, including weekends and holidays. Use its current found-pet page to arrange city assistance rather than assuming an officer can collect every animal at any hour.",
+        "sources": [
+          "https://www.cityoffortwayne.in.gov/244/I-Found-a-Lost-Pet"
+        ]
+      },
+      {
+        "heading": "A veterinary hospital is not stray boarding",
+        "text": "The city explicitly says Northeast Indiana Veterinary Emergency and Specialty Hospital does not hold found animals when Animal Care & Control is closed. That statement concerns stray holding; it should not be read as advice about a sick or injured animal’s treatment needs.",
+        "sources": [
+          "https://www.cityoffortwayne.in.gov/244/I-Found-a-Lost-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I leave a healthy found dog at NIVES overnight?",
+        "answer": "The city says NIVES does not hold stray or found animals when Fort Wayne Animal Care & Control is closed. Follow the city’s found-pet instructions instead.",
+        "sources": [
+          "https://www.cityoffortwayne.in.gov/244/I-Found-a-Lost-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoffortwayne.in.gov/244/I-Found-a-Lost-Pet",
+        "label": "Fort Wayne: I Found a Lost Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Evansville": {
+    "intro": "Adopting through Vanderburgh Humane Society in Evansville begins with matching the household to an individual animal. Its adoption page also links Evansville Animal Care & Control listings, so check which organization has the pet before applying. For VHS animals, prepare identification, relevant household records and time for an in-person meeting rather than treating an online listing as a reservation.",
+    "sections": [
+      {
+        "heading": "Bring the right household information",
+        "text": "VHS requires photo identification and asks owners of existing pets to bring their vaccination records. Renters may be asked for a lease or pet policy. A generic application can be completed ahead of a visit, but adoption still depends on approval.",
+        "sources": [
+          "https://www.vhslifesaver.org/adopt/the-adoption-process"
+        ]
+      },
+      {
+        "heading": "Understand the VHS return commitment",
+        "text": "VHS requires adopters to meet their prospective pet in person, including people traveling from outside Evansville. Its contract also directs animals back to VHS if the adopter later cannot keep them; do not assume private rehoming or transfer to another agency is permitted.",
+        "sources": [
+          "https://www.vhslifesaver.org/adopt/the-adoption-process"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can an out-of-state household adopt from VHS?",
+        "answer": "Yes, VHS says residence elsewhere is allowed, but the adopter must visit and meet the animal. An animal awaiting sterilization may require another pickup trip.",
+        "sources": [
+          "https://www.vhslifesaver.org/adopt/the-adoption-process"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.vhslifesaver.org/adopt/the-adoption-process",
+        "label": "Vanderburgh Humane Society: The Adoption Process"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Carmel": {
+    "intro": "Central Dog Park in Carmel is a membership facility with controlled entry, not an open gate along the Monon Greenway. Carmel Clay Parks & Recreation describes separate dog areas and connections to nearby trails, but access inside the enclosure requires registration. Check the operator’s membership and waitlist information before making this your dog’s off-leash destination.",
+    "sections": [
+      {
+        "heading": "Join before arriving at the gate",
+        "text": "Members receive a key fob for the locked entry system. Registration openings are tied to available places, with a waitlist for interested applicants. The operator also includes dog DNA testing in initial registration; review that process before applying.",
+        "sources": [
+          "https://www.carmelclayparks.com/parks/central-dog-park/"
+        ]
+      },
+      {
+        "heading": "Choose the appropriate space",
+        "text": "Central Dog Park has areas for small and large dogs, with benches, shelters and waste stations. Connecting paths reach Central Park trails, the Monon Greenway and Interurban Trail. Those connections do not replace the membership needed to enter the dog enclosure.",
+        "sources": [
+          "https://www.carmelclayparks.com/parks/central-dog-park/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can one membership household register several dogs?",
+        "answer": "Carmel Clay Parks & Recreation allows up to three dogs per household, and each dog must appear on the registration form.",
+        "sources": [
+          "https://www.carmelclayparks.com/parks/central-dog-park/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.carmelclayparks.com/parks/central-dog-park/",
+        "label": "Carmel Clay Parks & Recreation: Central Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fishers": {
+    "intro": "The Fishers Community Center Dog Park requires preparation before a first visit. Its membership process includes vaccination documentation and a DNA test for each dog, while the enclosure has a dedicated area for dogs under 35 pounds. Check current membership availability or the waitlist through the park operator before heading over with a dog expecting immediate access.",
+    "sections": [
+      {
+        "heading": "Prepare each dog’s registration",
+        "text": "The operator requests proof of rabies, Bordetella, parvovirus and distemper vaccination, plus a DNA test for every registered dog. A household may register up to three dogs. Collect individual records instead of assuming one family application covers undocumented pets.",
+        "sources": [
+          "https://fisherscommunitycenter.com/DogPark/"
+        ]
+      },
+      {
+        "heading": "Plan who accompanies the dog",
+        "text": "The small-dog space is designated for dogs weighing less than 35 pounds. Human visitors must be at least 13, and visitors aged 13–17 need a parent or guardian. Check those restrictions when combining the outing with a family visit to the Community Center.",
+        "sources": [
+          "https://fisherscommunitycenter.com/DogPark/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the dog park open to every Community Center visitor?",
+        "answer": "The dog park has its own membership requirements and capacity limits. Check its current registration or waitlist status; visiting the center alone does not complete dog registration.",
+        "sources": [
+          "https://fisherscommunitycenter.com/DogPark/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://fisherscommunitycenter.com/DogPark/",
+        "label": "Fishers Community Center: Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "South Bend": {
+    "intro": "South Bend residents should use the city’s Animal Resource Center for municipal animal services and its own adoption process. The South Bend Animal Resource Center combines shelter work with animal welfare responsibilities, but meeting an adoptable animal requires advance coordination. Start with the city’s application instructions rather than assuming a neighboring community’s humane society handles a South Bend request.",
+    "sections": [
+      {
+        "heading": "Arrange an adoption meeting",
+        "text": "SBARC describes adoptions by appointment. Complete the adoption application and obtain approval before meeting animals; the application can be started ahead of the visit or through the center’s process. Confirm arrangements directly with the center.",
+        "sources": [
+          "https://southbendin.gov/department/animal-resource-center/"
+        ]
+      },
+      {
+        "heading": "Use the city welfare guidance",
+        "text": "The center maintains a separate animal welfare and ordinances resource for local responsibilities and enforcement information. A question about a municipal animal concern belongs in that service route, rather than in an adoption application intended to match a household with a pet.",
+        "sources": [
+          "https://southbendin.gov/department/animal-resource-center/animal-welfare-and-ordinances/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I simply arrive to meet a SBARC adoption dog?",
+        "answer": "The city describes appointment-based adoption visits and requires application approval before animal meetings. Arrange the visit with SBARC first.",
+        "sources": [
+          "https://southbendin.gov/department/animal-resource-center/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://southbendin.gov/department/animal-resource-center/",
+        "label": "South Bend: Animal Resource Center"
+      },
+      {
+        "url": "https://southbendin.gov/department/animal-resource-center/animal-welfare-and-ordinances/",
+        "label": "South Bend: Animal Welfare and Ordinances"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bloomington": {
+    "intro": "In Bloomington, Monroe County Humane Association and the city animal shelter fill different roles. MCHA operates a nonprofit veterinary clinic and support programs; it does not run the municipal shelter or keep animals available for adoption. Knowing that difference helps a family find food or veterinary assistance without delaying a search for a missing pet.",
+    "sections": [
+      {
+        "heading": "Choose assistance rather than shelter intake",
+        "text": "MCHA describes a veterinary clinic with tiered pricing and appointment arrangements, plus a pet food pantry at its Animal Care Campus. Ask the association about eligibility and the current process for the specific service needed; its clinic is not described as free care for everyone.",
+        "sources": [
+          "https://www.monroehumane.org/frequently-asked-questions/"
+        ]
+      },
+      {
+        "heading": "Take shelter questions to the city",
+        "text": "MCHA directs shelter and adoption inquiries to Bloomington Animal Care & Control. Its guidance also distinguishes animal welfare reports within city limits from reports elsewhere in Monroe County, so give the actual incident location when requesting help.",
+        "sources": [
+          "https://www.monroehumane.org/frequently-asked-questions/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I adopt an animal at MCHA’s clinic?",
+        "answer": "No. MCHA states it does not operate a shelter or have adoptable animals. Bloomington Animal Care & Control operates the municipal shelter.",
+        "sources": [
+          "https://www.monroehumane.org/frequently-asked-questions/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.monroehumane.org/frequently-asked-questions/",
+        "label": "Monroe County Humane Association: Frequently Asked Questions"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Noblesville": {
+    "intro": "Noblesville pet owners considering surrender can ask Humane Society for Hamilton County about help before making that decision. The society lists Noblesville within its resident service area and describes support with food, supplies and behavior concerns. Its intake instructions also distinguish bringing one animal from surrendering several, an important detail for families facing a larger household change.",
+    "sections": [
+      {
+        "heading": "Discuss the problem before giving up a pet",
+        "text": "The society lists behavior assistance and resources for food, supplies and veterinary needs among its alternatives to surrender. Its local services page identifies a partnership with Good Samaritan of Hamilton County for food and supplies; ask which route fits your circumstances.",
+        "sources": [
+          "https://www.hamiltonhumane.com/surrendering-a-pet",
+          "https://www.hamiltonhumane.com/local-services"
+        ]
+      },
+      {
+        "heading": "Arrange a multiple-pet surrender",
+        "text": "The surrender instructions require an appointment when bringing more than one pet. Tell the team the number and types of animals involved before traveling, and check the current intake instructions for your Noblesville address.",
+        "sources": [
+          "https://www.hamiltonhumane.com/surrendering-a-pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do several pets need a surrender appointment?",
+        "answer": "Yes. Humane Society for Hamilton County specifically requires an appointment for surrendering more than one animal.",
+        "sources": [
+          "https://www.hamiltonhumane.com/surrendering-a-pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hamiltonhumane.com/surrendering-a-pet",
+        "label": "Humane Society for Hamilton County: Surrendering a Pet"
+      },
+      {
+        "url": "https://www.hamiltonhumane.com/local-services",
+        "label": "Humane Society for Hamilton County: Local Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hammond": {
+    "intro": "Hammond’s police Animal Control service is limited to animals within Hammond city limits. That boundary matters in a region where a nearby shelter or similar mailing address can make agencies appear interchangeable. Use Hammond’s service for a city animal concern, and separate a lost-pet report from the application needed to adopt a shelter animal.",
+    "sections": [
+      {
+        "heading": "Confirm the incident is in Hammond",
+        "text": "Hammond Police describes its animal-control coverage as city limits only and excludes wildlife service. Give the street location when asking for help so the department can establish whether the request belongs to Hammond.",
+        "sources": [
+          "https://hammondpolice.com/animal-control/"
+        ]
+      },
+      {
+        "heading": "Use the correct shelter request",
+        "text": "Report a missing pet to Animal Control so the office has the information for its lost-animal records. For adoption, the city describes a written shelter application and review. An adoption inquiry is not the same request as identifying or reclaiming your own missing animal.",
+        "sources": [
+          "https://hammondpolice.com/animal-control/",
+          "https://www.gohammond.com/departments/animal-control/adoption/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Hammond Animal Control collect wildlife outside the city?",
+        "answer": "No. Its published scope excludes wildlife and locations outside Hammond city limits. Ask for the appropriate agency rather than assuming Hammond provides a regional pickup service.",
+        "sources": [
+          "https://hammondpolice.com/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://hammondpolice.com/animal-control/",
+        "label": "Hammond Police: Animal Control"
+      },
+      {
+        "url": "https://www.gohammond.com/departments/animal-control/adoption/",
+        "label": "City of Hammond: Adoption"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lafayette": {
+    "intro": "Animal concerns inside Lafayette city limits go through Lafayette’s police dispatch route, even though Tippecanoe County and West Lafayette have their own animal-control services nearby. The city’s Animal Control page lists both welfare complaints and loose-animal reports. Start with the actual incident address so a shared Greater Lafayette label does not send the request to the wrong jurisdiction.",
+    "sections": [
+      {
+        "heading": "Report through Lafayette Police",
+        "text": "Lafayette Animal Control officers are dispatched through the Police Department. The city lists stray or unrestrained dogs and cats, bites, neglect, barking complaints and trapped domestic animals among the matters to report through that route.",
+        "sources": [
+          "https://www.lafayette.in.gov/152/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Keep the river’s two cities distinct",
+        "text": "Tippecanoe County’s guidance separately identifies Lafayette and West Lafayette city contacts. A West Lafayette animal-control page is not the procedure for a Lafayette city address, and the county office is not a substitute simply because the mailing address says Lafayette.",
+        "sources": [
+          "https://www.tippecanoe.in.gov/473/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Lafayette city resident use West Lafayette Animal Control?",
+        "answer": "No. The county’s jurisdiction guide directs Lafayette city-limit requests to Lafayette Animal Control and lists West Lafayette separately.",
+        "sources": [
+          "https://www.tippecanoe.in.gov/473/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lafayette.in.gov/152/Animal-Control",
+        "label": "Lafayette: Animal Control"
+      },
+      {
+        "url": "https://www.tippecanoe.in.gov/473/Animal-Control",
+        "label": "Tippecanoe County: Animal Control Jurisdiction"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Greenwood": {
+    "intro": "Greenwood’s municipal dog parks use a membership system with a tag for the dog and an access device for the owner. Before planning an off-leash visit, review the Parks & Recreation application and gather vaccination records. The city’s published waiver makes clear that a microchip identifies a pet but does not replace the park membership tag.",
+    "sections": [
+      {
+        "heading": "Prepare the park application",
+        "text": "The city’s application asks for current vaccination documentation and identifies the Greenwood Community Center as the submission location. Each registered dog receives a collar tag, while the owner’s proximity reader provides controlled access. Confirm the current application and membership availability with Parks & Recreation.",
+        "sources": [
+          "https://www.greenwood.in.gov/egov/documents/1679685356_78477.pdf"
+        ]
+      },
+      {
+        "heading": "Bring identification into the enclosure",
+        "text": "The published rules require a permanent identifier, such as a collar tag or microchip, as well as a current park membership tag. Dogs must be leashed for entry and exit, and members are instructed not to admit unregistered visitors through the gate.",
+        "sources": [
+          "https://www.greenwood.in.gov/egov/documents/1679685356_78477.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a microchip enough to use Greenwood’s dog parks?",
+        "answer": "No. The city’s rules require permanent identification and the current membership tag. A microchip alone does not establish dog-park membership.",
+        "sources": [
+          "https://www.greenwood.in.gov/egov/documents/1679685356_78477.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.greenwood.in.gov/egov/documents/1679685356_78477.pdf",
+        "label": "Greenwood Parks & Recreation: Dog Park Application and Waiver"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gary": {
+    "intro": "For a Gary household exploring adoption through Humane Society of Northwest Indiana, start with the society’s own animal listings and screening process. Its shelter website links both Petfinder and 24Petconnect, while its cat application asks detailed questions about the household. Browse first, then discuss a specific match with the society instead of assuming a listing guarantees approval.",
+    "sections": [
+      {
+        "heading": "Find the society’s available animals",
+        "text": "Humane Society of Northwest Indiana directs prospective adopters to its linked Petfinder and 24Petconnect listings. Contact the shelter about a pet shown there before making plans, since the listing service and the organization making the adoption decision perform different roles.",
+        "sources": [
+          "https://humanesocietynorthwestindiana.org/"
+        ]
+      },
+      {
+        "heading": "Prepare for the cat application",
+        "text": "The society’s cat form requests identification showing the applicant’s current address and information about other residents, housing and the household’s experience with pets. Renters are asked for property-owner details. Complete that background accurately so the discussion can focus on a cat suited to the home.",
+        "sources": [
+          "https://humanesocietynorthwestindiana.org/__static/a70decb2f8368b8ee42716768bff03af/adoption-application-cat-2.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a listed cat bypass HSNI screening?",
+        "answer": "No. The society’s cat application describes adoption screening and consultations, and reserves approval to the organization. An online animal listing is the beginning of the process.",
+        "sources": [
+          "https://humanesocietynorthwestindiana.org/__static/a70decb2f8368b8ee42716768bff03af/adoption-application-cat-2.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://humanesocietynorthwestindiana.org/",
+        "label": "Humane Society of Northwest Indiana: Adoptable Animals"
+      },
+      {
+        "url": "https://humanesocietynorthwestindiana.org/__static/a70decb2f8368b8ee42716768bff03af/adoption-application-cat-2.pdf",
+        "label": "Humane Society of Northwest Indiana: Cat Adoption Application"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Westfield": {
+    "intro": "Dogs can accompany a Westfield Farmers Market outing, but the city’s market pet rules are more specific than simply staying on a leash. Keep the dog close beside you and away from vendors’ goods, and plan breaks beyond the market. The rules also exclude dogs from Grand Junction Plaza buildings, which affects how a family divides a market visit.",
+    "sections": [
+      {
+        "heading": "Give vendors and other shoppers space",
+        "text": "Westfield requires a short leash held in the owner’s hand, with the dog kept at the owner’s side. Keep both the dog’s head and tail away from merchandise, plants and vendor fixtures. Remove a dog that behaves aggressively toward people or other dogs.",
+        "sources": [
+          "https://westfieldin.gov/495/Pet-Rules"
+        ]
+      },
+      {
+        "heading": "Plan the building and bathroom stops",
+        "text": "The market guidance asks owners to take dogs off-site for potty breaks and clean up waste. Dogs are not allowed inside Grand Junction Plaza buildings, so arrange another person to stay outside when needed rather than bringing the animal through the doorway.",
+        "sources": [
+          "https://westfieldin.gov/495/Pet-Rules"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can my market dog go inside a Grand Junction Plaza building?",
+        "answer": "The city’s Farmers Market pet rules say dogs are not allowed inside any Grand Junction Plaza buildings. Plan the outing around that restriction.",
+        "sources": [
+          "https://westfieldin.gov/495/Pet-Rules"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://westfieldin.gov/495/Pet-Rules",
+        "label": "Westfield: Farmers Market Pet Rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Muncie": {
+    "intro": "Muncie’s Animal Rescue Fund offers an adoption application that can be completed before a particular pet catches your eye. ARF says approved applications remain valid for a year, making early preparation useful for households still looking. Its adoption contract also includes a return requirement, so understand the long-term commitment as well as the initial meeting process.",
+    "sections": [
+      {
+        "heading": "Apply before choosing an animal",
+        "text": "ARF permits applicants to prequalify without selecting a pet. Once approved, the application remains valid for one year; the organization says another application is generally unnecessary for each animal unless requested. Its coordinator then helps arrange the meeting process.",
+        "sources": [
+          "https://www.munciearf.com/adoption-process"
+        ]
+      },
+      {
+        "heading": "Keep ARF involved if circumstances change",
+        "text": "For an animal adopted from ARF, the organization’s contract requires return to ARF if the adopter cannot keep it. The published terms prohibit selling, giving away or surrendering that animal elsewhere. Ask ARF about the return process before arranging a private transfer.",
+        "sources": [
+          "https://www.munciearf.com/adopt-2"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Must I pick an ARF dog before applying?",
+        "answer": "No. ARF allows prequalification without choosing an animal, and says an approved application is good for one year.",
+        "sources": [
+          "https://www.munciearf.com/adoption-process"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.munciearf.com/adoption-process",
+        "label": "Muncie ARF: Adoption Process"
+      },
+      {
+        "url": "https://www.munciearf.com/adopt-2",
+        "label": "Muncie ARF: Adoption Information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kokomo": {
+    "intro": "Kokomo Humane Society provides both shelter care and animal-control functions under agreements with Kokomo and Howard County. That makes it an important local starting point, but a request to adopt or reclaim an animal differs from a field-service complaint. Explain whether you need help with an animal at the shelter or an incident at a particular address.",
+    "sections": [
+      {
+        "heading": "Describe the service you need",
+        "text": "The society’s Animal Care & Control page distinguishes physical housing and care from field work and enforcement. Include the incident location and what is happening when reporting an animal concern, rather than sending only a general adoption inquiry.",
+        "sources": [
+          "https://kokomohumane.org/animal-care-control/"
+        ]
+      },
+      {
+        "heading": "Check the city and county connection",
+        "text": "The operator identifies contracts with both the City of Kokomo and Howard County. Use its published service instructions to establish the appropriate response for your address and situation; a regional role does not mean every request is an unscheduled shelter drop-off.",
+        "sources": [
+          "https://kokomohumane.org/animal-care-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Kokomo Humane Society only an adoption organization?",
+        "answer": "No. Its published Animal Care & Control information describes contracted sheltering and animal-control responsibilities for Kokomo and Howard County in addition to adoption work.",
+        "sources": [
+          "https://kokomohumane.org/animal-care-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kokomohumane.org/animal-care-control/",
+        "label": "Kokomo Humane Society: Animal Care & Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Terre Haute": {
+    "intro": "A Terre Haute Humane Society adoption can involve more than choosing a pet and leaving together immediately. The society requires an approved application, and an animal awaiting sterilization stays until surgery is completed. Prepare transport equipment and discuss the individual animal’s readiness with an Adoption Advisor before counting on a same-day trip home.",
+    "sections": [
+      {
+        "heading": "Meet the animal and complete review",
+        "text": "The society invites prospective adopters to visit during its public adoption hours and meet animals with staff assistance. An adoption application is required and remains subject to advisor approval. Check current visiting arrangements before traveling.",
+        "sources": [
+          "https://www.thhs.org/info/adoption"
+        ]
+      },
+      {
+        "heading": "Prepare for pickup, including a later visit",
+        "text": "An already-sterilized animal may leave after approval, while surgery must be arranged before an unaltered animal goes home. The society requires dogs to leave with a collar and leash and cats in a carrier. Bring equipment appropriate for the pet being adopted.",
+        "sources": [
+          "https://www.thhs.org/info/adoption"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can every approved THHS adopter take a pet home that day?",
+        "answer": "No. The society says animals awaiting sterilization must remain for surgery, and staff will advise when pickup can occur. Same-day departure depends on the animal’s readiness and approval.",
+        "sources": [
+          "https://www.thhs.org/info/adoption"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.thhs.org/info/adoption",
+        "label": "Terre Haute Humane Society: How to Adopt"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Anderson": {
+    "intro": "In Anderson, shelter questions and an animal needing a response on the street follow different routes. The city directs lost-pet and adoption inquiries to Animal Protection League, while loose, aggressive or injured-animal reports go to Anderson Police. For adoption, APL adds household introductions after application approval, so allow time for more than an initial online inquiry.",
+    "sections": [
+      {
+        "heading": "Report the situation to the right team",
+        "text": "The city’s Animal Care & Control guidance sends people seeking a lost animal or adoption information to APL. It directs reports of loose, stray, aggressive or injured animals to the Police Department. State whether you need shelter information or an officer response.",
+        "sources": [
+          "https://www.cityofanderson.com/233/Animal-Care-Control"
+        ]
+      },
+      {
+        "heading": "Prepare the APL application",
+        "text": "APL asks for veterinary information and two references who are not family members or residents of the applicant’s household. After approval, required introductions include family members and existing pets, with meetings arranged through the organization.",
+        "sources": [
+          "https://www.inapl.org/adopt"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I send an adoption application to report a loose dog?",
+        "answer": "No. Anderson’s city guidance directs loose-animal reports to the Police Department. APL’s adoption application serves a separate household screening process.",
+        "sources": [
+          "https://www.cityofanderson.com/233/Animal-Care-Control",
+          "https://www.inapl.org/adopt"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofanderson.com/233/Animal-Care-Control",
+        "label": "Anderson: Animal Care & Control"
+      },
+      {
+        "url": "https://www.inapl.org/adopt",
+        "label": "Animal Protection League: Adopt"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Jeffersonville": {
+    "intro": "Jeffersonville’s J.B. Ogle Animal Shelter is city operated, while agreements extend sheltering to other parts of Clark County. Those agreements do not create one countywide animal-control dispatch service. Give the location of an animal concern before requesting response, and use the shelter’s separate assistance route when asking about help with an owned pet’s sterilization.",
+    "sections": [
+      {
+        "heading": "Separate shelter coverage from officer response",
+        "text": "Clark County describes J.B. Ogle as owned and operated by Jeffersonville, with shelter services elsewhere through interlocal agreements rather than animal-control coverage. Jeffersonville’s animal page directs after-hours city animal-control requests through Jeffersonville Police.",
+        "sources": [
+          "https://cityofjeff.net/animals/",
+          "https://www.clarkcounty.in.gov/residents/animal-welfare"
+        ]
+      },
+      {
+        "heading": "Ask about Clark County assistance",
+        "text": "The city describes a spay/neuter assistance application for Clark County residents at the shelter. Applicants need current identification, and the program uses vouchers for approved veterinary providers. Confirm current eligibility and arrangements before booking a procedure.",
+        "sources": [
+          "https://cityofjeff.net/animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does J.B. Ogle’s regional sheltering mean it dispatches animal control everywhere in Clark County?",
+        "answer": "No. The county explicitly distinguishes sheltering agreements from animal-control services. The incident location determines which response agency to contact.",
+        "sources": [
+          "https://www.clarkcounty.in.gov/residents/animal-welfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cityofjeff.net/animals/",
+        "label": "Jeffersonville: Animals and J.B. Ogle Shelter"
+      },
+      {
+        "url": "https://www.clarkcounty.in.gov/residents/animal-welfare",
+        "label": "Clark County: Animal Welfare"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Elkhart": {
+    "intro": "Elkhart pet owners can contact Humane Society of Elkhart County about a missing animal, but city animal licensing remains a city transaction. The society can provide the paperwork without issuing the license itself. Its field-return program also makes readable tags and current microchip contact details especially useful: an identified loose pet may be returned before reaching the shelter.",
+    "sections": [
+      {
+        "heading": "File the lost-pet report promptly",
+        "text": "HSEC asks owners to call when a pet goes missing and review animals listed online for reclaim. Found animals may be brought to the shelter or reported by phone, so filing a report matters even when no matching shelter photograph appears.",
+        "sources": [
+          "https://elkharthumanesociety.org/animal-services/"
+        ]
+      },
+      {
+        "heading": "Complete licensing with the city",
+        "text": "HSEC states that Elkhart city licenses are not sold at the humane society. Forms can be downloaded or collected there, then submitted to the city. Keep that administrative step separate from contacting HSEC about a lost animal or its microchip appointment service.",
+        "sources": [
+          "https://elkharthumanesociety.org/animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can HSEC issue my Elkhart city animal license?",
+        "answer": "No. It supplies the paperwork, but its published guidance says the license must be obtained from the City of Elkhart.",
+        "sources": [
+          "https://elkharthumanesociety.org/animal-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://elkharthumanesociety.org/animal-services/",
+        "label": "Humane Society of Elkhart County: Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Columbus": {
+    "intro": "Columbus Animal Care Services is the municipal starting point for the city’s shelter and animal-service information. Its website separates ordinary contact requests from the after-hours route to an on-call animal-control officer. Choose the route that matches the timing and nature of the concern, and provide the actual Columbus location so staff can direct the request appropriately.",
+    "sections": [
+      {
+        "heading": "Use the department’s service information",
+        "text": "The city’s Animal Care Services page brings together adoptable animals, public education and its work with rescue and sterilization partners. Begin there for shelter-related questions instead of assuming an unrelated regional adoption listing represents the municipal department.",
+        "sources": [
+          "https://www.columbus.in.gov/animal-care-services/"
+        ]
+      },
+      {
+        "heading": "Distinguish a web message from after-hours contact",
+        "text": "The contact page provides a form for routing ordinary inquiries and separate instructions to page an animal-control officer after hours. A submitted online form should not be treated as confirmation that an officer has received an urgent after-hours request.",
+        "sources": [
+          "https://www.columbus.in.gov/animal-care-services/contact-us/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the ordinary contact form the after-hours officer route?",
+        "answer": "The department publishes a separate paging contact for an animal-control officer after hours. Use its current contact instructions rather than relying on the routine form for that purpose.",
+        "sources": [
+          "https://www.columbus.in.gov/animal-care-services/contact-us/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.columbus.in.gov/animal-care-services/",
+        "label": "Columbus: Animal Care Services"
+      },
+      {
+        "url": "https://www.columbus.in.gov/animal-care-services/contact-us/",
+        "label": "Columbus Animal Care Services: Contact Us"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mishawaka": {
+    "intro": "For Mishawaka animal-control assistance, Humane Society of St. Joseph County is the relevant local operator. Its service area includes Mishawaka and county communities but excludes South Bend city limits. The society also warns that email and online forms are unsuitable for immediate assistance, a useful distinction when a loose-animal problem cannot wait for routine message review.",
+    "sections": [
+      {
+        "heading": "Use Mishawaka’s service area",
+        "text": "The society identifies Mishawaka among the jurisdictions it serves through animal control and sheltering. South Bend maintains a separate city service, so do not switch agencies merely because the two cities share a county or a nearby street.",
+        "sources": [
+          "https://humanesocietystjc.org/department-of-animal-control/"
+        ]
+      },
+      {
+        "heading": "Call when a response is needed",
+        "text": "The contact guidance asks people needing immediate help to call. Email and form complaints are checked during business operations and can take days to reach the right person. Check the current contact page for the appropriate number and distinguish office business from adoption visiting arrangements.",
+        "sources": [
+          "https://humanesocietystjc.org/contact-us/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will an emailed complaint receive immediate animal-control attention?",
+        "answer": "The society says to call for immediate assistance and warns against relying on email or an online complaint form for that purpose.",
+        "sources": [
+          "https://humanesocietystjc.org/contact-us/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://humanesocietystjc.org/department-of-animal-control/",
+        "label": "Humane Society of St. Joseph County: Animal Control"
+      },
+      {
+        "url": "https://humanesocietystjc.org/contact-us/",
+        "label": "Humane Society of St. Joseph County: Contact Us"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lawrence": {
+    "intro": "A stray collected by Lawrence Animal Control is taken to Indianapolis Animal Care Services, according to the city’s published guidance. Reporting an animal in Lawrence and locating it afterward can therefore involve two agencies. Keep the pickup location and identifying details together, and remember that the city’s own pet-license process is separate from the receiving shelter’s work.",
+    "sections": [
+      {
+        "heading": "Report locally, then follow the receiving shelter",
+        "text": "Lawrence’s Animal Control page provides city contact information and an after-hours nonemergency dispatch route. It identifies Indianapolis Animal Care Services as the destination for strays collected in Lawrence. Confirm the receiving facility’s current reclaim arrangements before traveling.",
+        "sources": [
+          "https://www.cityoflawrence.org/police/animal-control"
+        ]
+      },
+      {
+        "heading": "Use the Lawrence license application",
+        "text": "The same city page links its dog and cat licensing application. A pet’s shelter destination outside Lawrence does not move the household’s city registration task to Indianapolis; use the Lawrence form and its current instructions for a Lawrence residence.",
+        "sources": [
+          "https://www.cityoflawrence.org/police/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where should I check after Lawrence picks up my stray pet?",
+        "answer": "The city says strays collected in Lawrence are taken to Indianapolis Animal Care Services. Contact Lawrence about the pickup details and IACS about the animal’s current location and reclaim process.",
+        "sources": [
+          "https://www.cityoflawrence.org/police/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoflawrence.org/police/animal-control",
+        "label": "Lawrence Police: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

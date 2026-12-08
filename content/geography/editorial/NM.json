@@ -1,0 +1,156 @@
+{
+  "Albuquerque": {
+    "intro": "Albuquerque’s city adoption search includes animals in shelters and a separate group living with foster families. Check which kind of listing you are reading before making a trip. Foster-pet meetings need coordination with the city’s foster team; the animal will not necessarily be waiting in a public kennel.",
+    "sections": [
+      {
+        "heading": "Read the listing’s location",
+        "text": "The city adoption page separates foster animals from those currently in its shelters and provides a contact for arranging foster meet-and-greets. Keep the animal ID with your inquiry. A promising photograph is a starting point for a conversation, not confirmation that the pet is at the facility you plan to visit.",
+        "sources": [
+          "https://www.cabq.gov/pets/adoptions"
+        ]
+      },
+      {
+        "heading": "Understand the working-cat route",
+        "text": "Albuquerque also lists a working-cat program for cats that do not want ordinary close contact with people. These placements have different expectations from adopting a social house cat. Read the program description and discuss the setting with staff instead of choosing solely on appearance or assuming every listed cat is suited to the same household routine.",
+        "sources": [
+          "https://www.cabq.gov/pets/adoptions"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I visit a foster-listed Albuquerque pet at a city kennel?",
+        "answer": "Not necessarily. The city says its foster-listed pets are not currently at the shelters. Contact the foster team through the adoption page to arrange a meeting.",
+        "sources": [
+          "https://www.cabq.gov/pets/adoptions"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cabq.gov/pets/adoptions",
+        "label": "Albuquerque — Read the listing’s location"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Las Cruces": {
+    "intro": "The Animal Services Center of the Mesilla Valley provides a direct lost-animal search for Las Cruces owners, alongside separate adoption listings and lost-and-found reports. Its Bataan Memorial West center publishes different return-to-owner and adoption schedules. Check the service you need rather than treating every listed opening time as an intake or adoption appointment.",
+    "sections": [
+      {
+        "heading": "Search found animals and file a report",
+        "text": "ASCMV links to animals currently in its care, a lost-and-found map, and lost or found reporting. Use those channels together when searching for a missing pet. The adoption list is a different view of the shelter’s animals and should not be your only check for a newly impounded pet.",
+        "sources": [
+          "https://www.ascmv.org/"
+        ]
+      },
+      {
+        "heading": "Plan the visit around the actual task",
+        "text": "The center’s website separates reclaim visits from adoption hours and notes a daily closure. It also asks that animals not enter the lobby. Contact staff for arrival instructions before bringing a pet or found animal, and check the current schedule for your task rather than relying on a general map listing.",
+        "sources": [
+          "https://www.ascmv.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is ASCMV’s adoption list its lost-pet search?",
+        "answer": "No. Its website provides a distinct found-animals-in-care link plus lost-and-found reports and a map. Check those when looking for your own pet.",
+        "sources": [
+          "https://www.ascmv.org/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ascmv.org/",
+        "label": "Las Cruces — Search found animals and file a report"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rio Rancho": {
+    "intro": "Rio Rancho’s Animal Resource Center handles city pet licensing and adoption, while Sandoval County’s Sheriff animal-control service covers unincorporated areas. A Rio Rancho mailing address does not settle that boundary. For city licensing, bring current rabies documentation and proof of spay or neuter status, or ask about the intact-animal permit.",
+    "sections": [
+      {
+        "heading": "Match licensing to the vaccination record",
+        "text": "Rio Rancho permits a three-year license when it aligns with the pet’s rabies expiration. Ask staff which term fits the actual certificate rather than assuming every vaccine or city registration has the same duration. The Animal Resource Center is the city’s identified purchase point and can explain required documentation for intact pets.",
+        "sources": [
+          "https://rrnm.gov/5085/Pet-Licensing-Rabies"
+        ]
+      },
+      {
+        "heading": "Confirm the animal’s location before visiting",
+        "text": "The center says online adoption listings may not show every available animal and invites people to call about availability. For a field concern outside city limits, Sandoval County describes its animal-control service as covering unincorporated areas. Keep a precise location with either inquiry so it reaches the appropriate city or county team.",
+        "sources": [
+          "https://rrnm.gov/5083/Adopt-a-Pet",
+          "https://www.sandovalcountynm.gov/elected-officials/scso/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a Rio Rancho license last three years?",
+        "answer": "The city says a three-year license is available when its period aligns with the pet’s rabies vaccination expiration. Staff can confirm the term supported by your records.",
+        "sources": [
+          "https://rrnm.gov/5085/Pet-Licensing-Rabies"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://rrnm.gov/5085/Pet-Licensing-Rabies",
+        "label": "Rio Rancho — Match licensing to the vaccination record"
+      },
+      {
+        "url": "https://rrnm.gov/5083/Adopt-a-Pet",
+        "label": "Rio Rancho — Confirm the animal’s location before visiting"
+      },
+      {
+        "url": "https://www.sandovalcountynm.gov/elected-officials/scso/animal-control/",
+        "label": "Rio Rancho — Confirm the animal’s location before visiting"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Santa Fe": {
+    "intro": "Santa Fe city Animal Services operates through the Police Department; Santa Fe County has its own Sheriff animal-control contact. Determine where the incident occurred before requesting an officer. The city page links separately to dog parks, the shelter and wildlife agencies, so an adoption inquiry and a stray-animal response should follow different channels.",
+    "sections": [
+      {
+        "heading": "Use city dispatch inside Santa Fe",
+        "text": "The city Animal Services page directs violation reports through Santa Fe Police non-emergency dispatch. Officers address stray or vicious animals, nuisance complaints and welfare concerns. Give the location, current condition and whether the animal is contained so dispatch can identify the request rather than relying on a general shelter message.",
+        "sources": [
+          "https://santafenm.gov/police/police-patrol/police-animal-services-division"
+        ]
+      },
+      {
+        "heading": "Distinguish the county route",
+        "text": "Santa Fe County publishes a separate Animal Control dispatch number and directs licensing to Santa Fe Animal Shelter & Humane Society. If your address is outside city limits, check that county process. A shelter located in Santa Fe can serve a different administrative role from the city’s field officers.",
+        "sources": [
+          "https://www.santafecountynm.gov/sheriff/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Santa Fe city and county animal-control dispatch the same service?",
+        "answer": "They publish separate contacts. Use city Police Animal Services for a city-limit incident and the Sheriff’s county route when the location falls under county service.",
+        "sources": [
+          "https://santafenm.gov/police/police-patrol/police-animal-services-division",
+          "https://www.santafecountynm.gov/sheriff/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://santafenm.gov/police/police-patrol/police-animal-services-division",
+        "label": "Santa Fe — Use city dispatch inside Santa Fe"
+      },
+      {
+        "url": "https://www.santafecountynm.gov/sheriff/animal-control",
+        "label": "Santa Fe — Distinguish the county route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

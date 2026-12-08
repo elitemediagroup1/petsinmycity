@@ -1,28 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lost Pet Assistant &mdash; What To Do If You Lost Your Pet | PetsInMyCity</title>
-<meta name="description" content="Lost your pet? Get an immediate action plan from our AI lost pet assistant. Every minute matters — start here.">
+<title>Lost Pet Assistant — What To Do If You Lost Your Pet | PetsInMyCity</title>
+<meta name="description" content="Organize a lost-pet search, local reports and identification records. An educational checklist that does not file reports or search live shelter records.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://petsinmycity.com/tools/lost-pet/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PetsInMyCity">
 <meta property="og:url" content="https://petsinmycity.com/tools/lost-pet/">
 <meta property="og:title" content="Lost Pet Assistant — What To Do If You Lost Your Pet">
-<meta property="og:description" content="Lost your pet? Get an immediate action plan from our AI lost pet assistant. Every minute matters — start here.">
+<meta property="og:description" content="Organize a lost-pet search, local reports and identification records. An educational checklist that does not file reports or search live shelter records.">
 <meta property="og:image" content="https://petsinmycity.com/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@petsinmycity">
 <meta name="twitter:title" content="Lost Pet Assistant — What To Do If You Lost Your Pet">
-<meta name="twitter:description" content="Lost your pet? Get an immediate action plan from our AI lost pet assistant. Every minute matters — start here.">
+<meta name="twitter:description" content="Organize a lost-pet search, local reports and identification records. An educational checklist that does not file reports or search live shelter records.">
 <meta name="twitter:image" content="https://petsinmycity.com/assets/logo.png">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <meta name="theme-color" content="#F59E0B">
 <link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/script.js" defer></script>
-<script src="/assets/lucy.js" defer></script>
+<script src="/assets/script.js" defer=""></script>
+<script src="/assets/lucy.js" defer=""></script>
 <style>
 .tool-card{background:#fff;border:1px solid #f0e5ce;border-radius:14px;padding:28px;box-shadow:0 4px 20px rgba(146,64,14,0.06)}
 .tool-label{display:block;font-family:Nunito,sans-serif;font-weight:700;font-size:0.92rem;color:#1a1a1a;margin:14px 0 8px 0}
@@ -56,27 +54,27 @@
 <section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff">
   <div class="container">
     <nav style="font-family:Nunito,sans-serif;font-size:0.85rem;color:rgba(255,255,255,0.9);margin-bottom:16px">
-      <a href="/" style="color:#fff;text-decoration:none">Home</a> &rsaquo;
-      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> &rsaquo;
+      <a href="/" style="color:#fff;text-decoration:none">Home</a> ›
+      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> ›
       <span>Lost Pet Assistant</span>
     </nav>
     <h1 style="font-family:Nunito,sans-serif;font-weight:800;font-size:2.3rem;line-height:1.15;margin:0 0 12px 0;color:#fff">Lost Pet Assistant</h1>
-    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Every minute matters. Get your personalized action plan right now.</p>
+    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Start a coordinated search and report your pet missing to the agency serving the area. Use this tool to organize tasks while you contact local shelters, check identification records and gather recent photos.</p>
   </div>
 </section>
 <section style="background:#fff;padding:48px 0">
   <div class="container" style="max-width:760px">
     <div class="tool-card">
-      <div class="urgent-banner">&#128680; Act fast &mdash; pets found within the first hour have the highest recovery rate.</div>
+      <div class="urgent-banner">Report your pet missing promptly and keep local agencies and identification records updated. This tool does not file reports for you.</div>
       <label class="tool-label">Pet type</label>
       <div class="tool-toggle-group">
-        <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'dog')">&#128054; Dog</button>
-        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">&#128049; Cat</button>
+        <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'dog')">🐶 Dog</button>
+        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">🐱 Cat</button>
         <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'other')">Other</button>
       </div>
       <label class="tool-label" for="dur">How long missing?</label>
       <select id="dur" class="tool-select">
-        <option value="less than 1 hour" selected>Less than 1 hour</option>
+        <option value="less than 1 hour" selected="">Less than 1 hour</option>
         <option value="1-6 hours">1-6 hours</option>
         <option value="6-24 hours">6-24 hours</option>
         <option value="1-3 days">1-3 days</option>
@@ -84,7 +82,7 @@
       </select>
       <label class="tool-label" for="area">Last seen location type</label>
       <select id="area" class="tool-select">
-        <option value="my neighborhood" selected>My neighborhood</option>
+        <option value="my neighborhood" selected="">My neighborhood</option>
         <option value="unfamiliar area">Unfamiliar area</option>
         <option value="rural or wooded area">Rural or wooded area</option>
         <option value="near a busy road">Near a busy road</option>
@@ -96,37 +94,23 @@
         <button type="button" class="tool-toggle" data-toggle="chip" onclick="_toggle('chip',this,'no')">No</button>
         <button type="button" class="tool-toggle" data-toggle="chip" onclick="_toggle('chip',this,'unknown')">Unknown</button>
       </div>
-      <button id="tool-submit" type="button" class="tool-submit" onclick="runLost()">Get My Action Plan &#128246;</button>
+      <button id="tool-submit" type="button" class="tool-submit" onclick="runLost()">Get My Action Plan 📶</button>
     </div>
     <div id="tool-result" style="margin-top:24px"></div>
 
 
   </div>
 </section>
-<section style="background:#FFF8E7;padding:48px 0">
-  <div class="container">
-    <p style="font-family:Nunito,sans-serif;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:#92400E;text-align:center;margin-bottom:8px">How it works</p>
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;text-align:center;color:#1a1a1a;margin-bottom:32px">Three simple steps</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;max-width:900px;margin:0 auto">
-      <div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">1</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Tell us about your pet.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">2</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Describe the situation and how long it has been.</p></div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center"><div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">3</div><p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Get a step-by-step action plan with resources.</p></div>
-    </div>
-  </div>
-</section>
+<section class="editorial-tool" style="padding: 48px 24px; background: rgb(255, 250, 243);"><div class="container" style="max-width: 880px;"><h2>Keep reports, identification and sightings together</h2><p style="line-height: 1.75; margin: 18px 0px;">This assistant generates an educational checklist from your answers. It does not notify animal control, search every shelter's live records or track a microchip. Make the missing-pet report yourself, save the reference number and ask how to update it. Confirm which city or county agency handles the place where the animal was last seen.</p><p style="line-height: 1.75; margin: 18px 0px;">ASPCA recommends checking local resources and keeping microchip contact information current. Gather a clear photo, distinguishing features and a reliable contact method. Keep a dated log of sightings and contacts so helpers do not repeat the same task or act on outdated information. Be cautious with unsolicited payment requests and verify a claimed shelter contact through its published number.</p><p class="editorial-citations"><a href="https://www.aspca.org/pet-care/general-pet-care/finding-lost-pet">ASPCA: finding a lost pet and updating microchip records</a> </p><small>Explanation written by PetsInMyCity; sources checked December 8, 2026. Tool results are generated on request and are not independently reviewed articles.</small></div></section>
 <section style="background:#fafafa;padding:48px 0">
   <div class="container">
     <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.5rem;text-align:center;color:#1a1a1a;margin-bottom:24px">Related pet tools</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:900px;margin:0 auto">
-      <a href="/tools/emergency-finder/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Emergency Finder &rarr;</a><a href="/tools/symptom-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Symptom Checker &rarr;</a><a href="/tools/vet-cost-estimator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Vet Cost Estimator &rarr;</a>
+      <a href="/tools/emergency-finder/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Emergency Finder →</a><a href="/tools/symptom-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Symptom Checker →</a><a href="/tools/vet-cost-estimator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Vet Cost Estimator →</a>
     </div>
   </div>
 </section>
-<section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff;text-align:center">
-  <div class="container">
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;color:#fff;margin:0 0 12px 0">Have more pet questions?</h2>
-    <p style="font-family:Inter,sans-serif;font-size:1rem;color:rgba(255,255,255,0.95);max-width:560px;margin:0 auto 22px">Ask Lucy AI &mdash; our 24/7 pet assistant for everything from health to training.</p>
-    <a href="/lucy/" style="display:inline-block;background:#fff;color:#92400E;font-family:Nunito,sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:10px;text-decoration:none">&#10024; Ask Lucy AI</a>
-  </div>
-</section>
+
 <div id="site-footer"></div>
 <script>
 function _el(id){return document.getElementById(id);}
@@ -148,12 +132,13 @@ function runLost(){
 }
 </script>
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-YVNBXJBZZ3');
 </script>
-</body>
-</html>
+
+
+</body></html>

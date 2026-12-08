@@ -1,0 +1,43 @@
+{
+  "Washington": {
+    "intro": "DC Health identifies Brandywine Valley SPCA as the operator of the DC Animal Shelter at DC Village. Its animal-services pages also flag the New York Avenue facility as closing soon. Confirm the current receiving location before traveling, particularly when searching for a lost pet or arranging an animal-care visit.",
+    "sections": [
+      {
+        "heading": "Check the operator and destination",
+        "text": "DC Health’s Animal Care and Control page names the contracted shelter operator. Use the current agency and operator instructions for the actual service you need; an old New York Avenue address in a directory may not be the right destination.",
+        "sources": [
+          "https://dchealth.dc.gov/animal-services",
+          "https://dchealth.dc.gov/service/animal-care-and-control"
+        ]
+      },
+      {
+        "heading": "Separate urgent assistance from public visiting",
+        "text": "The District publishes animal-care assistance contacts alongside public adoption and visiting information. A shelter’s public visiting period is not the same as emergency animal-control availability, so follow the contact route matching the situation.",
+        "sources": [
+          "https://dchealth.dc.gov/service/animal-care-and-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I assume the New York Avenue shelter is still the right destination?",
+        "answer": "No. DC Health flags that location as closing soon and lists the DC Village shelter; confirm the current destination directly before traveling.",
+        "sources": [
+          "https://dchealth.dc.gov/animal-services",
+          "https://dchealth.dc.gov/service/animal-care-and-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://dchealth.dc.gov/animal-services",
+        "label": "Animal Services | dchealth"
+      },
+      {
+        "url": "https://dchealth.dc.gov/service/animal-care-and-control",
+        "label": "Animal Care and Control | dchealth"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

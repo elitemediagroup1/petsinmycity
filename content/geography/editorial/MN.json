@@ -1,0 +1,728 @@
+{
+  "Minneapolis": {
+    "intro": "Minneapolis Animal Care & Control’s missing-pet information separates animals at its shelter from found animals still staying with the people who discovered them. Check both views and file the Petco Love Lost report linked by the city. For adoption, foster-listed pets need a meeting appointment even though ordinary shelter adoption visits do not.",
+    "sections": [
+      {
+        "heading": "Search shelter and finder-held animals",
+        "text": "MACC keeps a list of recent resident-found animals that are not physically at its shelter. Check that alongside shelter strays and the city-linked lost-pet report. Contact staff promptly about a possible match and provide photographs and identifying records rather than assuming a single shelter gallery covers every report.",
+        "sources": [
+          "https://www.minneapolismn.gov/resident-services/animals-pets/find-lost-pet/"
+        ]
+      },
+      {
+        "heading": "Arrange meetings with foster pets",
+        "text": "The adoption page says a pet listed in a foster home requires a call to schedule a meeting at MACC. Other adoption visits generally do not require an appointment. Check the listing’s location before traveling, and remember that pre-adoption during stray hold can change if the original owner reclaims the animal.",
+        "sources": [
+          "https://www.minneapolismn.gov/resident-services/animals-pets/pet-adoption/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are every Minneapolis found-pet listing’s animals at MACC?",
+        "answer": "No. The city also lists recent resident-found pets that remain with their finders. Check both those reports and the shelter’s animals.",
+        "sources": [
+          "https://www.minneapolismn.gov/resident-services/animals-pets/find-lost-pet/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.minneapolismn.gov/resident-services/animals-pets/find-lost-pet/",
+        "label": "Minneapolis — Search shelter and finder-held animals"
+      },
+      {
+        "url": "https://www.minneapolismn.gov/resident-services/animals-pets/pet-adoption/",
+        "label": "Minneapolis — Arrange meetings with foster pets"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Saint Paul": {
+    "intro": "Saint Paul’s field-service guidance distinguishes a sick, injured or aggressive animal from healthy roaming cats and normal outdoor wildlife. Officers say they do not respond to healthy stray-cat or healthy-wildlife complaints. For a missing pet, still contact the city shelter and use the appropriate reporting route rather than assuming every outdoor animal is an intake case.",
+    "sections": [
+      {
+        "heading": "Describe the condition when reporting",
+        "text": "Saint Paul asks people to call directly about injured or dangerous animals and offers an online incident form for other concerns. Explain the location and observable condition. A healthy cat passing through a yard is a different request from an injured animal, and the field team may not provide the same response to both.",
+        "sources": [
+          "https://www.stpaul.gov/departments/safety-inspections/animal-control/animal-field-services"
+        ]
+      },
+      {
+        "heading": "Check the city shelter’s records",
+        "text": "The city operates Saint Paul Animal Shelter and asks owners searching for a lost pet to contact Animal Services. Provide a photograph, chip or tag information and last-seen details. A regional rescue adoption listing is not a substitute for checking the city’s own shelter and reports.",
+        "sources": [
+          "https://www.stpaul.gov/departments/safety-inspections/animal-services-0"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Saint Paul Animal Control respond to every healthy stray cat?",
+        "answer": "Its field-service page says officers do not respond to healthy stray-cat or healthy-wildlife complaints. Describe any injury, illness or threat when asking about the appropriate service.",
+        "sources": [
+          "https://www.stpaul.gov/departments/safety-inspections/animal-control/animal-field-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.stpaul.gov/departments/safety-inspections/animal-control/animal-field-services",
+        "label": "Saint Paul — Describe the condition when reporting"
+      },
+      {
+        "url": "https://www.stpaul.gov/departments/safety-inspections/animal-services-0",
+        "label": "Saint Paul — Check the city shelter’s records"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rochester": {
+    "intro": "Rochester does not require a traditional city license for ordinary dogs, cats and ferrets, but its identification and rabies requirements still apply. The city allows an ID tag with current owner details or a microchip for identification. Special animal uses, such as keeping hens, follow a different permit process.",
+    "sections": [
+      {
+        "heading": "Keep identification current without a license renewal",
+        "text": "The city’s Animal Control & Licensing page distinguishes ordinary household pets from permit categories. Check that the tag or chip can actually reach you after a move or phone-number change. The absence of a traditional city license is not an exemption from identification or vaccination obligations.",
+        "sources": [
+          "https://www.rochestermn.gov/home-property-utilities/animal-control-licenses/"
+        ]
+      },
+      {
+        "heading": "Ask about the specific animal permit",
+        "text": "Rochester describes a hen permit, including a separate educational exception for a larger number. Check the current permit process before setting up a coop or assuming the household-pet identification rule covers it. Property and animal-use approvals are different from a dog’s tag or microchip record.",
+        "sources": [
+          "https://www.rochestermn.gov/home-property-utilities/animal-control-licenses/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Rochester’s lack of an ordinary pet license mean no identification is needed?",
+        "answer": "No. The city requires ordinary dogs, cats and ferrets to have an ID tag with current contact information or a microchip, alongside applicable rabies requirements.",
+        "sources": [
+          "https://www.rochestermn.gov/home-property-utilities/animal-control-licenses/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.rochestermn.gov/home-property-utilities/animal-control-licenses/",
+        "label": "Rochester — Keep identification current without a license renewal"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bloomington": {
+    "intro": "Bloomington’s animal shelter receives animals from several contracted communities as well as Bloomington itself. Its contact guidance separates general Animal Control questions from in-progress calls through dispatch. Owners should identify where a pet was found and ask about the shelter’s held-animal records, not just animals already available for adoption.",
+    "sections": [
+      {
+        "heading": "Use dispatch for an in-progress concern",
+        "text": "Bloomington’s Animal Control Unit page lists a general-question contact and a separate dispatch number for matters such as a dog currently at large. Choose the response channel that matches what is happening now and provide the precise location. A shelter adoption message is not automatically a field-response request.",
+        "sources": [
+          "https://www.bloomingtonmn.gov/pd/animal-control-unit"
+        ]
+      },
+      {
+        "heading": "Complete the post-adoption requirements",
+        "text": "The shelter page says new owners agree to provide proof of sterilization and, for Bloomington residents, licensing within the stated post-adoption period. Ask for the individual animal’s records and what remains to be done. A completed adoption contract is not the same as finishing every city registration requirement.",
+        "sources": [
+          "https://www.bloomingtonmn.gov/pd/bloomington-animal-shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Bloomington shelter only receive animals found in Bloomington?",
+        "answer": "The city lists sheltering contracts with Richfield, Eden Prairie and the Metropolitan Airports Commission as well. Give the actual found location when asking about an impound.",
+        "sources": [
+          "https://www.bloomingtonmn.gov/pd/animal-control-unit"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bloomingtonmn.gov/pd/animal-control-unit",
+        "label": "Bloomington — Use dispatch for an in-progress concern"
+      },
+      {
+        "url": "https://www.bloomingtonmn.gov/pd/bloomington-animal-shelter",
+        "label": "Bloomington — Complete the post-adoption requirements"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Duluth": {
+    "intro": "Duluth Animal Control holds lost or found animals for an owner-search period and then transfers suitable unclaimed animals to local shelters for adoption. That means a missing-pet search should start with Animal Control even when you already know the area’s rescue organizations. City dog and cat licensing is a separate annual registration.",
+    "sections": [
+      {
+        "heading": "Check the custody stage",
+        "text": "The city describes holding found pets for five days before an adoptable, unclaimed animal transfers to a local shelter. Contact Animal Control promptly with photos and identifying details, and continue the wider shelter search if time has passed. A rescue adoption page may reflect a later stage than the original city intake.",
+        "sources": [
+          "https://duluthmn.gov/police/information-services/animal-control/"
+        ]
+      },
+      {
+        "heading": "Use the correct license category",
+        "text": "Duluth’s licensing page separates ordinary dog and cat licenses from categories such as rescue organizations and keeping chickens. Annual ordinary licenses follow the calendar year. Select the animal or activity you actually have rather than assuming one registration approves every type of household or animal-related operation.",
+        "sources": [
+          "https://duluthmn.gov/city-clerk/licenses-permits/animal-licensing/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Duluth Animal Control keep every unclaimed pet for direct adoption?",
+        "answer": "Its page describes transferring suitable unclaimed animals to a local shelter after the owner-search hold. Check Animal Control first and ask about any later transfer.",
+        "sources": [
+          "https://duluthmn.gov/police/information-services/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://duluthmn.gov/police/information-services/animal-control/",
+        "label": "Duluth — Check the custody stage"
+      },
+      {
+        "url": "https://duluthmn.gov/city-clerk/licenses-permits/animal-licensing/",
+        "label": "Duluth — Use the correct license category"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Brooklyn Park": {
+    "intro": "Brooklyn Park’s current animal-control page identifies PUPS in Maple Grove as its lost-pet facility, but reclaiming begins with city fees and records. Owners must pay the City of Brooklyn Park and provide current rabies proof. Confirm that release step before going straight to the multi-city kennel.",
+    "sections": [
+      {
+        "heading": "Complete the city’s reclaim step",
+        "text": "The city says owners reclaiming from PUPS must provide current rabies proof and pay impound and boarding fees through Brooklyn Park. Ask staff what confirmation the facility needs. A pet’s presence at a shared kennel does not make every member city’s release procedure identical.",
+        "sources": [
+          "https://www.brooklynpark.org/animal-control-2/"
+        ]
+      },
+      {
+        "heading": "Check the current facility before traveling",
+        "text": "Brooklyn Park identifies PUPS on 89th Avenue North in Maple Grove. Confirm the current pickup arrangement with city staff and the facility rather than relying on a future-project announcement or a general map listing. A planned animal facility is not evidence that intake has already moved.",
+        "sources": [
+          "https://www.brooklynpark.org/animal-control-2/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Brooklyn Park reclaim go straight to PUPS without city payment?",
+        "answer": "The city says fees must be paid at the City of Brooklyn Park and current rabies proof provided. Confirm the release process before the kennel visit.",
+        "sources": [
+          "https://www.brooklynpark.org/animal-control-2/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.brooklynpark.org/animal-control-2/",
+        "label": "Brooklyn Park — Complete the city’s reclaim step"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Woodbury": {
+    "intro": "Woodbury Community Service Officers handle domestic-animal control, and pets whose owners cannot be found are transported to Companion Animal Center. That is different from assuming a humane society with “Woodbury” in its location name receives every city stray. Confirm the current receiving facility through the Police Department’s animal-control page.",
+    "sections": [
+      {
+        "heading": "Use the city’s named receiving route",
+        "text": "Woodbury’s official page identifies Companion Animal Center for a found pet that cannot be returned to an owner. Report a missing animal with photographs, tag or chip details and the last-seen location. A private rescue listing or another municipality’s Woodbury-area directory may describe a different shelter arrangement.",
+        "sources": [
+          "https://www.woodburymn.gov/630/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Distinguish wildlife removal",
+        "text": "The city says police respond to wildlife presenting an immediate safety threat, while ordinary removal questions may need Minnesota DNR information or a private wildlife service. Describe the species and situation rather than expecting domestic-animal impound service to remove every wild animal outdoors.",
+        "sources": [
+          "https://www.woodburymn.gov/630/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Woodbury city strays automatically go to any shelter with Woodbury in its name?",
+        "answer": "No. The city’s current Animal Control page names Companion Animal Center for pets that cannot be returned to an owner. Confirm that route with city staff.",
+        "sources": [
+          "https://www.woodburymn.gov/630/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.woodburymn.gov/630/Animal-Control",
+        "label": "Woodbury — Use the city’s named receiving route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lakeville": {
+    "intro": "Lakeville Police does not house animals or offer pets for adoption, and the city says it does not pick up cats. For a missing pet or a field concern, use its Animal Control guidance before driving to the police station. Off-leash space at the Ritter Farm dog park does not make the adjoining farm park off leash.",
+    "sections": [
+      {
+        "heading": "Ask about the actual animal and receiving location",
+        "text": "Lakeville publishes a non-emergency animal-contact route and directs cat questions to local shelters. Explain the species, found location and any injury or immediate concern. Do not assume the police building has kennels or a public adoption desk simply because police handle some animal-service calls.",
+        "sources": [
+          "https://lakevillemn.gov/1507/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Keep Ritter Farm Park separate from its dog park",
+        "text": "The city describes a fenced dog park beside Ritter Farm Park and explicitly requires leashes throughout the remainder of the farm park. Review the specific seasonal off-leash areas elsewhere in Lakeville, too. A designated rink or dog enclosure does not extend its rules to all adjoining trails.",
+        "sources": [
+          "https://lakevillemn.gov/1441/Dog-Park-Off-Leash-Dog-Areas"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I look for a Lakeville impound by walking into police adoption kennels?",
+        "answer": "The city says Lakeville Police does not house animals or have pets for adoption. Contact the service for the appropriate receiving-location check.",
+        "sources": [
+          "https://lakevillemn.gov/1507/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://lakevillemn.gov/1507/Animal-Control",
+        "label": "Lakeville — Ask about the actual animal and receiving location"
+      },
+      {
+        "url": "https://lakevillemn.gov/1441/Dog-Park-Off-Leash-Dog-Areas",
+        "label": "Lakeville — Keep Ritter Farm Park separate from its dog park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Plymouth": {
+    "intro": "Plymouth no longer licenses ordinary dogs or cats, but it still requires identification and has a separate multiple-animal license for larger households. Police take impounds to PUPS in Maple Grove. Keep those three tasks distinct: identification, household approval and reclaiming a particular animal are not the same process.",
+    "sections": [
+      {
+        "heading": "Check identification and household limits",
+        "text": "The city allows a chip or an identifying tag for ordinary pet identification, while households exceeding its dog-and-cat limits need a multiple-animal license. Ask about the property and animal mix before adding pets. The end of ordinary pet licensing did not remove every animal-related permit requirement.",
+        "sources": [
+          "https://www.plymouthmn.gov/departments/public-safety/police-/regulations-enforcement/animal-control"
+        ]
+      },
+      {
+        "heading": "Use PUPS for a shelter match",
+        "text": "Plymouth identifies the multi-city Pets Under Police Security facility on 89th Avenue North in Maple Grove as its impound location. Contact the facility about a possible match and current release fees. A Plymouth animal-control report and a PUPS reclaim visit can involve different steps.",
+        "sources": [
+          "https://www.plymouthmn.gov/departments/public-safety/police-/regulations-enforcement/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Plymouth’s no-license policy mean any number of pets is allowed?",
+        "answer": "No. The city retains household limits and requires a multiple-animal license to exceed them. Ask about the actual mix of dogs and cats.",
+        "sources": [
+          "https://www.plymouthmn.gov/departments/public-safety/police-/regulations-enforcement/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.plymouthmn.gov/departments/public-safety/police-/regulations-enforcement/animal-control",
+        "label": "Plymouth — Check identification and household limits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Blaine": {
+    "intro": "Blaine requires dog licensing from six months and gives new city residents thirty days to obtain it. Its license term is tied to a two-year period that can depend on purchase date. Check the actual expiry rather than assuming every purchase creates twenty-four new months of coverage.",
+    "sections": [
+      {
+        "heading": "Bring the rabies certificate",
+        "text": "Blaine’s licensing page requires current rabies proof and offers an online application, mail and Police Department counter options. Keep the certificate available and confirm which term the application provides. A veterinary tag or private chip account does not replace the city registration.",
+        "sources": [
+          "https://www.blainemn.gov/644/Dog-Licenses"
+        ]
+      },
+      {
+        "heading": "Check the household before adding dogs",
+        "text": "The city’s page describes an ordinary limit of three licensed dogs at a residence. Ask Police licensing staff about your household before assuming another individual application authorizes more animals. Registration of one pet and permission for a larger group are separate questions.",
+        "sources": [
+          "https://www.blainemn.gov/644/Dog-Licenses"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Blaine newcomers have to wait until the next renewal season to license a dog?",
+        "answer": "The city says residents moving in have thirty days to purchase the required dog license. Prepare the current rabies certificate and use the city’s application route.",
+        "sources": [
+          "https://www.blainemn.gov/644/Dog-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.blainemn.gov/644/Dog-Licenses",
+        "label": "Blaine — Bring the rabies certificate"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Maple Grove": {
+    "intro": "Maple Grove hosts the multi-city PUPS facility, where lost pets are cared for while owners are sought. The city’s lost-pet page identifies the facility on 89th Avenue North and a staff contact for reclaim questions. A pet at PUPS may come from another member city, so the find location still matters.",
+    "sections": [
+      {
+        "heading": "Use the PUPS lost-pet check",
+        "text": "Maple Grove links the PUPS found-animal posts and gives a direct facility contact. Check there with photos, chip or tag details and the last-seen location. A general city adoption search is not the same as checking an animal temporarily held for its family.",
+        "sources": [
+          "https://maplegrovemn.gov/246/Find-my-lost-pet-PUPS"
+        ]
+      },
+      {
+        "heading": "Confirm the release arrangement",
+        "text": "The city identifies the address where pets can be reclaimed, but a multi-city facility can involve requirements from the originating municipality as well as the kennel. Ask PUPS which records, payments and pickup arrangements apply before traveling. Do not assume another member city’s reclaim instructions automatically fit a Maple Grove case.",
+        "sources": [
+          "https://maplegrovemn.gov/246/Find-my-lost-pet-PUPS"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does every animal at PUPS necessarily come from Maple Grove?",
+        "answer": "No. Maple Grove describes PUPS as a multi-city facility. Tell staff where the pet disappeared or was found when checking a match.",
+        "sources": [
+          "https://maplegrovemn.gov/246/Find-my-lost-pet-PUPS"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://maplegrovemn.gov/246/Find-my-lost-pet-PUPS",
+        "label": "Maple Grove — Use the PUPS lost-pet check"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Cloud": {
+    "intro": "St. Cloud Animal Control handles local complaints including loose animals, bites, welfare concerns and lost pets. Its dog-licensing service supports identification, but a license purchase does not itself report a disappearance. Contact the city about the missing animal and keep the last-seen location and usable identification details with that report.",
+    "sections": [
+      {
+        "heading": "State the response you need",
+        "text": "The city’s Animal Control page lists different complaint categories, from barking to bites and extreme-weather exposure. Describe the actual behavior and location instead of making only a broad “animal problem” request. That helps staff distinguish an active welfare concern from routine registration or advice.",
+        "sources": [
+          "https://ci.stcloud.mn.us/389/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Plan cleanup on shared routes",
+        "text": "St. Cloud’s animal guidance specifically connects dog-waste cleanup with local ponds, lakes and rivers and requires removal from public property, including parks, streets and sidewalks. Carry cleanup supplies before leaving home. A quiet trail or an unpaved verge is not a reason to leave waste behind.",
+        "sources": [
+          "https://ci.stcloud.mn.us/389/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does obtaining a St. Cloud dog license also file a lost-pet report?",
+        "answer": "Treat them as separate tasks. The city lists licensing and lost-pet complaint response as different services; tell Animal Control explicitly when the pet is missing.",
+        "sources": [
+          "https://ci.stcloud.mn.us/389/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ci.stcloud.mn.us/389/Animal-Control",
+        "label": "St. Cloud — State the response you need"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Eagan": {
+    "intro": "Eagan uses a primary police kennel at Companion Animal Hospital and an emergency kennel if that location is full. The city also tells finders not to bring strays directly to those facilities because they are not authorized to accept them from the public. Report the find to Eagan first and arrange the appropriate response.",
+    "sections": [
+      {
+        "heading": "Check both kennel possibilities",
+        "text": "The city’s lost-pet page identifies Companion Animal Hospital as its main kennel and American Boarding Kennels as the emergency alternative. If a missing pet is not at the first location, ask Animal Control whether the emergency kennel was used. Keep the same photo and identifying details with both inquiries.",
+        "sources": [
+          "https://www.ci.eagan.mn.us/lost-found-pets"
+        ]
+      },
+      {
+        "heading": "Report a find before transport",
+        "text": "Eagan explicitly asks finders to call and complete a found-pet report rather than delivering the animal directly to the contracted kennels. Describe the animal’s location and whether it poses a safety concern. A veterinary practice’s role as a city kennel does not make it an unrestricted public stray-drop-off point.",
+        "sources": [
+          "https://www.ci.eagan.mn.us/lost-found-pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I take an Eagan stray directly to the city’s contracted kennel?",
+        "answer": "The city says those shelters are not authorized to accept stray animals directly from the public. Report the find to Eagan Animal Control first.",
+        "sources": [
+          "https://www.ci.eagan.mn.us/lost-found-pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ci.eagan.mn.us/lost-found-pets",
+        "label": "Eagan — Check both kennel possibilities"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Burnsville": {
+    "intro": "Burnsville no longer requires ordinary city pet licenses, but identification, rabies and kennel-permit requirements remain. Its residential hobby-kennel license follows a two-year cycle, while commercial kennel licenses renew annually. Determine whether you need a kennel approval rather than assuming the end of ordinary pet licenses removed every animal-related application.",
+    "sections": [
+      {
+        "heading": "Keep ordinary pet identification current",
+        "text": "The city’s Pet and Kennel Licenses page says dogs and cats still need identification and describes applicable rabies requirements. Check the owner contact on tags and chip records after a move. Not paying an ordinary pet-license fee does not remove those ongoing responsibilities.",
+        "sources": [
+          "https://burnsvillemn.gov/191/Pet-and-Kennel-Licenses"
+        ]
+      },
+      {
+        "heading": "Choose the correct kennel category",
+        "text": "Burnsville distinguishes residential hobby-kennel and commercial kennel terms and lists application contacts through Police or American Boarding Kennels. Ask which category fits the actual use of your property before submitting. A boarding facility being an application location does not make every household application a commercial license.",
+        "sources": [
+          "https://burnsvillemn.gov/191/Pet-and-Kennel-Licenses"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Burnsville still require an ordinary dog or cat license?",
+        "answer": "Its current page says city pet licenses are no longer required, while identification, rabies and applicable kennel-license rules remain.",
+        "sources": [
+          "https://burnsvillemn.gov/191/Pet-and-Kennel-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://burnsvillemn.gov/191/Pet-and-Kennel-Licenses",
+        "label": "Burnsville — Keep ordinary pet identification current"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Coon Rapids": {
+    "intro": "Coon Rapids identifies Companion Animal Care & Control in Oakdale as the place where stray and quarantined animals are kept. That receiving location is outside Coon Rapids, so check the city’s named service rather than assuming a local humane-society campus has every impound. Larger dog-and-cat households also need a separate multiple-pet permit.",
+    "sections": [
+      {
+        "heading": "Follow the named impound route",
+        "text": "The city’s Animal Issues page provides the response instructions for a found animal and identifies the receiving service. When a pet disappears, ask about that facility’s records and the city report, using photographs and the actual last-seen location. An adoption list at another shelter is only part of a wider search.",
+        "sources": [
+          "https://www.coonrapidsmn.gov/252/Animal-Issues"
+        ]
+      },
+      {
+        "heading": "Check the multiple-pet permit",
+        "text": "Coon Rapids requires a multiple-pet permit for any combination of four or more dogs and cats. Ask about that household approval before adding animals. The city’s animal guidance also distinguishes wildlife management from domestic-pet service, so the species and circumstances matter when asking for response.",
+        "sources": [
+          "https://www.coonrapidsmn.gov/252/Animal-Issues"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Coon Rapids say stray or quarantined animals are kept?",
+        "answer": "Its Animal Issues page identifies Companion Animal Care & Control in Oakdale. Use that named receiving route while contacting the city about a possible impound.",
+        "sources": [
+          "https://www.coonrapidsmn.gov/252/Animal-Issues"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.coonrapidsmn.gov/252/Animal-Issues",
+        "label": "Coon Rapids — Follow the named impound route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Eden Prairie": {
+    "intro": "Eden Prairie’s missing-pet guidance identifies Bloomington Animal Shelter as a receiving location for found animals whose owners cannot be located. The fact that the shelter is in another city can make it easy to miss in a local search. Contact Eden Prairie and check the contracted shelter instead of limiting the search to nearby rescue names.",
+    "sections": [
+      {
+        "heading": "Look at the contracted shelter",
+        "text": "Eden Prairie explains that animals found in Bloomington, Richfield and Eden Prairie can be brought to the Bloomington shelter when an owner cannot be found. Provide the incident location and identifying details when asking about a match. A city boundary does not stop a contracted shelter from receiving another city’s pets.",
+        "sources": [
+          "https://www.edenprairiemn.gov/city-government/departments/police-department/regulations-and-enforcement/animal-control/lost-and-found-pets"
+        ]
+      },
+      {
+        "heading": "Include other shelter inquiries without skipping the official route",
+        "text": "The city notes that finders sometimes take animals directly to a humane society. Check those additional possibilities while keeping the city report and Bloomington shelter inquiry active. Different arrival routes are why a single website search cannot reliably rule out every possible local shelter match.",
+        "sources": [
+          "https://www.edenprairiemn.gov/city-government/departments/police-department/regulations-and-enforcement/animal-control/lost-and-found-pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why check a Bloomington shelter for an Eden Prairie missing pet?",
+        "answer": "Eden Prairie’s official guidance identifies Bloomington Animal Shelter as the contracted receiving route when an owner cannot be located. Check it alongside the city report and other shelter leads.",
+        "sources": [
+          "https://www.edenprairiemn.gov/city-government/departments/police-department/regulations-and-enforcement/animal-control/lost-and-found-pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.edenprairiemn.gov/city-government/departments/police-department/regulations-and-enforcement/animal-control/lost-and-found-pets",
+        "label": "Eden Prairie — Look at the contracted shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Apple Valley": {
+    "intro": "Apple Valley’s dog license runs on a two-calendar-year cycle, not necessarily twenty-four months from the day you buy it. The city gives a late-summer purchase as an example of a shorter remaining term. Check the printed expiry and keep the required city and rabies tags with the dog.",
+    "sections": [
+      {
+        "heading": "Read the calendar term before renewal",
+        "text": "Apple Valley requires licensing for dogs over six months and identifies the Police Department front desk as a purchase point. Prepare the current application and vaccination records, then confirm the term you are purchasing. A two-year-cycle label does not guarantee two full years remain on a mid-cycle purchase.",
+        "sources": [
+          "https://applevalleymn.gov/284/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Keep leash and identification ready",
+        "text": "The city’s Animal Control page requires dogs to be leashed off the owner’s property and describes impound-related charges if they run at large. Tags assist identification but do not substitute for restraint. Check the collar and leash before an outing rather than treating a current license as permission to roam.",
+        "sources": [
+          "https://applevalleymn.gov/284/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will an Apple Valley license always last twenty-four months after purchase?",
+        "answer": "No. The city describes a two-calendar-year cycle and gives an example where a mid-cycle purchase has a shorter remaining term. Check the expiry on the license.",
+        "sources": [
+          "https://applevalleymn.gov/284/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://applevalleymn.gov/284/Animal-Control",
+        "label": "Apple Valley — Read the calendar term before renewal"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Edina": {
+    "intro": "Edina requires dog licensing from six months, while cats do not need a city license. Its current dog-license form separately identifies off-leash-area collars, so ordinary registration and dog-park access should not be treated as one automatic approval. Check the current year’s form and the particular off-leash-area requirements.",
+    "sections": [
+      {
+        "heading": "Use the current dog-license form",
+        "text": "Edina’s annual form offers online or Police Department counter applications and asks for current rabies information. Use the correct calendar-year application rather than a saved prior-year form. The Animal Control page distinguishes dogs from cats, so do not apply a nearby city’s cat-license rule automatically.",
+        "sources": [
+          "https://www.edinamn.gov/303/Animal-Control",
+          "https://www.edinamn.gov/FormCenter/Pets-Apiaries-36/Dog-License-Application-for-2026-217"
+        ]
+      },
+      {
+        "heading": "Keep identification useful",
+        "text": "Edina says a dog found with a current city license may be returned to its owner rather than impounded. That is a possible outcome, not a guarantee. Check the tag and city contact record after a move, and ask about any separate off-leash-area collar needed before a dog-park visit.",
+        "sources": [
+          "https://www.edinamn.gov/303/Animal-Control",
+          "https://www.edinamn.gov/FormCenter/Pets-Apiaries-36/Dog-License-Application-for-2026-217"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an Edina cat need the same city license as a dog?",
+        "answer": "The city’s Animal Control page says cats need not be licensed, while dogs over six months must have the city license. Other care and control requirements still apply.",
+        "sources": [
+          "https://www.edinamn.gov/303/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.edinamn.gov/303/Animal-Control",
+        "label": "Edina — Use the current dog-license form"
+      },
+      {
+        "url": "https://www.edinamn.gov/FormCenter/Pets-Apiaries-36/Dog-License-Application-for-2026-217",
+        "label": "Edina — Use the current dog-license form"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Minnetonka": {
+    "intro": "Minnetonka does not require a dog license, but dogs must wear an identification tag. Its leash guidance also distinguishes neighborhood walks from designated off-leash areas and calls for shortening a retractable lead when others are close. Check those practical requirements before assuming a no-license policy means no local pet rules.",
+    "sections": [
+      {
+        "heading": "Keep the dog’s contact tag readable",
+        "text": "Minnetonka says the identification tag should include the owner’s phone number, with name and address also recommended. Its lost-or-found reporting route is separate from that identification record. Report a missing pet explicitly and check the city’s found-animal reports rather than relying only on the tag or chip database.",
+        "sources": [
+          "https://www.minnetonkamn.gov/government/departments/police-department/services/animal-control"
+        ]
+      },
+      {
+        "heading": "Adjust the leash around other users",
+        "text": "The city permits specified retractable-leash use in neighborhoods but requires shortening it when another person or animal is nearby. Off-leash use in parks is limited to designated areas identified by signs or fencing. Plan the shared-route portions of the walk rather than relying solely on an open grassy space.",
+        "sources": [
+          "https://www.minnetonkamn.gov/government/departments/police-department/services/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Minnetonka’s no-dog-license policy remove the identification-tag requirement?",
+        "answer": "No. The city specifically says dogs still need an ID tag, including a usable owner phone number.",
+        "sources": [
+          "https://www.minnetonkamn.gov/government/departments/police-department/services/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.minnetonkamn.gov/government/departments/police-department/services/animal-control",
+        "label": "Minnetonka — Keep the dog’s contact tag readable"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Louis Park": {
+    "intro": "St. Louis Park residents receive city off-leash dog-park access with their dog license, while nonresidents need a separate off-leash permit. The nonresident permit follows the calendar year. Check your residency and the dog’s current registration before assuming the same pass process applies to every visitor.",
+    "sections": [
+      {
+        "heading": "Choose resident or visitor access",
+        "text": "The city requires licensing and rabies vaccination for dogs older than sixteen weeks and says resident park access is included with the license. Nonresidents use the separate permit. Select the route that fits the owner’s residence rather than borrowing a friend’s city registration or assuming another community’s pass is valid.",
+        "sources": [
+          "https://www.stlouisparkmn.gov/Government/Departments-Divisions/Police-Department/Animal-Control"
+        ]
+      },
+      {
+        "heading": "File a missing-pet report separately",
+        "text": "St. Louis Park asks owners of lost pets to contact police non-emergency and local shelters. A dog-park pass or license purchase is not a missing-animal report. Give photographs, tag or chip details and the last-seen location so staff can compare any found-animal information.",
+        "sources": [
+          "https://www.stlouisparkmn.gov/Government/Departments-Divisions/Police-Department/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do St. Louis Park residents need the same off-leash permit as nonresidents?",
+        "answer": "The city says resident off-leash park access is included with the dog license; nonresidents purchase a separate calendar-year off-leash permit.",
+        "sources": [
+          "https://www.stlouisparkmn.gov/Government/Departments-Divisions/Police-Department/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.stlouisparkmn.gov/Government/Departments-Divisions/Police-Department/Animal-Control",
+        "label": "St. Louis Park — Choose resident or visitor access"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

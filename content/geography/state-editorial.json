@@ -1,0 +1,360 @@
+{
+  "AL": {
+    "intro": "Alabama’s local animal-service arrangements reward a careful address check. Huntsville distinguishes a city pet license from a veterinarian’s vaccination tag, while Mobile publishes separate city and county services. Use the city guide for the actual task—registration, a field complaint or an animal already in shelter care—before setting out.",
+    "focusCities": [
+      "Huntsville",
+      "Mobile"
+    ]
+  },
+  "AK": {
+    "intro": "Anchorage’s municipal animal-care system and Fairbanks North Star Borough’s shelter are separate starting points. Juneau has another local operator again. Choose the community where the animal or incident is located, then check the relevant visit arrangements; a service contact in one part of Alaska is not a receiving instruction for another.",
+    "focusCities": [
+      "Anchorage",
+      "Fairbanks",
+      "Juneau"
+    ]
+  },
+  "AZ": {
+    "intro": "Arizona’s cities do not all send the same animal concern to the same county desk. Phoenix involves several response organizations, while Tucson’s Pima Animal Care Center separates licensing, protection and owner-assistance questions. The local guides explain those routes and distinguish designated dog areas from the parks around them.",
+    "focusCities": [
+      "Phoenix",
+      "Tucson"
+    ]
+  },
+  "AR": {
+    "intro": "Arkansas owners can encounter separate field and shelter teams even within one city. Fort Smith Animal Haven directs field requests to police but handles its own lost-pet search. Little Rock’s Animal Village is another municipal arrangement. Start with the guide matching the incident location and carry the animal’s identifying details into the inquiry.",
+    "focusCities": [
+      "Fort Smith",
+      "Little Rock"
+    ]
+  },
+  "CA": {
+    "intro": "California’s municipal boundaries matter more than a familiar shelter name. Baldwin Park changed providers in July 2026, while nearby Arcadia is covered by a different organization. Use the city’s current service relationship and the animal’s receiving record, rather than choosing a facility solely because it is nearby or shares the city’s name.",
+    "focusCities": [
+      "Baldwin Park",
+      "Arcadia"
+    ]
+  },
+  "CO": {
+    "intro": "Colorado’s city requirements can differ within the same regional search. Denver’s licensing process includes a separate breed-restricted permit route, while Colorado Springs publishes designated off-leash spaces and a distinct animal-law-enforcement contact. Open the city guide before completing paperwork or treating a trail outing as permission to be off leash.",
+    "focusCities": [
+      "Denver",
+      "Colorado Springs"
+    ]
+  },
+  "CT": {
+    "intro": "Connecticut pet owners often need both the town clerk and animal control, for different reasons. Stamford’s licensing task is separate from an incident report; New Haven distinguishes shelter operations from Humane Commission oversight. Match the question to the operational service instead of assuming every animal-related city page is a shelter front desk.",
+    "focusCities": [
+      "Stamford",
+      "New Haven"
+    ]
+  },
+  "DE": {
+    "intro": "Delaware’s statewide animal-welfare system has an important local exception. Wilmington identifies the state response service, while Dover retains dog-control responsibility inside its city limits. A cruelty concern, a loose dog and a pet already in a receiving shelter may therefore need different contacts. The two city guides explain the distinction.",
+    "focusCities": [
+      "Wilmington",
+      "Dover"
+    ]
+  },
+  "FL": {
+    "intro": "Florida’s local guides separate city response teams, county animal services and park-specific access. Jacksonville offers its own community missing-animal information; Miami-Dade organizes contacts by the task being requested. Check the receiving facility as well as the agency name, particularly when arranging reclaim, surrender or an adoption visit.",
+    "focusCities": [
+      "Jacksonville",
+      "Miami"
+    ]
+  },
+  "GA": {
+    "intro": "An Atlanta mailing address does not settle whether Fulton or DeKalb handles an animal-control request. Elsewhere in Georgia, Columbus has its own lost-and-found process through Paws Humane’s animal-service operation. Use the incident’s county and city context, then choose the relevant report or shelter search rather than a generic metro listing.",
+    "focusCities": [
+      "Atlanta",
+      "Columbus"
+    ]
+  },
+  "HI": {
+    "intro": "Oʻahu’s Hawaiian Humane lost-and-found service and Hawaiʻi County’s animal-control agency are different island systems. Honolulu owners should check animals in care and reports from finders; Hilo owners should use the county’s own response route. Choose the correct island service before arranging a visit or asking where an animal was received.",
+    "focusCities": [
+      "Honolulu",
+      "Hilo"
+    ]
+  },
+  "ID": {
+    "intro": "Idaho Humane Society provides contracted animal-control services for Boise and Meridian, but a municipal licensing task can still involve a city-clerk route. The guides distinguish those records from a request for an officer and explain why the correct service location matters before an adoption, intake or veterinary-service visit.",
+    "focusCities": [
+      "Boise",
+      "Meridian"
+    ]
+  },
+  "IA": {
+    "intro": "Iowa’s city systems differ in both paperwork and response arrangements. Des Moines asks existing license holders to link their record before using its online account process; Cedar Rapids publishes an after-hours route through police dispatch. Use the relevant city instructions so an administrative renewal does not become an accidental duplicate application or a delayed response request.",
+    "focusCities": [
+      "Des Moines",
+      "Cedar Rapids"
+    ]
+  },
+  "KS": {
+    "intro": "Kansas shelter and officer services are not always the same organization. Wichita Animal Services and Kansas Humane Society share a campus with different roles; Overland Park separates police response from the reclaim location in its pet-owner guide. Choose the city first, then ask where the particular animal or transaction belongs.",
+    "focusCities": [
+      "Wichita",
+      "Overland Park"
+    ]
+  },
+  "KY": {
+    "intro": "Kentucky’s local resources include help with keeping a pet as well as shelter admission. Louisville’s resource information offers support routes distinct from surrender, while Lexington-Fayette’s registration process includes cats as well as dogs. Read the city’s own requirements before treating an intake appointment, owner-assistance request and annual license as one task.",
+    "focusCities": [
+      "Louisville",
+      "Lexington"
+    ]
+  },
+  "LA": {
+    "intro": "Louisiana’s parish partnerships and city rules need separate attention. Lake Charles identifies a Calcasieu Parish service agreement; St. George publishes its own animal registration ordinance. Begin with the community tied to your address and the particular task, whether that is a field request, a shelter visit or a registration record.",
+    "focusCities": [
+      "Lake Charles",
+      "St. George"
+    ]
+  },
+  "ME": {
+    "intro": "Maine’s municipal animal-control contacts and receiving shelters work alongside each other. Portland’s resources connect owners with Animal Refuge League of Greater Portland, while Augusta has a police animal-control contact and a separate licensing task. Keep the found location with the report so a regional shelter name does not obscure the relevant town.",
+    "focusCities": [
+      "Portland",
+      "Augusta"
+    ]
+  },
+  "MD": {
+    "intro": "Maryland offers a clear example of why an address alone is not enough: Baltimore Animal Control and BARCS share a building but have different jobs. Frederick County also distinguishes its stray-sheltering role from the local humane society’s support. Use the city guides to separate an officer request from a report or reclaim inquiry.",
+    "focusCities": [
+      "Baltimore",
+      "Frederick"
+    ]
+  },
+  "MN": {
+    "intro": "Minnesota’s local procedures differ for animals in shelter, animals staying with finders and animals still in the community. Minneapolis asks owners to check more than one found-pet view; Saint Paul describes limits on response to healthy roaming cats and wildlife. Choose the report that matches the animal’s actual situation.",
+    "focusCities": [
+      "Minneapolis",
+      "Saint Paul"
+    ]
+  },
+  "MS": {
+    "intro": "Mississippi’s Jackson city and Jackson County are different places, despite the similar search terms. The Jackson guide avoids sending city owners to the county shelter in Gautier. In Gulfport, owner surrender follows an appointment process. Check both geography and the type of shelter transaction before taking an animal anywhere.",
+    "focusCities": [
+      "Jackson",
+      "Gulfport"
+    ]
+  },
+  "MO": {
+    "intro": "Missouri’s large metro names can hide important service boundaries. Kansas City separates municipal enforcement from KC Pet Project’s shelter role, while St. Louis City and St. Louis County have distinct animal-service arrangements. Use the actual incident jurisdiction and keep a field request separate from searching for an animal already in care.",
+    "focusCities": [
+      "Kansas City",
+      "St. Louis"
+    ]
+  },
+  "MT": {
+    "intro": "Montana guides need current operational notices as well as everyday outdoor rules. Billings’ November 2026 shelter-intake change makes older contract descriptions unreliable. Missoula’s guidance depends on whether the route is a street, park, trail or conservation area. Check the specific service or destination rather than a broad dog-friendly label.",
+    "focusCities": [
+      "Billings",
+      "Missoula"
+    ]
+  },
+  "NE": {
+    "intro": "Nebraska’s city response teams and humane societies can perform separate roles. Lincoln maintains city animal-control functions alongside Capital Humane Society; Grand Island’s field-service arrangement changed in August 2025. Use the city guide to identify who responds now and who may hold the animal, rather than relying on an old shelter description.",
+    "focusCities": [
+      "Lincoln",
+      "Grand Island"
+    ]
+  },
+  "NV": {
+    "intro": "Nevada’s metro areas are not single animal-service jurisdictions. Las Vegas separates city protection work from The Animal Foundation’s sheltering role, while Henderson has its own service and surrender requirements. An urban mailing address is not enough to choose an agency; check the location of the incident and the purpose of the visit.",
+    "focusCities": [
+      "Las Vegas",
+      "Henderson"
+    ]
+  },
+  "NH": {
+    "intro": "New Hampshire’s shelter and police contacts solve different questions. Manchester publishes city-specific lost-and-found reporting, while Nashua distinguishes animal-control inquiries from humane-society visiting information. Start with where the animal was found and confirm the receiving location before treating an enforcement report as a shelter appointment.",
+    "focusCities": [
+      "Manchester",
+      "Nashua"
+    ]
+  },
+  "NM": {
+    "intro": "New Mexico’s adoption listings can include animals that are not waiting in public kennels. Albuquerque separates foster pets from shelter animals, and Las Cruces publishes different arrangements for return-to-owner and adoption services. Check both the listing type and visit purpose before planning the trip.",
+    "focusCities": [
+      "Albuquerque",
+      "Las Cruces"
+    ]
+  },
+  "NY": {
+    "intro": "New York City offers a license-tag lookup alongside ACC’s broader lost-and-found route; Buffalo separates municipal shelter adoption from dog registration. Those are different records with different purposes. Choose the city and task first, and use the individual animal’s current information rather than assuming an adoption listing is a complete missing-pet search.",
+    "focusCities": [
+      "New York City",
+      "Buffalo"
+    ]
+  },
+  "ND": {
+    "intro": "North Dakota’s local police animal-service pages connect response and impound information in different ways. Fargo identifies the city pound for captured animals and publishes walk requirements; Bismarck provides a police impound listing. Use the city guide to distinguish a request about an animal still outside from a search for one already held.",
+    "focusCities": [
+      "Fargo",
+      "Bismarck"
+    ]
+  },
+  "OK": {
+    "intro": "Oklahoma shelter visits need task-specific preparation. Edmond makes owner surrender appointment based, while Enid has a City ID tag requirement that includes both dogs and cats. A facility’s published hours do not settle what paperwork or arrangement a particular transaction needs. Open the relevant city guide before leaving home.",
+    "focusCities": [
+      "Edmond",
+      "Enid"
+    ]
+  },
+  "OR": {
+    "intro": "Oregon’s city and county roles are easy to confuse in a metro search. Portland directs ordinary domestic-animal complaints to Multnomah County; Salem sends licensing questions to the county serving the address. Recreational access has another boundary again: a designated off-leash area does not make the surrounding park off leash.",
+    "focusCities": [
+      "Portland",
+      "Salem"
+    ]
+  },
+  "RI": {
+    "intro": "Rhode Island’s city animal services distinguish response duty from public visiting. Providence separates lost pets, bites and wildlife questions, while Cranston’s shelter information explains that visitor access and animal-control availability are not identical. Call for the particular task rather than assuming a closed adoption area means no response contact exists.",
+    "focusCities": [
+      "Providence",
+      "Cranston"
+    ]
+  },
+  "SD": {
+    "intro": "South Dakota’s licensing and animal-response tasks need different information. Sioux Falls offers dog and cat licensing through DocuPet or the Law Enforcement Center, while Rapid City’s humane-society service publishes an after-hours police route. Keep the animal’s registration records ready for one task and a precise incident location for the other.",
+    "focusCities": [
+      "Sioux Falls",
+      "Rapid City"
+    ]
+  },
+  "UT": {
+    "intro": "Utah’s valley and county names do not establish one uniform animal-service area. Salt Lake County serves Salt Lake City but not every nearby municipality, and West Valley City separates licensing, return-to-owner and other service contacts. Check the exact city relationship before using a regional result or choosing where to reclaim a pet.",
+    "focusCities": [
+      "Salt Lake City",
+      "West Valley City"
+    ]
+  },
+  "VT": {
+    "intro": "Vermont’s local guides distinguish routine paperwork from response channels. Montpelier’s City Clerk handles dog licensing; Burlington’s police information separates ordinary voicemail inquiries from dispatch needs. Use the contact matching the task, and keep the rabies and registration records separate from a report about an animal needing help.",
+    "focusCities": [
+      "Montpelier",
+      "Burlington"
+    ]
+  },
+  "WA": {
+    "intro": "Washington’s local guides separate city shelters, regional systems and contracted operators. Seattle publishes its own municipal requirements; Spokane uses the regional SCRAPS system with a Spokane Valley shelter location. The right receiving facility can be outside the city where the pet was lost, so check the report and animal record before traveling.",
+    "focusCities": [
+      "Seattle",
+      "Spokane"
+    ]
+  },
+  "WV": {
+    "intro": "West Virginia’s regional shelter names do not mean every municipality has the same officer service. Charleston distinguishes city humane-officer routes from unincorporated Kanawha County, while Huntington’s shelter separates dog and cat intake. Give the actual incident location and choose the animal-specific process rather than starting with a general adoption listing.",
+    "focusCities": [
+      "Charleston",
+      "Huntington"
+    ]
+  },
+  "WI": {
+    "intro": "Wisconsin owners may need paperwork for both the pet and the destination. Milwaukee directs licensing through MADACC, while Madison’s park dog permit is separate from its dog license. Use the city guide to check the task and, for outings, the actual park permission instead of assuming a valid home license covers every visit.",
+    "focusCities": [
+      "Milwaukee",
+      "Madison"
+    ]
+  },
+  "WY": {
+    "intro": "Wyoming’s city and county services can have different response boundaries from shelter coverage. Cheyenne separates field response from shelter searches; Casper’s Metro Animal Services describes shelter-only coverage for Mills. Ask which organization handles the task, especially when you need an officer rather than a place to look for a missing pet.",
+    "focusCities": [
+      "Cheyenne",
+      "Casper"
+    ]
+  },
+  "DC": {
+    "intro": "D.C. Health identifies Brandywine Valley SPCA as the operator of the District’s shelter at DC Village and flags a change involving the New York Avenue facility. Use the current District instructions for the receiving location. A familiar old address is not sufficient when arranging reclaim, intake or an animal-care visit.",
+    "focusCities": [
+      "Washington"
+    ]
+  },
+  "IL": {
+    "intro": "Illinois city shelters distinguish an animal still waiting for its owner from one ready for adoption. Chicago publishes in-person visiting instructions; Aurora explains its owner-reclaim stage for found pets. Check the current record and purpose of the visit before treating a shelter photograph as an animal available to take home.",
+    "focusCities": [
+      "Chicago",
+      "Aurora"
+    ]
+  },
+  "IN": {
+    "intro": "Indiana owners may need support before shelter admission, or a response route outside public shelter hours. Indianapolis has IndyCARES for Marion County households at risk of surrender; Fort Wayne warns that an emergency veterinary hospital is not its after-hours stray holding site. Choose the local process before arranging transport.",
+    "focusCities": [
+      "Indianapolis",
+      "Fort Wayne"
+    ]
+  },
+  "MA": {
+    "intro": "Massachusetts guides include practical city programs as well as shelter contacts. Boston publishes its own pet-food pantry and municipal care resources; Worcester connects unidentified strays to Worcester Animal Rescue League. Check the receiving location separately from administrative licensing or park access, rather than assuming one city address handles every transaction.",
+    "focusCities": [
+      "Boston",
+      "Worcester"
+    ]
+  },
+  "MI": {
+    "intro": "Michigan animal-service pages can involve city teams, county resources and nonprofit support with different roles. Detroit separates municipal stray services from other owner-assistance organizations; Grand Rapids owners have a county microchip-scanning option outside lobby hours. Use the guide for the actual animal and task rather than a familiar organization name alone.",
+    "focusCities": [
+      "Detroit",
+      "Grand Rapids"
+    ]
+  },
+  "PA": {
+    "intro": "Pennsylvania licensing has important city-specific routes. Philadelphia directs dog licensing through ACCT Philly, Pittsburgh has its own city process, and Scranton ended city-issued licenses in favor of the state or county route. Follow the instructions for the home municipality instead of assuming a county form completes every city resident’s registration.",
+    "focusCities": [
+      "Philadelphia",
+      "Pittsburgh",
+      "Scranton"
+    ]
+  },
+  "SC": {
+    "intro": "South Carolina’s animal-service boundaries and identification rules vary locally. Charleston distinguishes city found-animal intake from the unincorporated county route; Greenville says a qualifying veterinary rabies tag serves as the city pet license. Check the actual jurisdiction and task before choosing a shelter or purchasing registration through another system.",
+    "focusCities": [
+      "Charleston",
+      "Greenville"
+    ]
+  },
+  "TX": {
+    "intro": "Texas city animal services combine different visit and response arrangements. Houston’s BARC describes an in-person adoption process without animal holds for prospective adopters, while San Antonio separates field concerns from ordinary shelter visits. Use the local guide for the current transaction and confirm the individual animal’s status before traveling.",
+    "focusCities": [
+      "Houston",
+      "San Antonio"
+    ]
+  },
+  "NJ": {
+    "intro": "New Jersey’s municipal animal services cross some city boundaries while other requests follow separate departments. Jersey City lists Hoboken and Guttenberg in its service area; Paterson asks owners to arrange surrender in advance and routes deceased-animal road reports to Public Works. Identify the municipality and the task before choosing a shelter contact.",
+    "focusCities": [
+      "Jersey City",
+      "Paterson"
+    ]
+  },
+  "OH": {
+    "intro": "Ohio’s city guides distinguish the species and the service involved. Columbus separates stray-dog referrals from resources for cats and other small pets, while Cleveland’s CITY DOGS program focuses on adoption and volunteers. A city kennel is not a general veterinary or grooming practice; use the relevant local route for the request.",
+    "focusCities": [
+      "Columbus",
+      "Cleveland"
+    ]
+  },
+  "NC": {
+    "intro": "North Carolina lost-pet searches can involve more than a shelter’s kennels. Charlotte lists some animals staying with finders, while Raleigh describes municipal pickups going to Wake County Animal Center and distinguishes that route from SPCA Wake. Check where an animal is actually staying before traveling or assuming a nonprofit listing covers county intake.",
+    "focusCities": [
+      "Charlotte",
+      "Raleigh"
+    ]
+  },
+  "TN": {
+    "intro": "Tennessee animal-service requests depend on the incident and local dispatch arrangements. Nashville provides specific routes for bite reports and vicious-dog concerns, separate from website feedback; Memphis routes animal-service dispatch through Police and distinguishes loose dogs from healthy roaming cats. Give the actual location and observed concern so the request reaches the appropriate team.",
+    "focusCities": [
+      "Nashville",
+      "Memphis"
+    ]
+  },
+  "VA": {
+    "intro": "Virginia’s city services distinguish an officer response from shelter arrangements. Virginia Beach directs animal-enforcement requests to dispatch rather than an email inbox, while Chesapeake asks residents to schedule owned-pet surrender and document residency. Match the contact method to the urgency and the requested service before assuming a message reserves intake or sends an officer.",
+    "focusCities": [
+      "Virginia Beach",
+      "Chesapeake"
+    ]
+  }
+}

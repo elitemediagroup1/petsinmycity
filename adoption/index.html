@@ -1,89 +1,422 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Adopt a Pet Near You | PetsInMyCity</title>
-<meta name="description" content="Find adoptable pets near you. Search 200,000+ pets from 14,000+ shelters by ZIP code. Powered by Petfinder. Free, no signup required.">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://petsinmycity.com/adoption/">
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="PetsInMyCity">
-<meta property="og:url" content="https://petsinmycity.com/adoption/">
-<meta property="og:title" content="Adopt a Pet Near You | PetsInMyCity">
-<meta property="og:description" content="Find adoptable pets near you. Search 200,000+ pets from 14,000+ shelters by ZIP code. Powered by Petfinder. Free, no signup required.">
-<meta property="og:image" content="https://petsinmycity.com/assets/logo.png">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:site" content="@petsinmycity">
-<meta name="twitter:title" content="Adopt a Pet Near You | PetsInMyCity">
-<meta name="twitter:description" content="Find adoptable pets near you. Search 200,000+ pets from 14,000+ shelters by ZIP code. Powered by Petfinder. Free, no signup required.">
-<meta name="twitter:image" content="https://petsinmycity.com/assets/logo.png">
-<link rel="apple-touch-icon" href="/assets/logo.png">
-<meta name="theme-color" content="#F59E0B">
-<link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/script.js" defer></script>
-<script src="/assets/lucy.js" defer></script>
-<!-- AdSense -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3248717193303671" crossorigin="anonymous"></script>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://petsinmycity.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Adoption",
-      "item": "https://petsinmycity.com/adoption/"
-    }
-  ]
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adopting a Pet: Search, Questions &amp; First Days | PetsInMyCity</title><meta name="description" content="Find adoption resources, ask about a pet&#39;s history and prepare for the handoff. A practical guide to choosing a shelter or rescue and bringing a pet home."><meta name="robots" content="index,follow,max-image-preview:large"><link rel="canonical" href="https://petsinmycity.com/adoption/"><meta property="og:type" content="website"><meta property="og:title" content="Adopting a Pet: Search, Questions &amp; First Days | PetsInMyCity"><meta property="og:description" content="Find adoption resources, ask about a pet&#39;s history and prepare for the handoff. A practical guide to choosing a shelter or rescue and bringing a pet home."><meta property="og:url" content="https://petsinmycity.com/adoption/"><meta property="og:image" content="https://petsinmycity.com/assets/logo.png"><meta name="twitter:card" content="summary_large_image"><link rel="icon" type="image/png" href="/assets/logo.png"><link rel="stylesheet" href="/assets/style.css"><link rel="stylesheet" href="/assets/geography.css"><script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://petsinmycity.com/#publisher","name":"PetsInMyCity","url":"https://petsinmycity.com/"},{"@type":"WebPage","@id":"https://petsinmycity.com/adoption/#page","url":"https://petsinmycity.com/adoption/","name":"Adopting a Pet: Search, Questions & First Days | PetsInMyCity","description":"Find adoption resources, ask about a pet's history and prepare for the handoff. A practical guide to choosing a shelter or rescue and bringing a pet home.","publisher":{"@id":"https://petsinmycity.com/#publisher"},"inLanguage":"en-US"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://petsinmycity.com/"},{"@type":"ListItem","position":2,"name":"Adoption","item":"https://petsinmycity.com/adoption/"}]},{"@type":"Article","@id":"https://petsinmycity.com/adoption/#article","headline":"Adopting a Pet: Search, Questions & First Days | PetsInMyCity","description":"Find adoption resources, ask about a pet's history and prepare for the handoff. A practical guide to choosing a shelter or rescue and bringing a pet home.","mainEntityOfPage":{"@id":"https://petsinmycity.com/adoption/#page"},"author":{"@id":"https://petsinmycity.com/#publisher"},"publisher":{"@id":"https://petsinmycity.com/#publisher"},"dateModified":"2026-12-08","inLanguage":"en-US"}]}</script></head><body class="geo-page"><a class="skip-link" href="#main">Skip to content</a><style>
+header {
+ background: white;
+ border-bottom: 1px solid #fde68a;
+ position: sticky;
+ top: 0;
+ z-index: 1000;
+ box-shadow: 0 1px 8px rgba(0,0,0,0.06);
 }
-</script>
-</head>
-<body>
-<div id="site-header"></div>
+.pimc-nav {
+ max-width: 1200px;
+ margin: 0 auto;
+ padding: 0 24px;
+ height: 220px;
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 24px;
+}
+.pimc-nav-logo {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ text-decoration: none;
+ flex-shrink: 0;
+}
+.pimc-nav-logo img {
+ height: 200px;
+ width: auto;
+}
+.pimc-nav-logo-text {
+ font-family: Inter, sans-serif;
+ font-weight: 800;
+ font-size: 1.1rem;
+ color: #1a1a1a;
+}
+.pimc-nav-logo-text span {
+ color: #F59E0B;
+}
+.pimc-nav-links {
+ display: flex;
+ align-items: center;
+ gap: 4px;
+ flex: 1;
+ justify-content: center;
+}
+.pimc-nav-links a {
+ font-family: Inter, sans-serif;
+ font-size: 0.9rem;
+ font-weight: 500;
+ color: #374151;
+ text-decoration: none;
+ padding: 8px 12px;
+ border-radius: 8px;
+ transition: background 0.15s, color 0.15s;
+ white-space: nowrap;
+}
+.pimc-nav-links a:hover {
+ background: #fff8e7;
+ color: #92400e;
+}
+.pimc-nav-links a[aria-current="page"] {
+ color: #92400e;
+ background: #fff8e7;
+ font-weight: 700;
+ box-shadow: inset 0 -2px 0 #F59E0B;
+}
+.pimc-nav-right {
+ display: flex;
+ align-items: center;
+ flex-shrink: 0;
+}
+.nav-dropdown {
+ position: relative;
+}
+.nav-dropdown > a {
+ display: inline-flex;
+ align-items: center;
+ gap: 4px;
+ font-family: Inter, sans-serif;
+ font-size: 0.9rem;
+ font-weight: 500;
+ color: #374151;
+ text-decoration: none;
+ padding: 8px 12px;
+ border-radius: 8px;
+ cursor: pointer;
+ transition: background 0.15s;
+ white-space: nowrap;
+}
+.nav-dropdown > a:hover {
+ background: #fff8e7;
+ color: #92400e;
+}
+.nav-dropdown-menu {
+ display: none;
+ position: absolute;
+ top: calc(100% + 8px);
+ left: 0;
+ background: white;
+ border: 1px solid #fde68a;
+ border-radius: 14px;
+ padding: 8px;
+ min-width: 220px;
+ box-shadow: 0 8px 32px rgba(0,0,0,0.12);
+ z-index: 99999;
+ flex-direction: column;
+ gap: 2px;
+}
+.nav-dropdown:hover .nav-dropdown-menu,
+.nav-dropdown:focus-within .nav-dropdown-menu {
+ display: flex;
+}
+.nav-dropdown-menu.open {
+ display: flex !important;
+}
+.nav-dropdown-menu a {
+ display: flex;
+ align-items: center;
+ gap: 10px;
+ padding: 10px 12px;
+ font-family: Inter, sans-serif;
+ font-size: 0.875rem;
+ color: #374151;
+ text-decoration: none;
+ border-radius: 8px;
+ transition: background 0.15s;
+ white-space: nowrap;
+}
+.nav-dropdown-menu a:hover {
+ background: #fff8e7;
+ color: #92400e;
+}
+.nav-dropdown-divider {
+ height: 1px;
+ background: #fde68a;
+ margin: 4px 0;
+}
+.nav-dropdown-see-all {
+ font-weight: 700 !important;
+ color: #F59E0B !important;
+}
+.pimc-hamburger {
+ display: none;
+ background: none;
+ border: none;
+ cursor: pointer;
+ padding: 8px;
+ color: #374151;
+ font-size: 1.5rem;
+}
+.pimc-mobile-nav {
+ display: none;
+ flex-direction: column;
+ background: white;
+ border-top: 1px solid #fde68a;
+ padding: 16px 24px;
+ gap: 4px;
+}
+.pimc-mobile-nav.open {
+ display: flex;
+}
+.pimc-mobile-nav a {
+ font-family: Inter, sans-serif;
+ font-size: 0.95rem;
+ font-weight: 500;
+ color: #374151;
+ text-decoration: none;
+ padding: 10px 12px;
+ border-radius: 8px;
+ transition: background 0.15s;
+}
+.pimc-mobile-nav a:hover {
+ background: #fff8e7;
+}
+.pimc-mobile-section {
+ font-family: Inter, sans-serif;
+ font-size: 0.75rem;
+ font-weight: 700;
+ color: #9ca3af;
+ text-transform: uppercase;
+ letter-spacing: 1px;
+ padding: 12px 12px 4px;
+ margin-top: 8px;
+}
+.pimc-mobile-ask-lucy {
+ background: #F59E0B;
+ color: white !important;
+ font-weight: 700 !important;
+ border-radius: 999px !important;
+ text-align: center;
+ margin-top: 12px;
+}
+@media (max-width: 768px) {
+ .pimc-nav-links { display: none; }
+ .pimc-nav-right { display: none; }
+ .pimc-hamburger { display: block; }
+}
 
-<section style="position:relative;height:540px;overflow:hidden">
-  <img src="https://images.unsplash.com/photo-1477884213360-7e9d7dcc1e48?w=1400&auto=format&fit=crop&q=80" alt="Dog ready for adoption" style="width:100%;height:100%;object-fit:cover;object-position:center 30%">
-  <div style="position:absolute;inset:0;background:linear-gradient(to bottom,rgba(251,113,133,0.1) 0%,rgba(0,0,0,0.6) 100%)"></div>
-  <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:48px 24px;text-align:center">
-    <p style="font-family:Nunito;font-weight:700;font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--sage);margin-bottom:10px">&#128062; Adopt a Pet</p>
-    <h1 style="font-family:Nunito;font-weight:900;font-size:2.8rem;color:white;margin-bottom:12px;max-width:600px;line-height:1.15;text-shadow:0 2px 8px rgba(0,0,0,0.3)">Find Your Next Best Friend</h1>
-    <p style="color:rgba(255,255,255,0.9);font-size:1rem;max-width:480px;margin-bottom:28px">Millions of pets need a forever home. Search local shelters and rescues near you &mdash; free.</p>
-  </div>
-</section>
+.mobile-section-header {
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ padding:14px 16px;
+ font-family:Inter,sans-serif;
+ font-size:0.95rem;
+ font-weight:700;
+ color:#1a1a1a;
+ cursor:pointer;
+ border-bottom:1px solid #fde68a;
+ user-select:none;
+}
+.mobile-section-header:hover {
+ background:#fff8e7;
+}
+.mobile-chevron {
+ font-size:0.7rem;
+ transition:transform 0.2s;
+ color:#9ca3af;
+}
+.mobile-chevron.open {
+ transform:rotate(180deg);
+}
+.mobile-section-links {
+ display:none;
+ flex-direction:column;
+ background:#fafafa;
+ border-bottom:1px solid #fde68a;
+}
+.mobile-section-links.open {
+ display:flex;
+}
+.mobile-section-links a {
+ font-family:Inter,sans-serif;
+ font-size:0.9rem;
+ font-weight:500;
+ color:#374151;
+ text-decoration:none;
+ padding:12px 24px;
+ border-bottom:1px solid #f3f4f6;
+ transition:background 0.15s;
+}
+.mobile-section-links a:hover {
+ background:#fff8e7;
+ color:#92400e;
+}
+.mobile-simple-link {
+ display:block;
+ font-family:Inter,sans-serif;
+ font-size:0.95rem;
+ font-weight:600;
+ color:#374151;
+ text-decoration:none;
+ padding:14px 16px;
+ border-bottom:1px solid #fde68a;
+ transition:background 0.15s;
+}
+.mobile-simple-link[aria-current="page"] {
+ color:#92400e;
+ background:#fff8e7;
+ font-weight:700;
+}
+.mobile-simple-link:hover {
+ background:#fff8e7;
+}
+.pimc-mobile-ask-lucy {
+ display:block;
+ background:#F59E0B;
+ color:white !important;
+ font-family:Inter,sans-serif;
+ font-weight:700;
+ font-size:0.95rem;
+ text-decoration:none;
+ text-align:center;
+ padding:14px 16px;
+ margin:12px 16px 16px;
+ border-radius:999px;
+}
 
-<section style="background:white;padding:48px 24px">
-  <div class="container" style="max-width:880px">
-    <p class="section-label" style="text-align:center">Search smart</p>
-    <h2 style="font-family:Nunito;font-weight:800;font-size:1.7rem;color:var(--charcoal);text-align:center;margin:0 0 16px 0">Search adoption resources from trusted databases and local shelters</h2>
-    <p style="color:var(--gray);font-size:1.05rem;line-height:1.7;text-align:center;margin:0 0 16px 0">PetsInMyCity helps you discover adoptable pets through trusted national databases like <strong>Petfinder</strong> and <strong>Adopt-a-Pet</strong>, plus local shelters and rescues in your city. Listings come directly from the source &mdash; we link you out to the shelter or rescue that has the pet.</p>
-    <p style="color:var(--gray);font-size:0.95rem;line-height:1.6;text-align:center;margin:0;font-style:italic">Availability changes constantly. Always check directly with the shelter or rescue for current status.</p>
-  </div>
-</section>
-
-
-
-<!-- Pet List Widget Section - Start -->
-<section style="padding:48px 24px;background:var(--coral-light);border-top:2px solid #fecdd3">
-  <div class="container">
-    <p style="font-family:Nunito;font-weight:700;font-size:0.75rem;letter-spacing:2px;text-transform:uppercase;color:var(--coral-dark);margin-bottom:8px;text-align:center">
-      🐾 Live adoptable pets
-    </p>
-    <h2 style="font-family:Nunito;font-weight:900;font-size:1.8rem;color:var(--charcoal);text-align:center;margin-bottom:8px">
-      Search Adoption Resources Near You
-    </h2>
-    <p style="color:var(--gray);text-align:center;margin-bottom:28px;font-size:0.95rem">
-      Updated daily from shelters and rescues across the country. Powered by Petfinder.
-    </p>
-    <!-- Pet List Widget - Start -->
+.nav-dropdown-soon {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 10px;
+ padding: 10px 12px;
+ font-family: Inter, sans-serif;
+ font-size: 0.875rem;
+ color: #9ca3af;
+ border-radius: 8px;
+ cursor: default;
+ white-space: nowrap;
+}
+.soon-badge {
+ font-family: Inter, sans-serif;
+ font-size: 0.62rem;
+ font-weight: 700;
+ text-transform: uppercase;
+ letter-spacing: 0.5px;
+ color: #92400e;
+ background: #fff8e7;
+ border: 1px solid #fde68a;
+ border-radius: 999px;
+ padding: 2px 8px;
+ flex-shrink: 0;
+}
+.mobile-soon {
+ display: flex;
+ align-items: center;
+ justify-content: space-between;
+ gap: 10px;
+ font-family: Inter, sans-serif;
+ font-size: 0.9rem;
+ font-weight: 500;
+ color: #9ca3af;
+ padding: 12px 24px;
+ border-bottom: 1px solid #f3f4f6;
+}
+</style><header>
+ <nav class="pimc-nav" aria-label="Primary">
+ <a href="/" class="pimc-nav-logo">
+ <img src="/assets/logo.png" height="200" alt="PetsInMyCity logo"/>
+ </a>
+ <div class="pimc-nav-links">
+ <a href="/today/" data-nav="today">Today</a>
+ <a href="/" data-nav="explore">Explore</a>
+ <a href="/about/" data-nav="about">About</a>
+ <div class="nav-dropdown">
+ <a href="/find-a-vet/" data-nav="find-local" style="font-weight:600">Find Local <span style="font-size:0.7rem" aria-hidden="true">&#9660;</span></a>
+ <div class="nav-dropdown-menu">
+ <a href="/find-a-vet/">&#128138; Find a Vet</a>
+ <a href="/grooming/">&#9986; Grooming</a>
+ <a href="/boarding/">&#127968; Boarding</a>
+ <a href="/training/">&#127891; Training</a>
+ <div class="nav-dropdown-divider"></div>
+ <a href="/tools/emergency-finder/">&#128680; Emergency Finder</a>
+ <a href="/states/">&#128205; Browse Cities</a>
+ </div>
+ </div>
+ <div class="nav-dropdown">
+ <a href="/tools/" data-nav="tools" data-pimc-action="toggle-pawtools" style="font-weight:600">&#128062; Paw Tools <span style="font-size:0.7rem" aria-hidden="true">&#9660;</span></a>
+ <div class="nav-dropdown-menu">
+ <a href="/pet-emergency-planner">&#128680; Emergency Planner</a>
+ <a href="/my-pets/">&#128062; My Pets</a>
+ <a href="/online-vet/">&#128105; Online Vet</a>
+ <a href="/my-pets/">&#127881; Pet Care Journey</a>
+ <a href="/notifications/">&#128276; Notifications</a>
+ <div class="nav-dropdown-divider"></div>
+ <span class="nav-dropdown-soon">Pet Medication Tracker <span class="soon-badge">Coming Soon</span></span>
+ <span class="nav-dropdown-soon">Pet Cost Calculator <span class="soon-badge">Coming Soon</span></span>
+ <span class="nav-dropdown-soon">Travel Checklist <span class="soon-badge">Coming Soon</span></span>
+ <span class="nav-dropdown-soon">Lost Pet Toolkit <span class="soon-badge">Coming Soon</span></span>
+ <span class="nav-dropdown-soon">Senior Pet Planner <span class="soon-badge">Coming Soon</span></span>
+ <span class="nav-dropdown-soon">Puppy Planner <span class="soon-badge">Coming Soon</span></span>
+ <div class="nav-dropdown-divider"></div>
+ <a href="/tools/" class="nav-dropdown-see-all">See all Paw Tools &#8594;</a>
+ </div>
+ </div>
+ <div class="nav-dropdown">
+ <a href="/dog-care/" data-nav="resources" style="font-weight:600">Resources <span style="font-size:0.7rem" aria-hidden="true">&#9660;</span></a>
+ <div class="nav-dropdown-menu">
+ <a href="/dog-care/">&#128021; Dog Care</a>
+ <a href="/online-vet/">&#128105; Online Vet Guide</a>
+ <a href="/adoption/">&#128062; Adoption &amp; Rescue</a>
+ <a href="/pet-insurance/">&#127973; Pet Insurance</a>
+ <a href="/supplies/">&#128722; Supplies</a>
+ <div class="nav-dropdown-divider"></div>
+ <a href="/pet-emergency-planner">&#128203; Pet Emergency Planner</a>
+ <a href="/partners/">&#129309; Partners</a>
+ </div>
+ </div>
+ <a href="/lucy/" data-nav="lucy">Lucy AI</a>
+ <a href="mailto:help@elitemediagroup.io" data-nav="contact">Contact</a>
+ </div>
+ <div class="pimc-nav-right"></div>
+ <button class="pimc-hamburger" data-pimc-action="toggle-mobile-nav" aria-label="Open menu" aria-expanded="false" aria-controls="pimc-mobile-nav">&#9776;</button>
+ </nav>
+ <div class="pimc-mobile-nav" id="pimc-mobile-nav">
+ <a href="/today/" class="mobile-simple-link" data-nav="today">Today</a>
+ <a href="/" class="mobile-simple-link" data-nav="explore">Explore</a>
+ <a href="/about/" class="mobile-simple-link" data-nav="about">About</a>
+ <div class="mobile-section-header" data-pimc-action="toggle-section" data-pimc-target="mobile-findlocal"><span>Find Local</span><span class="mobile-chevron" id="chevron-findlocal" aria-hidden="true">&#9660;</span></div>
+ <div class="mobile-section-links" id="mobile-findlocal">
+ <a href="/find-a-vet/">&#128138; Find a Vet</a>
+ <a href="/grooming/">&#9986; Grooming</a>
+ <a href="/boarding/">&#127968; Boarding</a>
+ <a href="/training/">&#127891; Training</a>
+ <a href="/tools/emergency-finder/">&#128680; Emergency Finder</a>
+ <a href="/states/">&#128205; Browse Cities</a>
+ </div>
+ <div class="mobile-section-header" data-pimc-action="toggle-section" data-pimc-target="mobile-pawtools"><span>&#128062; Paw Tools</span><span class="mobile-chevron" id="chevron-pawtools" aria-hidden="true">&#9660;</span></div>
+ <div class="mobile-section-links" id="mobile-pawtools">
+ <a href="/pet-emergency-planner">&#128680; Emergency Planner</a>
+ <a href="/my-pets/">&#128062; My Pets</a>
+ <a href="/online-vet/">&#128105; Online Vet</a>
+ <a href="/my-pets/">&#127881; Pet Care Journey</a>
+ <a href="/notifications/">&#128276; Notifications</a>
+ <span class="mobile-soon">Pet Medication Tracker <span class="soon-badge">Coming Soon</span></span>
+ <span class="mobile-soon">Pet Cost Calculator <span class="soon-badge">Coming Soon</span></span>
+ <span class="mobile-soon">Travel Checklist <span class="soon-badge">Coming Soon</span></span>
+ <span class="mobile-soon">Lost Pet Toolkit <span class="soon-badge">Coming Soon</span></span>
+ <span class="mobile-soon">Senior Pet Planner <span class="soon-badge">Coming Soon</span></span>
+ <span class="mobile-soon">Puppy Planner <span class="soon-badge">Coming Soon</span></span>
+ <a href="/tools/" style="font-weight:700;color:#f59e0b !important">See all Paw Tools &#8594;</a>
+ </div>
+ <div class="mobile-section-header" data-pimc-action="toggle-section" data-pimc-target="mobile-resources"><span>Resources</span><span class="mobile-chevron" id="chevron-resources" aria-hidden="true">&#9660;</span></div>
+ <div class="mobile-section-links" id="mobile-resources">
+ <a href="/dog-care/">&#128021; Dog Care</a>
+ <a href="/online-vet/">&#128105; Online Vet Guide</a>
+ <a href="/adoption/">&#128062; Adoption &amp; Rescue</a>
+ <a href="/pet-insurance/">&#127973; Pet Insurance</a>
+ <a href="/supplies/">&#128722; Supplies</a>
+ <a href="/pet-emergency-planner">&#128203; Pet Emergency Planner</a>
+ <a href="/partners/">&#129309; Partners</a>
+ </div>
+ <a href="/lucy/" class="mobile-simple-link" data-nav="lucy">&#10024; Lucy AI</a>
+ <a href="mailto:help@elitemediagroup.io" class="mobile-simple-link" data-nav="contact">Contact</a>
+</div>
+</header><main id="main"><div class="container"><nav class="geo-breadcrumbs" aria-label="Breadcrumb"><a href="/">Home</a> <span aria-hidden="true">/</span> <a href="/adoption/">Adoption</a></nav></div><section class="geo-hero"><div class="container"><span class="geo-eyebrow">Practical pet guidance</span><h1>Adoption</h1><p class="geo-lede">Start with the organization caring for the animal. Confirm the pet is still available, ask about its medical and behavior records, and learn the adoption process before arranging a visit. An appealing photo is a starting point; the conversation with the shelter or foster carer is what helps you judge the fit.</p></div></section><div class="container"><section class="geo-section"><h2>Browse adoption listings</h2><p>Petfinder supplies this optional listing widget. Check availability and the adoption process with the organization caring for the animal. If listings do not load, visit Petfinder directly.</p><!-- Pet List Widget - Start -->
     <script src="https://www.petfinder.com/pet-scroller.bundle.js"></script>
     <pet-scroller
       s3Url="https://dbw3zep4prcju.cloudfront.net/"
@@ -95,146 +428,4 @@
       limit="24"
       petListTitle="">
     </pet-scroller>
-    <!-- Pet List Widget - End -->
-  </div>
-</section>
-<!-- Pet List Widget Section - End -->
-
-
-<section style="padding:56px 24px;background:white">
-  <div class="container" style="max-width:1120px;margin:0 auto">
-    <h2 style="font-family:Nunito;font-weight:900;font-size:1.8rem;color:var(--charcoal);text-align:center;margin-bottom:8px">Your first week checklist</h2>
-    <p style="color:var(--gray);text-align:center;margin-bottom:36px;font-size:0.95rem">Everything you need to do in order.</p>
-    <div style="display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center">
-      <div style="border-radius:16px;overflow:hidden;height:500px"><img src="https://images.unsplash.com/photo-1583511655826-05700d52f4d9?w=1400&auto=format&fit=crop&q=80" alt="New pet owner holding puppy" style="width:100%;height:100%;object-fit:cover"></div>
-      <div style="display:flex;flex-direction:column;gap:16px">
-        <div style="background:var(--amber-light);border-left:4px solid var(--amber);border-radius:8px;padding:16px">
-          <p style="font-family:Nunito;font-weight:700;color:var(--charcoal);margin-bottom:4px">1. Get pet insurance today</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:8px">Enroll within 14 days to avoid pre-existing exclusions.</p>
-          <a href="https://www.petinsurer.com/" target="_blank" rel="sponsored noopener" style="color:var(--amber-dark);font-weight:700;font-size:0.85rem">Compare Plans &rarr;</a>
-        </div>
-        <div style="background:var(--amber-light);border-left:4px solid var(--amber);border-radius:8px;padding:16px">
-          <p style="font-family:Nunito;font-weight:700;color:var(--charcoal);margin-bottom:4px">2. Schedule vet checkup</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:8px">Within the first week. Even if they came with records.</p>
-          <a href="/find-a-vet/" style="color:var(--amber-dark);font-weight:700;font-size:0.85rem">Find a Vet &rarr;</a>
-        </div>
-        <div style="background:#f0fdf4;border-left:4px solid var(--sage-dark);border-radius:8px;padding:16px">
-          <p style="font-family:Nunito;font-weight:700;color:var(--charcoal);margin-bottom:4px">3. Find out their breed</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:8px">Embark DNA reveals exact breed mix and health risks.</p>
-          <a href="https://embarkvet.com/" target="_blank" rel="sponsored noopener" style="color:#15803d;font-weight:700;font-size:0.85rem">Get DNA Test &rarr;</a>
-        </div>
-        <div style="background:#f0fdf4;border-left:4px solid var(--sage-dark);border-radius:8px;padding:16px">
-          <p style="font-family:Nunito;font-weight:700;color:var(--charcoal);margin-bottom:4px">4. Set up food delivery</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:8px">Chewy auto-ship &mdash; free shipping on recurring orders.</p>
-          <a href="https://chewy.sjv.io/c/7331487/3868070/32975" target="_blank" rel="sponsored noopener" style="color:#15803d;font-weight:700;font-size:0.85rem">Shop Chewy &rarr;</a>
-        </div>
-        <div style="background:var(--coral-light);border-left:4px solid var(--coral);border-radius:8px;padding:16px">
-          <p style="font-family:Nunito;font-weight:700;color:var(--charcoal);margin-bottom:4px">5. Try BarkBox</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:8px">Monthly toys and treats. First box free.</p>
-          <a href="https://www.barkbox.com/" target="_blank" rel="sponsored noopener" style="color:var(--coral-dark);font-weight:700;font-size:0.85rem">Get BarkBox &rarr;</a>
-        </div>
-      </div>
-      <p style="font-size:0.8rem;color:var(--gray);margin-top:16px;text-align:center">Some links above are affiliate links. If you buy through them, PetsInMyCity may earn a commission at no extra cost to you. This keeps our adoption resources free.</p>
-    </div>
-  </div>
-</section>
-
-<section style="padding:56px 24px;background:var(--light-gray)">
-  <div class="container" style="max-width:1120px;margin:0 auto">
-    <h2 style="font-family:Nunito;font-weight:900;font-size:1.8rem;color:var(--charcoal);text-align:center;margin-bottom:32px">Where to find pets to adopt</h2>
-    <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:20px">
-      <div style="background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06)">
-        <div style="height:180px;overflow:hidden"><img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=1400&auto=format&fit=crop&q=80" alt="Dogs at shelter" style="width:100%;height:100%;object-fit:cover"></div>
-        <div style="padding:20px">
-          <p style="font-family:Nunito;font-weight:800;font-size:1rem;color:var(--charcoal);margin-bottom:6px">Petfinder</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:12px">200,000+ adoptable pets. The largest database in the US.</p>
-          <a href="https://www.petfinder.com/" target="_blank" rel="sponsored noopener" style="color:var(--coral-dark);font-weight:700;font-size:0.875rem">Search Petfinder &rarr;</a>
-        </div>
-      </div>
-      <div style="background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06)">
-        <div style="height:180px;overflow:hidden"><img src="https://images.unsplash.com/photo-1450778869180-41d0601e046e?w=1400&auto=format&fit=crop&q=80" alt="Cat and dog together" style="width:100%;height:100%;object-fit:cover"></div>
-        <div style="padding:20px">
-          <p style="font-family:Nunito;font-weight:800;font-size:1rem;color:var(--charcoal);margin-bottom:6px">ASPCA</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:12px">Nationwide shelter resources and adoption programs.</p>
-          <a href="https://www.aspca.org/adopt/" target="_blank" rel="sponsored noopener" style="color:var(--coral-dark);font-weight:700;font-size:0.875rem">Visit ASPCA &rarr;</a>
-        </div>
-      </div>
-      <div style="background:white;border-radius:12px;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,0.06)">
-        <div style="height:180px;overflow:hidden"><img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?w=1400&auto=format&fit=crop&q=80" alt="Kitten up for adoption" style="width:100%;height:100%;object-fit:cover"></div>
-        <div style="padding:20px">
-          <p style="font-family:Nunito;font-weight:800;font-size:1rem;color:var(--charcoal);margin-bottom:6px">Adopt-a-Pet</p>
-          <p style="font-size:0.85rem;color:var(--gray);margin-bottom:12px">Millions of pets. Partner of PetSmart Charities.</p>
-          <a href="https://www.adoptapet.com/" target="_blank" rel="sponsored noopener" style="color:var(--coral-dark);font-weight:700;font-size:0.875rem">Visit Adopt-a-Pet &rarr;</a>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section style="padding:56px 24px;background:var(--cream)">
-  <div class="container" style="max-width:720px;margin:0 auto">
-    <h2 style="font-family:Nunito;font-weight:900;font-size:1.8rem;color:var(--charcoal);text-align:center;margin-bottom:32px">Quick answers</h2>
-    <div class="faq-item"><p class="faq-q">How much does it cost to adopt?</p><p class="faq-a">$50&ndash;$500 typically &mdash; includes spay/neuter, first vaccines, and microchip. Far cheaper than buying from a breeder.</p></div>
-    <div class="faq-item"><p class="faq-q">What if I&#39;ve never owned a pet before?</p><p class="faq-a">Shelters love first-time owners. Most have counselors who help match you with a pet that fits your lifestyle and experience level.</p></div>
-    <div class="faq-item"><p class="faq-q">Can I adopt online?</p><p class="faq-a">Yes &mdash; Petfinder and Adopt-a-Pet let you browse, message shelters, and start applications online. Final approval usually requires an in-person visit.</p></div>
-  </div>
-</section>
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "How much does it cost to adopt?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "$50-$500 typically - includes spay/neuter, first vaccines, and microchip. Far cheaper than buying from a breeder."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What if I have never owned a pet before?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Shelters love first-time owners. Most have counselors who help match you with a pet that fits your lifestyle and experience level."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I adopt online?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes - Petfinder and Adopt-a-Pet let you browse, message shelters, and start applications online. Final approval usually requires an in-person visit."
-      }
-    }
-  ]
-}
-</script>
-
-<script>
-function findPets(){
-  var zip = document.getElementById('adopt-zip').value.trim();
-  var type = document.getElementById('adopt-type').value;
-  if (zip.length !== 5 || isNaN(zip)) {
-    alert('Please enter a valid 5-digit ZIP code.');
-    return;
-  }
-  var url = 'https://www.petfinder.com/search/?type=' + type + '&location=' + zip;
-  window.open(url, '_blank');
-}
-</script>
-
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-YVNBXJBZZ3');
-</script>
-
-<div id="site-footer"></div>
-</body>
-</html>
+    <!-- Pet List Widget - End --><p><a href="https://www.petfinder.com/">Open Petfinder directly</a></p></section><section class="geo-section editorial-topic"><h2>Turn a listing into a useful conversation</h2><p>Ask what the organization has observed directly and what came from a previous owner. A dog behaving quietly in a kennel may act differently in a home. If the pet is in foster care, ask about an ordinary day: time alone, handling, visitors, other animals and travel.</p><p>Tell the adoption team about your housing, work schedule and household animals. Bring any landlord restrictions into the conversation early. Request the actual application, fee breakdown, return agreement and medical records rather than assuming every organization uses the same process.</p><p class="editorial-citations"><a href="https://www.aspca.org/adopt-pet/adoption-tips">ASPCA adoption preparation</a></p></section><section class="geo-section editorial-topic"><h2>Plan the handoff before buying extras</h2><p>Find out which food the pet is eating, what medication or follow-up care is due, and how microchip registration will be transferred. Arrange secure transport and a quiet place at home. Bowls, appropriate food, identification, a carrier or suitable restraint, and a toilet setup come before optional subscription boxes.</p><p>Give the newcomer space to settle and avoid forcing introductions. Ask the adoption team how to reach them if a behavior or care question comes up after collection. Adjustment varies; a calendar rule cannot promise when an individual animal will feel comfortable.</p><p class="editorial-citations"><a href="https://www.aspca.org/adopt-pet/adoption-tips">ASPCA adoption preparation</a></p></section><section class="geo-section editorial-topic"><h2>Questions worth asking</h2><details><summary>Does the adoption fee include all future care?</summary><p>Ask for an itemized description of what has already been provided and what remains your responsibility. Do not assume the fee includes every vaccine, procedure or follow-up appointment.</p></details><details><summary>Can I complete an adoption from an online listing?</summary><p>A listing can lead to an inquiry or application, but the organization sets its own approval and collection process. Confirm the animal&#39;s location and the identity of the organization before paying or traveling.</p></details></section><section class="geo-section"><h2>Choose your next step</h2><ul class="geo-inline-list"><li><a href="/states/">Find your local shelter contacts</a></li><li><a href="/find-a-vet/">Arrange ongoing veterinary care</a></li><li><a href="/supplies/">Choose first-day supplies</a></li></ul></section><section class="geo-section geo-provenance"><h2>Sources and editorial approach</h2><p>Written by PetsInMyCity. Sources checked December 8, 2026. Practical questions and examples are editorial guidance. Links identify the sources or site policies relevant to this page; an internal policy is not an independent professional review. This page does not replace veterinary care or determine insurance coverage.</p><ul><li><a href="https://www.aspca.org/adopt-pet/adoption-tips">ASPCA adoption preparation</a></li></ul><p><a href="/editorial-standards/">How we research and correct content</a></p></section></div></main><footer class="pimc-footer"><div class="container"><div class="footer-inner"><div><a href="/" style="display:flex;align-items:center;text-decoration:none"><img src="/assets/logo.png" alt="PetsInMyCity - Your Local Pet Resource" style="height:96px;width:auto;display:block"></a><p style="font-size:0.85rem;color:rgba(255,255,255,0.5);max-width:280px;line-height:1.6">Free pet resources for pet owners across America. Insurance, vets, adoption, and more &mdash; all local, all free.</p></div><div><p style="font-family:Nunito;font-weight:700;color:white;margin-bottom:12px">Resources</p><div style="display:flex;flex-direction:column;gap:8px"><a href="/lucy/" class="footer-link">Lucy AI Assistant</a><a href="/pet-emergency-planner" class="footer-link">Pet Emergency Planner</a><a href="/tools/" class="footer-link">Paw Tools</a><a href="/adoption/" class="footer-link">Adoption</a><a href="/find-a-vet/" class="footer-link">Find a Vet</a><a href="/states/" class="footer-link">Browse Cities</a></div></div><div><p style="font-family:Nunito;font-weight:700;color:white;margin-bottom:12px">Company</p><div style="display:flex;flex-direction:column;gap:8px"><a href="/about/" class="footer-link">About</a><a href="/trust/" class="footer-link">Trust Center</a><a href="/editorial-standards/" class="footer-link">Editorial Standards</a><a href="/privacy/" class="footer-link">Privacy</a><a href="mailto:help@elitemediagroup.io" class="footer-link">Contact</a><a href="https://consumersupporthelp.com" class="footer-link" target="_blank" rel="noopener">ConsumerSupportHelp</a></div></div></div><div class="footer-bottom"><p>&copy; 2026 Elite Media Group LLC &mdash; All rights reserved. petsinmycity.com is a free resource for pet owners. We may earn referral fees from affiliate partners.</p></div></div></footer><script src="/assets/site-shell.js" defer></script><script src="/assets/vet-request-client.js" defer></script><script src="/assets/safe-markdown.js" defer></script><script src="/assets/lucy-decision-engine.js" defer></script><script src="/assets/lucy.js" defer></script><script src="/assets/geography.js" defer></script><script src="/assets/analytics.js" defer></script></body></html>

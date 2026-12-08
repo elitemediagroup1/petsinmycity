@@ -1,28 +1,26 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Can My Dog or Cat Eat This? &mdash; Pet Food Safety Checker | PetsInMyCity</title>
-<meta name="description" content="Find out if a food is safe for your dog or cat. Free AI-powered pet food safety checker — instant answers for 100s of foods.">
+<title>Can My Dog or Cat Eat This? — Pet Food Safety Checker | PetsInMyCity</title>
+<meta name="description" content="Explore general food and ingredient information for dogs and cats. A lookup cannot determine whether an actual exposure is safe.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://petsinmycity.com/tools/food-checker/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="PetsInMyCity">
 <meta property="og:url" content="https://petsinmycity.com/tools/food-checker/">
 <meta property="og:title" content="Can My Dog or Cat Eat This? — Pet Food Safety Checker">
-<meta property="og:description" content="Find out if a food is safe for your dog or cat. Free AI-powered pet food safety checker — instant answers for 100s of foods.">
+<meta property="og:description" content="Explore general food and ingredient information for dogs and cats. A lookup cannot determine whether an actual exposure is safe.">
 <meta property="og:image" content="https://petsinmycity.com/assets/logo.png">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:site" content="@petsinmycity">
 <meta name="twitter:title" content="Can My Dog or Cat Eat This? — Pet Food Safety Checker">
-<meta name="twitter:description" content="Find out if a food is safe for your dog or cat. Free AI-powered pet food safety checker — instant answers for 100s of foods.">
+<meta name="twitter:description" content="Explore general food and ingredient information for dogs and cats. A lookup cannot determine whether an actual exposure is safe.">
 <meta name="twitter:image" content="https://petsinmycity.com/assets/logo.png">
 <link rel="apple-touch-icon" href="/assets/logo.png">
 <meta name="theme-color" content="#F59E0B">
 <link rel="stylesheet" href="/assets/style.css">
-<script src="/assets/script.js" defer></script>
-<script src="/assets/lucy.js" defer></script>
+<script src="/assets/script.js" defer=""></script>
+<script src="/assets/lucy.js" defer=""></script>
 <script src="/assets/safe-markdown.js"></script>
 <script src="/assets/pet-tools-client.js"></script>
 <style>
@@ -67,12 +65,12 @@
 <section class="tool-hero" style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff">
   <div class="container">
     <nav style="font-family:Nunito,sans-serif;font-size:0.85rem;color:rgba(255,255,255,0.9);margin-bottom:16px">
-      <a href="/" style="color:#fff;text-decoration:none">Home</a> &rsaquo;
-      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> &rsaquo;
+      <a href="/" style="color:#fff;text-decoration:none">Home</a> ›
+      <a href="/tools/" style="color:#fff;text-decoration:none">Tools</a> ›
       <span>Can My Pet Eat This</span>
     </nav>
     <h1 style="font-family:Nunito,sans-serif;font-weight:800;font-size:2.3rem;line-height:1.15;margin:0 0 12px 0;color:#fff">Can My Pet Eat This?</h1>
-    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Type any food and instantly find out if it is safe for your dog or cat.</p>
+    <p style="font-family:Inter,sans-serif;font-size:1.05rem;line-height:1.5;max-width:680px;color:rgba(255,255,255,0.95);margin:0">Look up general information about a food or ingredient. If your pet has already eaten something potentially harmful, contact a veterinarian or animal poison service rather than waiting for this tool to declare it safe.</p>
   </div>
 </section>
 
@@ -83,8 +81,8 @@
       <input id="food-input" class="tool-input" type="text" placeholder="Enter a food (e.g. grapes, chocolate, chicken, avocado)" autocomplete="off">
       <label class="tool-label">Which pet?</label>
       <div class="tool-toggle-group">
-        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'dog')">&#128054; Dog</button>
-        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">&#128049; Cat</button>
+        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'dog')">🐶 Dog</button>
+        <button type="button" class="tool-toggle" data-toggle="pet" onclick="_toggle('pet',this,'cat')">🐱 Cat</button>
         <button type="button" class="tool-toggle active" data-toggle="pet" onclick="_toggle('pet',this,'both')">Both</button>
       </div>
       <div style="display:flex;gap:10px;align-items:flex-start;margin:14px 0 4px">
@@ -102,7 +100,7 @@
           <option value="cups">cups</option>
         </select>
       </div>
-      <button id="tool-submit" type="button" class="tool-submit" onclick="runFoodCheck()">Check This Food &#10003;</button>
+      <button id="tool-submit" type="button" class="tool-submit" onclick="runFoodCheck()">Check This Food ✓</button>
     </div>
     <div id="tool-result" style="margin-top:24px"></div>
 
@@ -110,41 +108,18 @@
   </div>
 </section>
 
-<section style="background:#FFF8E7;padding:48px 0">
-  <div class="container">
-    <p style="font-family:Nunito,sans-serif;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:#92400E;text-align:center;margin-bottom:8px">How it works</p>
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;text-align:center;color:#1a1a1a;margin-bottom:32px">Three simple steps</h2>
-    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;max-width:900px;margin:0 auto">
-      <div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center">
-        <div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">1</div>
-        <p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Type any food name into the search box.</p>
-      </div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center">
-        <div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">2</div>
-        <p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Select dog, cat, or both pet types.</p>
-      </div><div style="background:#fff;border:1px solid #f0e5ce;border-radius:12px;padding:24px;text-align:center">
-        <div style="width:44px;height:44px;background:#F59E0B;color:#fff;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-family:Nunito,sans-serif;font-weight:800;font-size:1.1rem;margin-bottom:14px">3</div>
-        <p style="font-family:Inter,sans-serif;font-size:0.95rem;color:#444;line-height:1.5;margin:0">Get instant safety info and what to watch for.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section class="editorial-tool" style="padding: 48px 24px; background: rgb(255, 250, 243);"><div class="container" style="max-width: 880px;"><h2>A food name is not a complete exposure history</h2><p style="line-height: 1.75; margin: 18px 0px;">Preparation, ingredients, quantity, timing and the individual animal can change the question. Keep the package and ingredient list, and tell the veterinary team what was eaten and approximately when. Do not rely on a favorable result for a single ingredient to clear an entire recipe or product.</p><p style="line-height: 1.75; margin: 18px 0px;">The tool produces AI-assisted educational information rather than a toxicology consultation. It cannot rule out poisoning or choose treatment. AVMA recommends immediate professional contact for a known or suspected harmful exposure. Do not induce vomiting or give a home remedy unless a veterinarian or qualified poison professional specifically instructs you to do so.</p><p class="editorial-citations"><a href="https://avma.org/resources/pet-owners/emergencycare/13-animal-emergencies-require-immediate-veterinary-consultation-andor-care">AVMA: suspected poisoning and emergency contact</a> </p><small>Explanation written by PetsInMyCity; sources checked December 8, 2026. Tool results are generated on request and are not independently reviewed articles.</small></div></section>
 
 <section style="background:#fafafa;padding:48px 0">
   <div class="container">
     <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.5rem;text-align:center;color:#1a1a1a;margin-bottom:24px">Related pet tools</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;max-width:900px;margin:0 auto">
-      <a href="/tools/symptom-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Symptom Checker &rarr;</a><a href="/tools/calorie-calculator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Calorie Calculator &rarr;</a><a href="/tools/emergency-finder/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Emergency Finder &rarr;</a>
+      <a href="/tools/symptom-checker/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Symptom Checker →</a><a href="/tools/calorie-calculator/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Calorie Calculator →</a><a href="/tools/emergency-finder/" style="display:block;background:#fff;border:1px solid #eee;border-radius:12px;padding:20px;text-decoration:none;color:#1a1a1a;font-family:Nunito,sans-serif;font-weight:700;font-size:1.05rem;text-align:center">Pet Emergency Finder →</a>
     </div>
   </div>
 </section>
 
-<section style="background:linear-gradient(135deg,#92400E 0%,#F59E0B 100%);padding:48px 0;color:#fff;text-align:center">
-  <div class="container">
-    <h2 style="font-family:Nunito,sans-serif;font-weight:800;font-size:1.7rem;color:#fff;margin:0 0 12px 0">Have more pet questions?</h2>
-    <p style="font-family:Inter,sans-serif;font-size:1rem;color:rgba(255,255,255,0.95);max-width:560px;margin:0 auto 22px">Ask Lucy AI &mdash; our 24/7 pet assistant for everything from health to training.</p>
-    <a href="/lucy/" style="display:inline-block;background:#fff;color:#92400E;font-family:Nunito,sans-serif;font-weight:800;font-size:1rem;padding:14px 28px;border-radius:10px;text-decoration:none">&#10024; Ask Lucy AI</a>
-  </div>
-</section>
+
 
 <div id="site-footer"></div>
 
@@ -201,12 +176,13 @@ document.addEventListener('DOMContentLoaded',function(){
 </script>
 
 <!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
+<script async="" src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
   gtag('config', 'G-YVNBXJBZZ3');
 </script>
-</body>
-</html>
+
+
+</body></html>

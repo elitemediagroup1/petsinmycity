@@ -1,0 +1,881 @@
+{
+  "Charlotte": {
+    "intro": "Charlotte’s lost-pet search includes animals at the shelter and animals staying with the people who found them. Review both types of listing rather than assuming every photograph represents a kennel at the main facility. If a possible match appears after closing, the city provides a 311 notification step before the owner can identify the animal in person.",
+    "sections": [
+      {
+        "heading": "Search shelter and finder-held records",
+        "text": "Animal Care & Control’s Lost / Found page includes pets in private homes as well as shelter animals. Check where the animal is actually staying before traveling, and keep searching the database as new reports arrive.",
+        "sources": [
+          "https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found"
+        ]
+      },
+      {
+        "heading": "Flag a match after closing",
+        "text": "The city instructs owners who see a possible match while the shelter is closed to call 311 and leave a note that they will come to identify the animal when it opens. Its lost-pet page also provides a way to update microchip contact information with the city.",
+        "sources": [
+          "https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found/I-lost-my-pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Charlotte lost-pet listing always mean the animal is inside the shelter?",
+        "answer": "No. The city’s search also includes animals staying with finders. Check the listing and contact instructions for the individual pet.",
+        "sources": [
+          "https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found",
+        "label": "Charlotte: Lost / Found"
+      },
+      {
+        "url": "https://www.charlottenc.gov/Animal-Care-and-Control/Lost-Found/I-lost-my-pet",
+        "label": "Charlotte: I Lost My Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Raleigh": {
+    "intro": "Raleigh Police Animal Control may take a collected pet to Wake County Animal Center, while SPCA of Wake County is a separate nonprofit adoption and assistance organization. Use the actual pickup and shelter records when searching for a missing pet. For a found animal, contact the appropriate agency before bringing it to a facility and assuming intake is available.",
+    "sections": [
+      {
+        "heading": "Trace the municipal pickup route",
+        "text": "Raleigh’s Animal Impoundment page says officers try to locate owners before taking animals to Wake County Animal Center. If a city officer collected your pet, ask about the pickup details and receiving center rather than searching only nonprofit adoption listings.",
+        "sources": [
+          "https://raleighnc.gov/police/services/animal-control/animal-impoundment"
+        ]
+      },
+      {
+        "heading": "Distinguish SPCA help from county intake",
+        "text": "SPCA Wake’s found-pet guidance identifies Raleigh Animal Control for city-limit reports and asks finders to contact the government-operated Animal Center before transporting a pet. Its helpline can help people work out the next step, but that guidance is separate from a confirmed shelter admission.",
+        "sources": [
+          "https://spcawake.org/found-pet/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are SPCA Wake and Wake County Animal Center the same organization?",
+        "answer": "No. SPCA Wake’s guidance identifies WCAC as the government-operated shelter and separately lists city animal-control contacts for found animals.",
+        "sources": [
+          "https://spcawake.org/found-pet/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://raleighnc.gov/police/services/animal-control/animal-impoundment",
+        "label": "Raleigh: Animal Impoundment"
+      },
+      {
+        "url": "https://spcawake.org/found-pet/",
+        "label": "SPCA Wake: Found Pet Help"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Greensboro": {
+    "intro": "Greensboro finders willing to care for a stray can ask Guilford County about its Stray to Foster program. The arrangement keeps a registered found animal in a home while staff and the caregiver work toward reunion. It is a county-coordinated foster placement, so use the program’s instructions rather than privately treating the animal as available for adoption immediately.",
+    "sections": [
+      {
+        "heading": "Coordinate the temporary foster arrangement",
+        "text": "The county’s program asks caregivers to help search through neighborhood flyers and lost-pet networks. Reuniting the animal with its family is the stated priority. Discuss enrollment and supplies with the foster team before assuming a found animal has entered the program.",
+        "sources": [
+          "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/foster-pet/stray-foster-resources"
+        ]
+      },
+      {
+        "heading": "Follow the shelter’s foster-care process",
+        "text": "Guilford County publishes specific contacts and emergency arrangements for its foster animals. Keep the animal’s program records available and use those instructions if a problem arises; they are not a general promise to pay veterinary bills for every privately found pet.",
+        "sources": [
+          "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/foster-pet/stray-foster-resources"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Stray to Foster immediately make a found animal mine?",
+        "answer": "No. The county describes temporary care during the owner-search period. Any later adoption must follow the program’s process and staff confirmation.",
+        "sources": [
+          "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/foster-pet/stray-foster-resources"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.guilfordcountync.gov/government/departments-and-agencies/animal-services/foster-pet/stray-foster-resources",
+        "label": "Guilford County: Stray to Foster Resources"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Durham": {
+    "intro": "Durham’s found-pet searches distinguish animals at APS of Durham from animals still with community finders. Check both categories when a pet disappears. APS also warns about fraudulent demands for money after a lost-pet report, so verify a claimed match through the organization’s published contact details before acting on an unexpected call.",
+    "sections": [
+      {
+        "heading": "Read the location attached to the listing",
+        "text": "APS’s Found Pets archive expressly says those animals are not currently at the Durham County Animal Shelter. It links a separate search for animals at the shelter. Contact the listed finder for a community-held match rather than assuming it is waiting at APS.",
+        "sources": [
+          "https://www.apsofdurham.org/found-pets/"
+        ]
+      },
+      {
+        "heading": "Verify unexpected payment demands",
+        "text": "APS says it will not call demanding funds for a lost pet. Its reporting page describes scammers impersonating shelter, veterinary or law-enforcement personnel, sometimes with a spoofed number. Use APS’s own contact page to verify a report independently.",
+        "sources": [
+          "https://www.apsofdurham.org/lost-found/report-a-found-pet/",
+          "https://www.apsofdurham.org/contact/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will every animal on APS’s Found Pets archive be at the shelter?",
+        "answer": "No. That archive is for animals found by community members and held elsewhere. APS provides a separate link for shelter animals.",
+        "sources": [
+          "https://www.apsofdurham.org/found-pets/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.apsofdurham.org/found-pets/",
+        "label": "APS of Durham: Community Found Pets"
+      },
+      {
+        "url": "https://www.apsofdurham.org/lost-found/report-a-found-pet/",
+        "label": "APS of Durham: Report a Found Pet"
+      },
+      {
+        "url": "https://www.apsofdurham.org/contact/",
+        "label": "APS of Durham: Contact"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Winston-Salem": {
+    "intro": "Winston-Salem pet owners need to distinguish Forsyth County Animal Shelter from Forsyth Humane Society when asking about rehoming. The county shelter explicitly directs public-pet rehoming to the humane society. Lost and found animals follow the county reporting route, so an owned-pet request and a found-animal report should not be treated as interchangeable intake arrangements.",
+    "sections": [
+      {
+        "heading": "Use the county lost-and-found report",
+        "text": "Forsyth County’s found-pet checklist asks people to file a report with the Animal Shelter. Owners can also review animals in custody and call about a possible match. Provide the animal’s description and the location involved instead of relying only on a social post.",
+        "sources": [
+          "https://forsyth.cc/sheriff/animaser_lost_found_report.aspx"
+        ]
+      },
+      {
+        "heading": "Discuss rehoming with the humane society",
+        "text": "The county shelter’s rehoming page says it does not rehome public pets and points to Forsyth Humane Society. FHS publishes its own surrender and direct-rehoming process. Contact that organization about options before assuming the county shelter will accept an owned animal for rehoming.",
+        "sources": [
+          "https://www.forsythcountync.gov/animalshelter/rehoming",
+          "https://forsythhumane.org/surrender/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which organization does the county name for rehoming an owned pet?",
+        "answer": "Forsyth County Animal Shelter directs public-pet rehoming to Forsyth Humane Society, which has its own process.",
+        "sources": [
+          "https://www.forsythcountync.gov/animalshelter/rehoming"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://forsyth.cc/sheriff/animaser_lost_found_report.aspx",
+        "label": "Forsyth County: Lost and Found Reporting"
+      },
+      {
+        "url": "https://www.forsythcountync.gov/animalshelter/rehoming",
+        "label": "Forsyth County Animal Shelter: Rehoming"
+      },
+      {
+        "url": "https://forsythhumane.org/surrender/",
+        "label": "Forsyth Humane Society: Pet Surrender"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fayetteville": {
+    "intro": "Fayetteville directs animal control and shelter matters to Cumberland County Animal Services. For an owned pet needing a new home, the county asks for a detailed request and contacts owners when space becomes available. Start that discussion before transporting the animal; the city’s partner-agency referral does not itself create a same-day surrender appointment.",
+    "sections": [
+      {
+        "heading": "Use Cumberland County for city animal services",
+        "text": "Fayetteville’s partner-agency page identifies Cumberland County Animal Services for animal control, adoption, lost and found pets and related enforcement. Begin with that county service rather than looking for a separate City of Fayetteville intake desk.",
+        "sources": [
+          "https://www.fayettevillenc.gov/About-Fayetteville/Partner-Agencies-Services"
+        ]
+      },
+      {
+        "heading": "Send a complete rehoming request",
+        "text": "The county asks for contact information, the pet’s background, age, approximate weight, medical and behavior concerns, and any bite history. Its surrender guidance says staff contact owners when space is available, which may take time. Describe an urgent safety concern directly rather than leaving it implicit in a routine request.",
+        "sources": [
+          "https://webserver.co.cumberland.nc.us/departments/animal-services-group/animal-Services/pet-ownership/rehoming-your-pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does sending Cumberland County my pet’s details reserve immediate intake?",
+        "answer": "No. The county says it will contact owners when space is available. Confirm the arrangement before taking an owned pet to the shelter.",
+        "sources": [
+          "https://webserver.co.cumberland.nc.us/departments/animal-services-group/animal-Services/pet-ownership/rehoming-your-pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fayettevillenc.gov/About-Fayetteville/Partner-Agencies-Services",
+        "label": "Fayetteville: Partner Agencies & Services"
+      },
+      {
+        "url": "https://webserver.co.cumberland.nc.us/departments/animal-services-group/animal-Services/pet-ownership/rehoming-your-pet",
+        "label": "Cumberland County: Surrendering Your Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cary": {
+    "intro": "Cary’s Animal Services team combines lost-pet response with its Cary Them Home microchip initiative. The program works with participating veterinary practices and aims to return identifiable found pets directly to their owners when possible. Check the town’s current partner instructions before arranging a microchip visit, and still report a found animal even if you can temporarily keep it safe.",
+    "sections": [
+      {
+        "heading": "Ask the participating practice about microchipping",
+        "text": "The town lists veterinary partners for Cary Them Home and directs residents to contact a practice for its particular availability. The program also describes chip-check opportunities and help updating contact information; having a chip implanted and keeping its registration current are separate tasks.",
+        "sources": [
+          "https://www.carync.gov/services-publications/police/animal-services"
+        ]
+      },
+      {
+        "heading": "File the local lost-or-found report",
+        "text": "Cary asks owners to submit a detailed description and last known location through its report route. The page identifies Wake County Animal Center as the destination for pets taken there by Cary officers, while some reported animals may remain temporarily with finders.",
+        "sources": [
+          "https://www.carync.gov/services-publications/police/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I skip reporting a found pet if I can keep it temporarily?",
+        "answer": "No. Cary asks finders to report the animal promptly. Temporary finder care can be part of reunion, but staff still need the report.",
+        "sources": [
+          "https://www.carync.gov/services-publications/police/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.carync.gov/services-publications/police/animal-services",
+        "label": "Cary: Animal Services and Cary Them Home"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Wilmington": {
+    "intro": "Wilmington’s public animal-services facility is part of the New Hanover County Sheriff’s Office. Its Animal Services Unit handles enforcement and shelter services, with adoption and reclaim arrangements distinct from ordinary office access. Check the transaction you need before traveling to Division Drive, especially when asking about adopting an animal rather than making a general complaint.",
+    "sections": [
+      {
+        "heading": "Choose the Sheriff’s Animal Services route",
+        "text": "The county identifies ASU as the unit enforcing domestic-animal laws and county animal regulations. Its service page provides separate links for complaints, registration, rabies and adoption. State which service you need so an administrative question is not confused with a request for field response.",
+        "sources": [
+          "https://health.nhcgov.com/797/Animal-Services-Unit"
+        ]
+      },
+      {
+        "heading": "Review the adoption conditions",
+        "text": "The county’s adoption page says animals in its adoption area have already been sterilized and describes a county registration charge in addition to the adoption charge. Review current terms and the individual animal’s records with staff rather than assuming the general office opening time is an adoption appointment.",
+        "sources": [
+          "https://nhcgov.com/950/Adoption"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is arriving during general facility hours enough to guarantee adoption service?",
+        "answer": "The county publishes a narrower adoption and redemption window separately from facility access. Confirm the current schedule for your intended transaction.",
+        "sources": [
+          "https://health.nhcgov.com/797/Animal-Services-Unit"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://health.nhcgov.com/797/Animal-Services-Unit",
+        "label": "New Hanover County Sheriff: Animal Services Unit"
+      },
+      {
+        "url": "https://nhcgov.com/950/Adoption",
+        "label": "New Hanover County: Adoption"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "High Point": {
+    "intro": "High Point Police has its own animal-control officers and uses Guilford County Animal Shelter for some collected strays. A neighborhood animal concern should start with the city’s response route, while reclaim may involve the county facility. The city also addresses unsupervised tethering through both education and enforcement, so describe the actual situation when asking for assistance.",
+    "sections": [
+      {
+        "heading": "Report the city concern locally",
+        "text": "High Point lists loose animals, bites, neglect, barking and tethering among Animal Control’s responsibilities. Its officers work weekdays with patrol assistance after hours. Provide a location and useful observations instead of assuming every report belongs directly to the county shelter.",
+        "sources": [
+          "https://www.highpointnc.gov/1192/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Ask where a collected animal was taken",
+        "text": "The city says officers try to locate a stray’s owner and may transport the animal to Guilford County Animal Shelter for reclaim. Ask about the pickup and destination first, then confirm the receiving shelter’s current reclaim requirements.",
+        "sources": [
+          "https://www.highpointnc.gov/1192/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can High Point Animal Control help with unsupervised tethering?",
+        "answer": "The city’s guidance identifies unsupervised tethering to a stationary object as a local concern and describes education, resources and citations when needed.",
+        "sources": [
+          "https://www.highpointnc.gov/1192/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.highpointnc.gov/1192/Animal-Control",
+        "label": "High Point Police: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Concord": {
+    "intro": "Cabarrus County’s Concord shelter uses managed intake for owned pets and distinguishes adoptable animals from animals available only to rescue organizations. Read the category before making plans around an online listing. A public shelter’s open-admission role does not mean an owner surrender is an unannounced drop-off or that every listed animal is available for ordinary adoption.",
+    "sections": [
+      {
+        "heading": "Book the owned-pet surrender",
+        "text": "The Sheriff’s Animal Services page says owner surrenders require a prescheduled appointment. It also states that the shelter is not a boarding facility. Discuss the situation with staff before arriving, particularly when the household needs temporary care rather than transfer of ownership.",
+        "sources": [
+          "https://www.cabarruslaw.us/Division-Listing/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Read the placement category",
+        "text": "Cabarrus lists adoption animals, rescue-only animals and lost-and-found animals separately. Rescue listings are for approved nonprofit rescue organizations, while found-animal listings help owners reclaim pets. Check the correct category before submitting an adoption inquiry.",
+        "sources": [
+          "https://www.cabarruslaw.us/Division-Listing/Animal-Services/Available-Animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a household adopt directly from every Cabarrus rescue listing?",
+        "answer": "No. The county identifies its rescue category as placement with qualified rescue organizations only. Use the public adoption listings for ordinary adoption inquiries.",
+        "sources": [
+          "https://www.cabarruslaw.us/Division-Listing/Animal-Services/Available-Animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cabarruslaw.us/Division-Listing/Animal-Services",
+        "label": "Cabarrus County Sheriff: Animal Services"
+      },
+      {
+        "url": "https://www.cabarruslaw.us/Division-Listing/Animal-Services/Available-Animals",
+        "label": "Cabarrus County Sheriff: Available Animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Greenville": {
+    "intro": "Greenville city-limit animal reports should use Greenville’s own animal-control contact, according to Pitt County’s lost-and-found guidance. County sheltering and owned-pet surrender are separate steps. Establish where a found animal was located before requesting help, and discuss an appointment with Pitt County if an owned dog or cat needs shelter admission.",
+    "sections": [
+      {
+        "heading": "Use the city report route",
+        "text": "Pitt County’s Lost & Found Animals page directs people in Greenville, Ayden and Winterville city limits to their town’s animal control. It provides county shelter guidance for later steps, but the animal’s location determines the initial response contact.",
+        "sources": [
+          "https://www.pittcountync.gov/757/Lost-Found-Animals"
+        ]
+      },
+      {
+        "heading": "Request owned-pet admission",
+        "text": "Pitt County accepts owned cats and dogs by appointment and as space permits. Its rehoming page encourages contact with the original rescue, breeder or previous family before surrender, since return provisions or help may be available. Explain urgency when requesting an appointment.",
+        "sources": [
+          "https://www.pittcountync.gov/762/Owner-Surrender-Rehoming-Resources"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Pitt County guarantee an owned-pet appointment whenever one is requested?",
+        "answer": "No. The county says appointments depend on available space and are not guaranteed. Continue discussing alternatives with staff while awaiting an arrangement.",
+        "sources": [
+          "https://www.pittcountync.gov/762/Owner-Surrender-Rehoming-Resources"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pittcountync.gov/757/Lost-Found-Animals",
+        "label": "Pitt County: Lost & Found Animals"
+      },
+      {
+        "url": "https://www.pittcountync.gov/762/Owner-Surrender-Rehoming-Resources",
+        "label": "Pitt County: Owner Surrender & Rehoming Resources"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Asheville": {
+    "intro": "Asheville’s city Animal Services Unit and Asheville Humane Society’s Pet Help Center have different roles. The city handles enforcement within city limits, while the Pet Help Center coordinates support and intake for Buncombe County Animal Shelter. Use the incident location and the kind of help needed to choose the right route rather than treating every local animal organization as one office.",
+    "sections": [
+      {
+        "heading": "Request city response for an Asheville incident",
+        "text": "The city’s Animal Control service page identifies its responsibility within Asheville city limits. When a loose, frightened or unsafe animal needs response, provide the street location so city staff can distinguish the request from a Buncombe County jurisdiction call.",
+        "sources": [
+          "https://www.ashevillenc.gov/service/contact-animal-control/"
+        ]
+      },
+      {
+        "heading": "Use the Pet Help Center for shelter coordination",
+        "text": "Asheville Humane Society identifies its Pet Help Center as the support and intake team for Buncombe County Animal Shelter. Its lost-pet resources distinguish shelter animals from community-supported found animals, so check where a possible match is held before arranging a visit.",
+        "sources": [
+          "https://www.ashevillehumane.org/get-help/",
+          "https://www.ashevillehumane.org/get-help/lost/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Pet Help Center Asheville’s city enforcement office?",
+        "answer": "No. Asheville Humane Society describes it as the county shelter’s support and intake team. City Animal Services separately handles city-limit enforcement.",
+        "sources": [
+          "https://www.ashevillenc.gov/service/contact-animal-control/",
+          "https://www.ashevillehumane.org/get-help/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ashevillenc.gov/service/contact-animal-control/",
+        "label": "Asheville: Contact Animal Control"
+      },
+      {
+        "url": "https://www.ashevillehumane.org/get-help/",
+        "label": "Asheville Humane Society: Pet Help Center"
+      },
+      {
+        "url": "https://www.ashevillehumane.org/get-help/lost/",
+        "label": "Asheville Humane Society: I Lost a Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gastonia": {
+    "intro": "Gastonia pet owners arranging surrender through Gaston County Animal Care & Enforcement need an appointment and two kinds of paperwork. The county combines an ownership form with a species-specific history questionnaire, then asks for identification and county residency evidence. Prepare those records while discussing alternatives with staff instead of assuming an owned pet can be dropped off at any time.",
+    "sections": [
+      {
+        "heading": "Start with the intake discussion",
+        "text": "GCACE asks owners to contact staff to begin appointment-based intake. Staff discuss the reason for surrender and available resources, including rehoming and sterilization support. Explain what would help the household keep the animal before confirming transfer to the shelter.",
+        "sources": [
+          "https://gastongov.com/513/Surrendering-Your-Pet"
+        ]
+      },
+      {
+        "heading": "Bring both forms and residency records",
+        "text": "The county requires the Owner Surrender Form plus the dog or cat questionnaire covering health and behavior. It also requests legal identification and proof of Gaston County residence, with veterinary records welcomed. Accurate history helps staff plan for the individual animal.",
+        "sources": [
+          "https://gastongov.com/513/Surrendering-Your-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the owner form the only surrender paperwork?",
+        "answer": "No. Gaston County also requires the relevant dog or cat health-and-behavior questionnaire, plus its identification and residency documentation.",
+        "sources": [
+          "https://gastongov.com/513/Surrendering-Your-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gastongov.com/513/Surrendering-Your-Pet",
+        "label": "Gaston County: Surrendering Your Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Apex": {
+    "intro": "One Apex dog-park key card serves both Hunter Street Park and Apex Nature Park, but dogs must be registered annually before entry. The enclosures stay locked and an expired membership deactivates the card. Prepare rabies documentation and complete the town’s review and payment process before planning a first visit or relying on last year’s card.",
+    "sections": [
+      {
+        "heading": "Register through the town process",
+        "text": "Apex asks for the rabies expiration date and assigned tag number with the application. Staff review submitted forms and contact the applicant for payment. Registration is handled through the John M. Brown Community Center, with an in-person option as well.",
+        "sources": [
+          "https://apexnc.org/456/Dog-Parks"
+        ]
+      },
+      {
+        "heading": "Choose the visit and companions",
+        "text": "Both locations have separate small- and large-dog sections. The town limits each adult to two dogs at a time, excludes dogs younger than six months and prohibits children ten and younger inside the enclosure. Review the current maintenance closures for the chosen park.",
+        "sources": [
+          "https://apexnc.org/456/Dog-Parks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will the same Apex access card work at both dog parks?",
+        "answer": "Yes. The town says the initial card unlocks both locations while annual registration remains active. An unrenewed card is deactivated.",
+        "sources": [
+          "https://apexnc.org/456/Dog-Parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://apexnc.org/456/Dog-Parks",
+        "label": "Apex: Dog Parks and Annual Registration"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Jacksonville": {
+    "intro": "Jacksonville-area owners searching Onslow County Animal Services should use its lost-pet resources as well as any adoption gallery. The county expressly says the adoptable-pet page does not represent all lost and found animals. Submit the private staff report with a photograph so both shelter staff and field officers have identifying information while you search.",
+    "sections": [
+      {
+        "heading": "Create the staff-facing report",
+        "text": "Onslow’s Lost/Found Pet Report is not public. The county shares it with shelter employees and Animal Control officers to compare intakes, field sightings and matching calls. Include a clear photograph, identifying features and location information.",
+        "sources": [
+          "https://www.onslowcountync.gov/1199/Report-LostFound-Pet"
+        ]
+      },
+      {
+        "heading": "Search the correct animal category",
+        "text": "The county’s Adoptable Pets page is limited to animals marked available. Its separate Find My Lost Pet page displays animals in care for owners searching to reclaim. A missing animal may be absent from the adoption gallery without being absent from the shelter.",
+        "sources": [
+          "https://www.onslowcountync.gov/186/Adoptable-Pets",
+          "https://www.onslowcountync.gov/1379/Find-My-Lost-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does filing Onslow’s report publish my details to everyone?",
+        "answer": "The county says this report is not public; it is shared with shelter employees and Animal Control staff for matching animals and reports.",
+        "sources": [
+          "https://www.onslowcountync.gov/1199/Report-LostFound-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.onslowcountync.gov/1199/Report-LostFound-Pet",
+        "label": "Onslow County: Report Lost/Found Pet"
+      },
+      {
+        "url": "https://www.onslowcountync.gov/186/Adoptable-Pets",
+        "label": "Onslow County: Adoptable Pets"
+      },
+      {
+        "url": "https://www.onslowcountync.gov/1379/Find-My-Lost-Pet",
+        "label": "Onslow County: Find My Lost Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Huntersville": {
+    "intro": "Huntersville has its own annual pet registration through Police Animal Services. The town says registering locally replaces registration with Charlotte-Mecklenburg Animal Control, so residents should use the town process rather than assume a Charlotte license covers every Mecklenburg municipality. Current rabies evidence is needed, and the form can be submitted online or through the listed paper route.",
+    "sections": [
+      {
+        "heading": "Check town-limit eligibility",
+        "text": "Huntersville’s service page ties registration to living within town limits and describes registration after a pet arrives or reaches the qualifying age. Confirm the residence rather than relying on a postal place name when deciding which licensing instructions apply.",
+        "sources": [
+          "https://www.huntersville.org/2751/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Submit the rabies evidence",
+        "text": "The town accepts an online registration and provides a downloadable form. Its paper instructions allow delivery with vaccination proof to Police headquarters or veterinarian authentication and mailing. The registration tag is then forwarded through the town’s process.",
+        "sources": [
+          "https://www.huntersville.org/2751/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Must I also register with Charlotte-Mecklenburg after Huntersville registration?",
+        "answer": "Huntersville explicitly says pets registered through its Police Animal Services are no longer required to register with Charlotte-Mecklenburg Animal Control.",
+        "sources": [
+          "https://www.huntersville.org/2751/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.huntersville.org/2751/Animal-Services",
+        "label": "Huntersville: Animal Services Registration"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Chapel Hill": {
+    "intro": "Chapel Hill’s Orange County Animal Services Center separates animal-control response from public facility access and limits its intake service to Orange County residents by appointment. Check the household’s county and the service needed before traveling to Eubanks Road. A field officer may be responding to calls even when the building has not opened to visitors.",
+    "sections": [
+      {
+        "heading": "Confirm residency and the intake appointment",
+        "text": "Orange County’s service overview says animal intake is appointment based and limited to county residents. Discuss your address and circumstances with staff before arranging transport; the facility’s Chapel Hill location does not establish eligibility for every nearby Triangle household.",
+        "sources": [
+          "https://www.orangecountync.gov/363/About-Us"
+        ]
+      },
+      {
+        "heading": "Use the response contact rather than lobby hours",
+        "text": "The county publishes Animal Control coverage separately from the center’s visiting schedule. Choose the response route for a field concern and the adoption or intake contact for a planned visit. Explain which service is needed instead of assuming a closed lobby means no officer is available.",
+        "sources": [
+          "https://www.orangecountync.gov/363/About-Us"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can every nearby resident use Orange County intake because the shelter is in Chapel Hill?",
+        "answer": "The county limits its intake services to Orange County residents and requires an appointment. Confirm the residence and arrangements first.",
+        "sources": [
+          "https://www.orangecountync.gov/363/About-Us"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.orangecountync.gov/363/About-Us",
+        "label": "Orange County: Animal Services Overview"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kannapolis": {
+    "intro": "Kannapolis animal-control routing depends on whether the location is in Cabarrus or Rowan County. The city identifies both counties as service providers within its limits, so a Kannapolis address alone does not name the right shelter. Establish the county and give the incident street before requesting pickup, reclaim information or an owned-pet admission arrangement.",
+    "sections": [
+      {
+        "heading": "Confirm the county before calling",
+        "text": "Kannapolis’ service-delivery report identifies Cabarrus and Rowan counties as its animal-control providers. Use the actual property location when choosing between them, particularly for a found animal near the county line rather than assuming every city animal goes to Concord.",
+        "sources": [
+          "https://www.kannapolisnc.gov/Portals/0/Kannapolis/Departments/City%20Council/Documents/Imagine%20Kannapolis/Situation%20Report%20April%209%202022%20RESTORED%20VERSION%20%281%29.pdf"
+        ]
+      },
+      {
+        "heading": "Follow the receiving agency’s process",
+        "text": "Rowan County distinguishes Animal Enforcement from its Animal Shelter under Animal Services. Cabarrus likewise publishes shelter and placement information, including managed owner intake. Once the proper county is established, ask that agency about the individual animal’s destination and current visit requirements.",
+        "sources": [
+          "https://www.rowancountync.gov/170/Animal-Services",
+          "https://www.cabarruslaw.us/Division-Listing/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does one county shelter handle all Kannapolis animal situations?",
+        "answer": "The city identifies both Cabarrus and Rowan as providers within city limits. Confirm the county of the incident before choosing the service.",
+        "sources": [
+          "https://www.kannapolisnc.gov/Portals/0/Kannapolis/Departments/City%20Council/Documents/Imagine%20Kannapolis/Situation%20Report%20April%209%202022%20RESTORED%20VERSION%20%281%29.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kannapolisnc.gov/Portals/0/Kannapolis/Departments/City%20Council/Documents/Imagine%20Kannapolis/Situation%20Report%20April%209%202022%20RESTORED%20VERSION%20%281%29.pdf",
+        "label": "Kannapolis: Service Delivery Situation Report"
+      },
+      {
+        "url": "https://www.rowancountync.gov/170/Animal-Services",
+        "label": "Rowan County: Animal Services"
+      },
+      {
+        "url": "https://www.cabarruslaw.us/Division-Listing/Animal-Services",
+        "label": "Cabarrus County Sheriff: Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Burlington": {
+    "intro": "Burlington Animal Services prioritizes emergency and urgent admissions through a triage system. Nonemergency admissions, including owner surrenders, require an appointment and may be delayed. The city also offers pet-help resources and its Mighty Mouser community-cat route, so describe the problem first rather than assuming shelter admission is the only available form of assistance.",
+    "sections": [
+      {
+        "heading": "Tell staff how urgent the situation is",
+        "text": "BAS asks people with urgent pet situations to contact its support team and publishes a separate after-hours emergency route. Nonurgent admissions use the appointment system. Explain immediate risks and whether the animal is owned or temporarily held as a found pet.",
+        "sources": [
+          "https://www.burlingtonnc.gov/1906/Admissions-Rehoming-a-Pet"
+        ]
+      },
+      {
+        "heading": "Consider the specific support program",
+        "text": "The city links food assistance, veterinary assistance and rehoming resources, plus Mighty Mouser services for free-roaming community cats. Those programs have different purposes from transferring an owned pet to the shelter; ask staff which process fits the animal and household.",
+        "sources": [
+          "https://www.burlingtonnc.gov/1906/Admissions-Rehoming-a-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are nonemergency BAS admissions walk-in transactions?",
+        "answer": "No. Burlington requires appointments for nonemergency pet admissions, including owner surrenders, while prioritizing true emergencies and urgent cases.",
+        "sources": [
+          "https://www.burlingtonnc.gov/1906/Admissions-Rehoming-a-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.burlingtonnc.gov/1906/Admissions-Rehoming-a-Pet",
+        "label": "Burlington: Admissions & Rehoming a Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Wake Forest": {
+    "intro": "Wake Forest directs animal-control concerns to Wake County and does not require town pet licenses, according to its own guidance. County restraint rules still apply in town parks. For off-leash exercise, the town identifies Flaherty Dog Park as the designated option, rather than treating any open park field as a place for loose dogs.",
+    "sections": [
+      {
+        "heading": "Use county animal-control service",
+        "text": "The town says Wake County Animal Control has jurisdiction over pets within Wake Forest, including the park system. It also explicitly states that town pet licensing is not required. That does not remove vaccination responsibilities or permission to let an animal roam.",
+        "sources": [
+          "https://www.wakeforestnc.gov/newcomer-information/animal-control"
+        ]
+      },
+      {
+        "heading": "Choose Flaherty for off-leash exercise",
+        "text": "The town identifies Flaherty Dog Park beside the park’s ball fields as the designated off-leash space. Elsewhere in public parks, its guidance describes the county leash requirement. Check the enclosure’s current condition and rules before releasing a dog.",
+        "sources": [
+          "https://www.wakeforestnc.gov/newcomer-information/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Wake Forest require its own annual pet license?",
+        "answer": "The town’s Animal Control page says Wake Forest does not require pets to be licensed. It separately reminds owners to keep rabies vaccination current.",
+        "sources": [
+          "https://www.wakeforestnc.gov/newcomer-information/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wakeforestnc.gov/newcomer-information/animal-control",
+        "label": "Wake Forest: Animal Control and Flaherty Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mooresville": {
+    "intro": "Lake Norman Humane in Mooresville uses a conversational adoption process to match an animal with the household’s lifestyle. The nonprofit describes assessing rescued animals before placement and supporting adopters afterward. Prepare to discuss daily routines and other pets with staff, and confirm current visiting arrangements directly because its contact and mission pages publish different schedules.",
+    "sections": [
+      {
+        "heading": "Talk through the household match",
+        "text": "The organization describes behavioral assessment and veterinary-technician evaluation before animals are placed for adoption. Its adoption conversation is intended to understand what the family needs and recommend suitable pets, so explain the home environment rather than relying only on a photograph.",
+        "sources": [
+          "https://www.lakenormanhumane.org/our-mission"
+        ]
+      },
+      {
+        "heading": "Use the current contact and service route",
+        "text": "Lake Norman Humane’s contact page provides shelter contact information and a separate link for surrender questions. Ask staff about the intended service and visiting arrangements before traveling to Charlotte Highway. An adoption conversation does not itself confirm intake for another animal.",
+        "sources": [
+          "https://www.lakenormanhumane.org/contact"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Lake Norman Humane help after an adoption?",
+        "answer": "Its mission page describes remaining a resource for adopter questions and concerns as the pet transitions home. Contact the organization about the particular issue.",
+        "sources": [
+          "https://www.lakenormanhumane.org/our-mission"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lakenormanhumane.org/our-mission",
+        "label": "Lake Norman Humane: Mission and Adoption Process"
+      },
+      {
+        "url": "https://www.lakenormanhumane.org/contact",
+        "label": "Lake Norman Humane: Contact and Surrender Information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rocky Mount": {
+    "intro": "Rocky Mount operates a municipal animal-services unit and shelter, with emergency officer coverage distinct from public shelter visits. Use the city’s contact instructions for a city incident rather than assuming nearby county shelter arrangements are the same. For routine visits, confirm the public schedule or an appointment before arriving at North Church Street.",
+    "sections": [
+      {
+        "heading": "Match the call to its timing",
+        "text": "The city lists shelter contact during business operations and Rocky Mount Police for after-hours emergencies. Its on-call officer coverage is for emergencies, so round-the-clock response availability should not be read as an overnight public adoption or intake counter.",
+        "sources": [
+          "https://www.rockymountnc.gov/293/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Ask about the particular service",
+        "text": "Rocky Mount describes animal-nuisance enforcement, bite and cruelty investigations, and domestic-animal traps when available. Shelter tours require an appointment. Explain whether you need officer assistance, a trap inquiry or a planned shelter visit so staff can arrange the relevant service.",
+        "sources": [
+          "https://www.rockymountnc.gov/293/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an on-call Animal Services officer mean the shelter is open all night?",
+        "answer": "No. Rocky Mount separates emergency officer coverage from its public shelter schedule and appointment arrangements.",
+        "sources": [
+          "https://www.rockymountnc.gov/293/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.rockymountnc.gov/293/Animal-Services",
+        "label": "Rocky Mount: Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Holly Springs": {
+    "intro": "Holly Springs requires a physical leash when a dog is off its owner’s property; an electronic collar or voice command does not meet the town’s published guidance. The town also sends collected strays to Wake County Animal Center. Keep local reporting and the receiving shelter’s reclaim process together when tracing a missing animal.",
+    "sections": [
+      {
+        "heading": "Use a physical leash away from home",
+        "text": "The town specifically excludes electronic collars and verbal commands from its definition of a leashed dog. Its rules also address barking at any time of day and require waste removal from public property and other people’s property. Plan walks around those town requirements.",
+        "sources": [
+          "https://www.hollyspringsnc.gov/306/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Trace an impounded stray to Wake County",
+        "text": "Holly Springs’ Animal Control page identifies Wake County Animal Center as the destination for stray animals taken in by the town. Ask about pickup details locally, then contact the center about the animal’s location and current reclaim arrangements.",
+        "sources": [
+          "https://www.hollyspringsnc.gov/306/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does voice control alone meet Holly Springs’ off-property leash guidance?",
+        "answer": "No. The town states that dogs must be physically leashed and that electronic collars and verbal commands are not considered a leash.",
+        "sources": [
+          "https://www.hollyspringsnc.gov/306/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hollyspringsnc.gov/306/Animal-Control",
+        "label": "Holly Springs: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

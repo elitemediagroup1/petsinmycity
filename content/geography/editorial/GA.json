@@ -1,0 +1,750 @@
+{
+  "Atlanta": {
+    "intro": "Atlanta’s 311 service directs animal-control questions to Fulton or DeKalb County rather than a city animal-control department. Check which county contains the incident address before reporting. A city name or Atlanta mailing address alone does not identify the correct county service, and a shelter adoption inquiry is different from a field-response request.",
+    "sections": [
+      {
+        "heading": "Identify the county first",
+        "text": "ATL311 names both Fulton and DeKalb animal services and states that the city does not handle animal control. Give the incident’s actual street location so staff can identify the appropriate county route.",
+        "sources": [
+          "https://www.atl311.com/en-us/knowledgearticle/?code=KB0012026"
+        ]
+      },
+      {
+        "heading": "Use Fulton’s field guidance when applicable",
+        "text": "Fulton’s field-services page distinguishes officer response, after-hours emergencies and pet-help resources. For a found animal in that service area, follow its found-pet instructions rather than assuming every animal should arrive unannounced at the shelter.",
+        "sources": [
+          "https://fultonanimalservices.com/field-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the City of Atlanta operate the animal-control service described by ATL311?",
+        "answer": "ATL311 says it does not and refers residents to Fulton or DeKalb County Animal Services.",
+        "sources": [
+          "https://www.atl311.com/en-us/knowledgearticle/?code=KB0012026"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.atl311.com/en-us/knowledgearticle/?code=KB0012026",
+        "label": "ATL311 — Fulton and DeKalb animal-service referrals"
+      },
+      {
+        "url": "https://fultonanimalservices.com/field-services/",
+        "label": "Fulton County Animal Services — field response and pet help"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Columbus": {
+    "intro": "Paws Humane Society publishes a lost-and-found process for Columbus animals that includes a report, a photograph-based search and guidance about bringing an animal to its Animal Services Division. Use the found location and the animal’s identifying details when contacting staff. A pet still awaiting its owner is different from one cleared for adoption.",
+    "sections": [
+      {
+        "heading": "Search existing lost reports",
+        "text": "Paws directs finders to check lost reports for the area where the animal was found and to include the place and time in their own report. Those details can connect a nearby owner with an animal before a new adoption inquiry begins.",
+        "sources": [
+          "https://pawshumane.org/lost-found-animals/"
+        ]
+      },
+      {
+        "heading": "Confirm the Animal Services destination",
+        "text": "Its found-pet page identifies the Animal Services Division on Milgen Road and gives a contact for guidance if the finder cannot continue caring for the animal. Follow that receiving process rather than assuming every Paws activity or rescue location is an intake desk.",
+        "sources": [
+          "https://pawshumane.org/lost-found-animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does finding an animal mean it is ready for adoption?",
+        "answer": "No. Paws describes a stray period for owners to reclaim before evaluating an unclaimed animal for its adoption program.",
+        "sources": [
+          "https://pawshumane.org/lost-found-animals/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pawshumane.org/lost-found-animals/",
+        "label": "Paws Humane — Columbus lost-and-found process"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Augusta-Richmond County": {
+    "intro": "Augusta Animal Services keeps its lost-or-stray listing separate from adoptable pets. Animals still on stray hold are not offered for adoption, and owner surrender requires an appointment limited to Augusta residents. Check the animal’s status and the type of visit before arriving rather than treating the shelter’s public schedule as universal intake access.",
+    "sections": [
+      {
+        "heading": "Use the correct animal list",
+        "text": "Augusta asks prospective adopters not to inquire about adopting an animal still on stray hold. Search the Adoption page for available pets and use the lost-or-stray information when trying to locate your own animal.",
+        "sources": [
+          "https://www.augustaga.gov/603/Lost-or-Stray-Animals"
+        ]
+      },
+      {
+        "heading": "Prepare a surrender conversation",
+        "text": "The department says owner surrender is appointment-only for Augusta residents and asks for documented steps taken before surrender. Read the current requirements before assuming an adoption visit or routine walk-through can become intake.",
+        "sources": [
+          "https://www.augustaga.gov/586/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I adopt an animal shown on Augusta’s stray list immediately?",
+        "answer": "No. Augusta explicitly says animals still listed as lost or stray are not available for adoption.",
+        "sources": [
+          "https://www.augustaga.gov/603/Lost-or-Stray-Animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.augustaga.gov/586/Animal-Services",
+        "label": "Animal Services | Augusta, GA - Official Website"
+      },
+      {
+        "url": "https://www.augustaga.gov/603/Lost-or-Stray-Animals",
+        "label": "Lost or Stray Animals | Augusta, GA - Official Website"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Macon-Bibb County": {
+    "intro": "Macon-Bibb directs Animal Services inquiries to the Bibb Sheriff’s Office, which operates separately from the county government’s ordinary service administration. The Sheriff’s adoption process asks applicants to record the animal’s name and Pet ID, then wait for review and an appointment. An online application is therefore an initial step rather than a confirmed pickup.",
+    "sections": [
+      {
+        "heading": "Use the Sheriff’s current animal-service information",
+        "text": "The county government’s referral identifies the Sheriff’s Office as the responsible operation. Check its adoption or reclaim/intake instructions before planning a visit; the two areas have different functions.",
+        "sources": [
+          "https://www.maconbibb.us/animal-services/"
+        ]
+      },
+      {
+        "heading": "Keep the name and Pet ID together",
+        "text": "The Sheriff’s adoption page asks for both identifiers and says staff contact applicants after review with an appointment. Use the exact record so an application is linked to the animal you actually hope to meet.",
+        "sources": [
+          "https://bibbsheriff.us/animal-services/adoption/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does submitting the adoption form set my own collection time?",
+        "answer": "The Sheriff’s process says staff review the application and then contact the applicant with an appointment.",
+        "sources": [
+          "https://bibbsheriff.us/animal-services/adoption/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.maconbibb.us/animal-services/",
+        "label": "Macon-Bibb — referral to Sheriff’s Animal Services"
+      },
+      {
+        "url": "https://bibbsheriff.us/animal-services/adoption/",
+        "label": "Bibb Sheriff — adoption application and appointment process"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Savannah": {
+    "intro": "Chatham County Animal Services publishes a mail option for pet registration, separate from arranging an in-person service. Its instructions ask for the rabies certificate and the specified payment with the application. Use the current county information before posting documents or traveling; an older temporary-closure notice on a page is not the current visiting schedule.",
+    "sections": [
+      {
+        "heading": "Prepare the registration packet",
+        "text": "The county’s published mail instructions identify the vaccination evidence and payment to include. Keep copies and confirm current requirements with Animal Services if your pet’s record or ownership details have changed.",
+        "sources": [
+          "https://animalservices.chathamcountyga.gov/"
+        ]
+      },
+      {
+        "heading": "Separate registration from shelter visits",
+        "text": "Chatham’s page describes both mailed registration and in-person service. Ask about the particular service before visiting so a licensing transaction is not confused with adoption, reclaim or animal intake.",
+        "sources": [
+          "https://animalservices.chathamcountyga.gov/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Chatham County publish a mail route for registration?",
+        "answer": "Yes. Its Animal Services page describes registration by mail with rabies documentation and payment.",
+        "sources": [
+          "https://animalservices.chathamcountyga.gov/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalservices.chathamcountyga.gov/",
+        "label": "Chatham County — Animal Services and registration"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Athens-Clarke County": {
+    "intro": "Athens-Clarke County’s shelter distinguishes owner surrender, stray intake, adoption and reclaim. Owner surrender requires an advance appointment, while the published Monday service is limited to adoption and reclaim. Check the current task-specific schedule before traveling; a shelter being open does not mean every intake service is available.",
+    "sections": [
+      {
+        "heading": "Book owner surrender ahead of time",
+        "text": "The county explicitly says it cannot guarantee owner-surrender intake without an appointment. Use the shelter’s current process and provide the pet’s history instead of assuming a walk-through visit also authorizes admission.",
+        "sources": [
+          "https://www.accgov.com/164/Animal-Shelter"
+        ]
+      },
+      {
+        "heading": "A fostered animal needs a separate meeting arrangement",
+        "text": "The shelter directs people interested in animals in foster care to contact its foster team. Those pets may not be at the public kennels, so identify the animal first and ask staff how to arrange a meeting.",
+        "sources": [
+          "https://www.accgov.com/164/Animal-Shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I expect all shelter services on a Monday visit?",
+        "answer": "The county’s published schedule limits Monday service to adoption and reclaim. Check the current task-specific schedule before traveling.",
+        "sources": [
+          "https://www.accgov.com/164/Animal-Shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.accgov.com/164/Animal-Shelter",
+        "label": "Athens-Clarke County — shelter access, foster animals and surrender"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "South Fulton": {
+    "intro": "South Fulton’s Code Enforcement resources link Animal Control separately from ordinary property-maintenance reporting. The city’s contact guide points animal-control questions to Fulton County. Choose the animal-service route for an animal incident rather than assuming a grass, debris or property-code report also requests an Animal Services Officer.",
+    "sections": [
+      {
+        "heading": "Use the city’s separate animal-control referral",
+        "text": "South Fulton places Animal Control among its external code-enforcement resources. Follow that link for current county assistance rather than using a municipal property-maintenance form for every concern involving a pet.",
+        "sources": [
+          "https://www.cityofsouthfultonga.gov/2464/Code-Enforcement",
+          "https://www.cityofsouthfultonga.gov/DocumentCenter/View/4748/Direct-contact-to-our-CDRA-Department-Leads-2"
+        ]
+      },
+      {
+        "heading": "Ask about pet-help resources as well as enforcement",
+        "text": "Fulton’s field-services page includes housing, behavior and affordable-care resources alongside officer response. If the problem is keeping a pet at home, explain that need rather than starting only with a surrender request.",
+        "sources": [
+          "https://fultonanimalservices.com/field-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does South Fulton’s code page treat Animal Control as the same reporting task as ordinary property maintenance?",
+        "answer": "It provides Animal Control as a separate resource; the city’s contact guide identifies the county route.",
+        "sources": [
+          "https://www.cityofsouthfultonga.gov/2464/Code-Enforcement",
+          "https://www.cityofsouthfultonga.gov/DocumentCenter/View/4748/Direct-contact-to-our-CDRA-Department-Leads-2"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofsouthfultonga.gov/2464/Code-Enforcement",
+        "label": "South Fulton — Code Enforcement resources"
+      },
+      {
+        "url": "https://www.cityofsouthfultonga.gov/DocumentCenter/View/4748/Direct-contact-to-our-CDRA-Department-Leads-2",
+        "label": "South Fulton — animal-control referral guide"
+      },
+      {
+        "url": "https://fultonanimalservices.com/field-services/",
+        "label": "Fulton Animal Services — pet-help and field services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sandy Springs": {
+    "intro": "Sandy Springs’ Pets and Livestock page directs dog and cat licensing to Fulton County and distinguishes public walking from off-leash recreation. The city also identifies Morgan Falls as a dog-park destination. Check the designated dog area before releasing a pet; a park name or riverside setting does not make every surrounding path off leash.",
+    "sections": [
+      {
+        "heading": "Registration covers cats as well as dogs",
+        "text": "The city’s page points owners of both species to Fulton County’s licensing information. Follow the current county application rather than assuming indoor cats or a veterinary tag alone complete local registration.",
+        "sources": [
+          "https://www.sandyspringsga.gov/pets-and-livestock/"
+        ]
+      },
+      {
+        "heading": "Keep the leash for ordinary public space",
+        "text": "Sandy Springs describes a maximum six-foot leash or appropriate restraint for dogs outside an enclosure and requires waste cleanup. The off-leash dog park is a distinct recreation space, not a general exception for all walks.",
+        "sources": [
+          "https://www.sandyspringsga.gov/pets-and-livestock/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Sandy Springs’ licensing referral include cats?",
+        "answer": "Yes. Its Pets and Livestock page directs both dog and cat owners to Fulton County pet licensing.",
+        "sources": [
+          "https://www.sandyspringsga.gov/pets-and-livestock/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sandyspringsga.gov/pets-and-livestock/",
+        "label": "Sandy Springs — pet licensing, walking and dog-park information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Roswell": {
+    "intro": "Roswell’s facility directory lists the off-leash dog park at Leita Thompson separately from the broader memorial park. The two entries use different Woodstock Road street numbers, a useful distinction when navigating. Select the dog-park entrance for an off-leash visit rather than assuming the first trail or park parking area is the correct arrival point.",
+    "sections": [
+      {
+        "heading": "Choose the dedicated dog-park entry",
+        "text": "The city directory identifies the Off-Leash Dog Park at Leita Thompson Memorial Park separately from the main memorial-park facility. Use that entry’s directions and the entrance signs for the dog space.",
+        "sources": [
+          "https://www.roswellgov.com/government/facility-directory/"
+        ]
+      },
+      {
+        "heading": "Treat the rest of the park as a different setting",
+        "text": "Roswell lists hiking and walking trails, a pond and other amenities for the broader park. The named off-leash facility does not establish the same permission on every path around those features.",
+        "sources": [
+          "https://www.roswellgov.com/facilities/leita-thompson-memorial-park/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why do I see different Woodstock Road numbers for Leita Thompson?",
+        "answer": "Roswell’s directory lists the main memorial park and its off-leash dog park as separate facility entries.",
+        "sources": [
+          "https://www.roswellgov.com/government/facility-directory/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.roswellgov.com/government/facility-directory/",
+        "label": "Roswell — facility directory and dog-park entrance"
+      },
+      {
+        "url": "https://www.roswellgov.com/facilities/leita-thompson-memorial-park/",
+        "label": "Roswell — Leita Thompson Memorial Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Warner Robins": {
+    "intro": "Warner Robins Police publishes its municipal Animal Control Division and shelter information separately from Houston County’s service. The county’s own directory also names Warner Robins Animal Shelter as a distinct contact. Identify the actual found location before arranging a report or visit rather than treating every Houston County shelter listing as one operation.",
+    "sections": [
+      {
+        "heading": "Use the municipal shelter information",
+        "text": "The police page describes housing impounded animals and adoption through the Warner Robins facility. Confirm the individual animal with that operation rather than relying on a countywide directory’s general shelter count.",
+        "sources": [
+          "https://wrpolice.org/animal_control.htm"
+        ]
+      },
+      {
+        "heading": "Check the adoption agreement before collecting a pet",
+        "text": "Warner Robins publishes adoption conditions on its police animal-control page, including a sterilization requirement. Read the current agreement and ask staff how it applies to the specific animal instead of assuming a low advertised fee is the whole adoption process.",
+        "sources": [
+          "https://wrpolice.org/animal_control.htm"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Houston County identify Warner Robins shelter separately?",
+        "answer": "Yes. The county animal-control page lists a distinct Warner Robins Animal Shelter contact.",
+        "sources": [
+          "https://www.houstoncountyga.gov/residents/animal-control.cms"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://wrpolice.org/animal_control.htm",
+        "label": "Warner Robins Police — municipal animal-control and adoption information"
+      },
+      {
+        "url": "https://www.houstoncountyga.gov/residents/animal-control.cms",
+        "label": "Houston County — municipal shelter contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Johns Creek": {
+    "intro": "Johns Creek’s Newtown Dog Park has separate small- and large-dog areas, artificial turf, dog-play sprinklers and obstacles. It sits toward Newtown Park’s front entrance. Use the dedicated fenced area for the dog-park outing, and check the city’s current facility information rather than assuming the surrounding recreation park has the same off-leash permission.",
+    "sections": [
+      {
+        "heading": "Find the dog enclosure within Newtown Park",
+        "text": "The city describes the one-acre fenced dog facility near the park entrance. Navigate to that amenity rather than releasing the dog on arrival at another field or walking area.",
+        "sources": [
+          "https://johnscreekga.gov/recreation-parks/newtown-dog-park/"
+        ]
+      },
+      {
+        "heading": "Keep cleanup supplies available",
+        "text": "Johns Creek says dog-waste bags are provided and owners must clean up after their pets. Bring a backup supply and continue supervising the dog; water-play and obstacle amenities are not staffed pet care.",
+        "sources": [
+          "https://johnscreekga.gov/recreation-parks/newtown-dog-park/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Newtown Dog Park separate dog sizes?",
+        "answer": "Yes. Johns Creek describes separate small- and large-dog areas within the fenced facility.",
+        "sources": [
+          "https://johnscreekga.gov/recreation-parks/newtown-dog-park/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://johnscreekga.gov/recreation-parks/newtown-dog-park/",
+        "label": "Johns Creek — Newtown Dog Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mableton": {
+    "intro": "Mableton owners considering rehoming can use Cobb County’s Before Surrendering Your Pet resource list to identify different kinds of help. The directory distinguishes organizations that may accept an animal from those offering posting or referral assistance. Contact the individual program about capacity; a rescue’s presence in the county list is not a promise of immediate admission.",
+    "sections": [
+      {
+        "heading": "Ask what kind of rehoming help is offered",
+        "text": "Cobb’s list includes Our Pal’s Place as an organization that can help advertise a pet but does not accept owner surrenders. That is useful assistance, but it is different from reserving a kennel.",
+        "sources": [
+          "https://www.cobbcounty.gov/animal-services/animal-education/surrendering-your-pet"
+        ]
+      },
+      {
+        "heading": "Choose a species-appropriate program",
+        "text": "The county resource page includes programs for particular breeds and species as well as broader rehoming sites. Describe the pet accurately and ask about eligibility before traveling to a rescue that may not take that animal.",
+        "sources": [
+          "https://www.cobbcounty.gov/animal-services/animal-education/surrendering-your-pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does every organization on Cobb’s surrender-resource list accept pets?",
+        "answer": "No. The county explicitly includes programs offering rehoming support without accepting owner-surrendered animals.",
+        "sources": [
+          "https://www.cobbcounty.gov/animal-services/animal-education/surrendering-your-pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cobbcounty.gov/animal-services/animal-education/surrendering-your-pet",
+        "label": "Cobb County — alternatives and resources before surrender"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Alpharetta": {
+    "intro": "Alpharetta’s official visitor directory identifies Waggy World Paw Park within Wills Park, with separate small- and large-dog off-leash areas. Its published summary asks owners to keep dogs leashed while entering and leaving. Check the linked municipal park rules before a visit, particularly for the handler, age and vaccination requirements.",
+    "sections": [
+      {
+        "heading": "Use the smaller-dog section appropriately",
+        "text": "The visitor bureau describes the small-dog area as limited to dogs twenty-five pounds or less, while the larger area accommodates all sizes. Read the posted rules at the entrance rather than assuming the enclosures are interchangeable.",
+        "sources": [
+          "https://alpharetta.com/waggy-world-paw-park/"
+        ]
+      },
+      {
+        "heading": "Keep arrival and departure controlled",
+        "text": "The directory’s rule summary requires a leash on the way into and out of the park and links the city’s full rules. The off-leash permission belongs to the designated enclosure, not the entire Wills Park site.",
+        "sources": [
+          "https://alpharetta.com/waggy-world-paw-park/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the local visitor directory provide the full park-rules source?",
+        "answer": "Yes. Its Waggy World listing links the official municipal park page for the complete rules.",
+        "sources": [
+          "https://alpharetta.com/waggy-world-paw-park/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://alpharetta.com/waggy-world-paw-park/",
+        "label": "Alpharetta Convention and Visitors Bureau — Waggy World Paw Park"
+      },
+      {
+        "url": "https://www.alpharetta.ga.us/government/departments/recreation-parks/facilities/park-facilities-detail/waggy-world-paw-park",
+        "label": "Alpharetta — linked municipal Waggy World rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Albany": {
+    "intro": "Albany’s police Animal Control service and Albany Humane Society have different roles. The city handles animal-law enforcement and complaints; the humane society describes housing animals from Albany and Dougherty County, including officer intake and owner surrender. Confirm the receiving organization before visiting rather than expecting a complaint report to become an adoption or surrender appointment.",
+    "sections": [
+      {
+        "heading": "Report enforcement concerns through the city",
+        "text": "Albany Police’s Animal Control page lists roaming animals, cruelty, dangerous dogs and bite matters among its work. Give the location and factual observations so the city can identify the appropriate response.",
+        "sources": [
+          "https://www.albanyga.gov/City-Departments/Albany-Police-Department/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Ask the humane society about animals in care",
+        "text": "The society describes receiving animals from city and county animal control as well as owners. Contact its staff about the particular animal and current intake arrangements; those shelter functions differ from requesting an officer.",
+        "sources": [
+          "https://albanyhumane.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Albany Humane Society describe receiving city animal-control animals?",
+        "answer": "Yes. Its own site names Albany City and Dougherty County Animal Control among the sources of animals in its care.",
+        "sources": [
+          "https://albanyhumane.org/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.albanyga.gov/City-Departments/Albany-Police-Department/Animal-Control",
+        "label": "Animal Control | City of Albany, GA"
+      },
+      {
+        "url": "https://albanyhumane.org/",
+        "label": "Albany Humane Society, Inc."
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Marietta": {
+    "intro": "Cobb County Animal Services’ shelter in Marietta asks missing-pet owners to visit with identification and veterinary records. Use its lost-and-found route for a possible match and its separate nuisance-animal contact for a complaint. A photograph in an adoption gallery should not be treated as the complete reclaim process.",
+    "sections": [
+      {
+        "heading": "Bring records for a missing-pet check",
+        "text": "The county tells owners to visit the shelter with identification and vet records. Use a current photograph as well when speaking with staff so an uncertain breed description does not obscure a possible match.",
+        "sources": [
+          "https://www.cobbcounty.gov/animal-services"
+        ]
+      },
+      {
+        "heading": "Keep complaints separate from reclaim",
+        "text": "Cobb publishes nuisance-animal assistance alongside shelter services. Explain whether the animal is still in the community or you believe it is already in care; those requests need different follow-up.",
+        "sources": [
+          "https://www.cobbcounty.gov/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does Cobb ask owners to bring when locating a lost pet?",
+        "answer": "Its Animal Services page asks for identification and veterinary records for the shelter visit.",
+        "sources": [
+          "https://www.cobbcounty.gov/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cobbcounty.gov/animal-services",
+        "label": "Animal Services | Cobb County Georgia"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Stonecrest": {
+    "intro": "Stonecrest’s resource guide separates dead-animal collection from wildlife concerns. It names DeKalb County Sanitation for collection and DeKalb Animal Control for wild-animal issues, with an online service-request route. State clearly whether the animal is alive, injured or deceased rather than choosing a contact from the city name alone.",
+    "sections": [
+      {
+        "heading": "Use sanitation for the collection task",
+        "text": "The city’s guide specifically identifies county Sanitation for dead-animal collection. Give the precise location when asking about removal, rather than submitting only an adoption or shelter inquiry.",
+        "sources": [
+          "https://www.stonecrestga.gov/234/Trouble-Resource-Guide"
+        ]
+      },
+      {
+        "heading": "Use the animal-service request for a live issue",
+        "text": "Stonecrest links an Animal Service Request form for wild-animal concerns and separately lists DeKalb animal-welfare resources. Describe the species and circumstances so the receiving service can determine the appropriate response.",
+        "sources": [
+          "https://www.stonecrestga.gov/234/Trouble-Resource-Guide",
+          "https://stonecrestga.gov/239/Helpful-Links"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Stonecrest publish one contact for live wildlife and dead-animal collection?",
+        "answer": "No. Its guide lists Animal Control and Sanitation as separate routes.",
+        "sources": [
+          "https://www.stonecrestga.gov/234/Trouble-Resource-Guide"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.stonecrestga.gov/234/Trouble-Resource-Guide",
+        "label": "Stonecrest — animal and sanitation service routes"
+      },
+      {
+        "url": "https://stonecrestga.gov/239/Helpful-Links",
+        "label": "Stonecrest — DeKalb animal-service resources"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Brookhaven": {
+    "intro": "Brookhaven’s city-property directory distinguishes dog-park amenities from greenways, playgrounds and other open space. Skyland Park is listed with a dog park, while the Brookhaven Park facility page also identifies fenced dog-space features. Choose the intended enclosure and check its posted rules rather than treating every city trail as an off-leash area.",
+    "sections": [
+      {
+        "heading": "Choose the facility by amenity",
+        "text": "The city directory lists Skyland Park’s dog-park feature separately from parks offering only trails or open space. Use the exact park listing when choosing an outing rather than relying only on the broad term “dog friendly.”",
+        "sources": [
+          "https://www.brookhavenga.gov/370/City-Properties"
+        ]
+      },
+      {
+        "heading": "Read the entrance rules at Brookhaven Park",
+        "text": "The city’s facility page identifies the fenced dog area and a double-gated entrance with dog-park rules. Follow those signs and keep control while moving through the adjoining mixed-use park.",
+        "sources": [
+          "https://www.brookhavenga.gov/Facilities/Facility/Details/Brookhaven-Park-14"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does every Brookhaven greenway listing establish off-leash access?",
+        "answer": "No. The city distinguishes dog-park amenities from general trails and green spaces; use the designated enclosure and its rules.",
+        "sources": [
+          "https://www.brookhavenga.gov/370/City-Properties",
+          "https://www.brookhavenga.gov/Facilities/Facility/Details/Brookhaven-Park-14"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.brookhavenga.gov/370/City-Properties",
+        "label": "Brookhaven — city properties and dog-park amenities"
+      },
+      {
+        "url": "https://www.brookhavenga.gov/Facilities/Facility/Details/Brookhaven-Park-14",
+        "label": "Brookhaven — Brookhaven Park facility information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Smyrna": {
+    "intro": "Smyrna’s Lake Court Park includes a designated off-leash dog area, while the city’s dog-park rules set specific handler and entry requirements. A handler must be at least eighteen, with a two-dog limit and an age restriction for children. Check those rules before bringing a whole household rather than assuming the dog enclosure functions like the neighboring playground.",
+    "sections": [
+      {
+        "heading": "Prepare for the handler requirements",
+        "text": "Smyrna asks handlers to retain a leash, keep dogs within sight and voice control, and remain responsible for their animals. The city’s published rule limits handlers to two dogs.",
+        "sources": [
+          "https://www.smyrnaga.gov/departments/departments/parks-recreation/parks/dog-parks"
+        ]
+      },
+      {
+        "heading": "Use the double-gated entry correctly",
+        "text": "Dogs remain leashed until inside the entry, and the city restricts food and professional training activity in the off-leash area. Read the full rule list before combining a picnic, training session and dog-park visit.",
+        "sources": [
+          "https://www.smyrnaga.gov/departments/departments/parks-recreation/parks/dog-parks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can one Smyrna dog-park handler bring three dogs?",
+        "answer": "The city’s published rules limit a handler to two dogs.",
+        "sources": [
+          "https://www.smyrnaga.gov/departments/departments/parks-recreation/parks/dog-parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.smyrnaga.gov/departments/departments/parks-recreation/parks/dog-parks",
+        "label": "Dog Parks | City of Smyrna, GA"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Valdosta": {
+    "intro": "Humane Society of Valdosta/Lowndes County explicitly says it is not the municipal shelter and cannot receive strays. It may discuss rehoming or surrender help, subject to capacity, and asks visitors to arrange an appointment so a volunteer is present. Use that distinction before transporting a found animal to the society’s building.",
+    "sections": [
+      {
+        "heading": "A found stray needs the shelter route",
+        "text": "The society’s FAQ says it cannot take strays and directs finders to notify the shelter and seek an owner. A nonprofit name containing “Humane Society” does not automatically mean it is the local impound facility.",
+        "sources": [
+          "https://www.humanesocietyofvaldosta.org/faq/"
+        ]
+      },
+      {
+        "heading": "Arrange nonprofit assistance in advance",
+        "text": "For an owned pet needing a new home, the society offers a conversation but says acceptance depends on capacity. Contact staff and arrange the visit rather than treating public building access as guaranteed intake.",
+        "sources": [
+          "https://www.humanesocietyofvaldosta.org/faq/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I take a found stray to Humane Society of Valdosta?",
+        "answer": "Its FAQ expressly says it cannot take strays and distinguishes itself from the shelter.",
+        "sources": [
+          "https://www.humanesocietyofvaldosta.org/faq/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.humanesocietyofvaldosta.org/faq/",
+        "label": "Humane Society of Valdosta — shelter distinction and appointments"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dunwoody": {
+    "intro": "Brook Run’s dog park is a fenced, wooded off-leash area toward the back of the larger Dunwoody park. The city identifies Brook Run Dog Park Association as its nonprofit operator and provides volunteer information. Keep the leash on between the car and the dog-park gates; the permission does not extend to the surrounding trails.",
+    "sections": [
+      {
+        "heading": "Use the fenced dog space",
+        "text": "Dunwoody describes double-gated entrances and a wooded enclosure for off-leash play. The wider Brook Run Park also contains trails, fields and other activities, which are distinct from the dog area.",
+        "sources": [
+          "https://www.dunwoodyga.gov/government/departments/parks-and-recreation/parks-facilities/brook-run-park"
+        ]
+      },
+      {
+        "heading": "Community care is part of the operation",
+        "text": "The city links the dog-park association and mentions cleanup days and volunteering. Contact that program for participation rather than assuming a recreation-field reservation organizes a dog-park event.",
+        "sources": [
+          "https://www.dunwoodyga.gov/government/departments/parks-and-recreation/parks-facilities/brook-run-park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "May my dog be off leash between the car and the Brook Run gates?",
+        "answer": "The city explicitly says dogs must be leashed outside the enclosure, including on that approach.",
+        "sources": [
+          "https://www.dunwoodyga.gov/government/departments/parks-and-recreation/parks-facilities/brook-run-park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dunwoodyga.gov/government/departments/parks-and-recreation/parks-facilities/brook-run-park",
+        "label": "Dunwoody — Brook Run dog area and leash requirements"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

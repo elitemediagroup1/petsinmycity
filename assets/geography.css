@@ -3,3 +3,6 @@
 .geo-local-facts{display:flex;flex-wrap:wrap;gap:10px 20px;font-size:.82rem;color:#57534e;margin:20px 0}.geo-local-facts a{text-decoration:underline}.geo-section .lead-form-section{max-width:600px;margin-top:20px}
 
 .geo-city-results{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:10px 24px;list-style:none}.geo-city-results a{text-decoration:underline}.geo-city-results li[hidden],#city-results[hidden]{display:none}
+
+/* Readable authored guidance and compact claim-level references. */
+.editorial-topic p,.editorial-local p{max-width:850px;line-height:1.8;margin:14px 0;color:#44403c}.editorial-citations{font-size:.82rem;line-height:1.7;overflow-wrap:anywhere}.editorial-citations a{text-decoration:underline;text-underline-offset:3px}.geo-section>p{line-height:1.8}.geo-provenance li{margin:10px 0;overflow-wrap:anywhere}
