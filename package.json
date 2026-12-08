@@ -7,17 +7,17 @@
     "node": ">=20 <21"
   },
   "scripts": {
-    "build": "npm run check:syntax && npm run test",
+    "build": "npm run check:syntax && npm run build:site && npm run test",
     "build:production": "npm ci && npm run check:syntax && npm run test:all",
     "check:syntax": "node scripts/check-syntax.js",
     "test": "node --test test/*.test.js",
     "test:knowledge": "cd services/knowledge && node --test $(find test -name '*.test.js' | sort)",
-    "test:all": "npm run test && npm run test:knowledge"
+    "test:all": "npm run test && npm run test:knowledge",
+    "build:site": "node scripts/build-site.js && node scripts/check-public-site.js"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^0.39.0"
-  },
-  "devDependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
     "jsdom": "^29.1.1"
-  }
+  },
+  "devDependencies": {}
 }

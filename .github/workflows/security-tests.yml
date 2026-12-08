@@ -20,6 +20,7 @@ on:
       - 'lucy/**'
       - 'test/**'
       - 'scripts/**'
+      - 'content/**'
       - 'package.json'
       - 'package-lock.json'
       - 'netlify.toml'
@@ -43,6 +44,9 @@ jobs:
 
       - name: Syntax check (all .js files and every inline <script>)
         run: npm run check:syntax
+
+      - name: Build and validate public site
+        run: npm run build:site
 
       - name: Security and function tests
         run: npm test

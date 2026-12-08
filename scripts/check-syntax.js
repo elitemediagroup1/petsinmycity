@@ -18,6 +18,7 @@
 const fs = require('fs');
 const path = require('path');
 const vm = require('vm');
+const {spawnSync}=require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const SKIP_DIRS = new Set(['node_modules', '.git', '.netlify', 'dist', 'coverage']);
@@ -39,7 +40,10 @@ function walk(dir, out) {
 /** Parse-only check. `new vm.Script` compiles without executing. */
 function checkSource(source, label, failures) {
   try {
-    new vm.Script(source, { filename: label });
+    if (label.startsWith('netlify/edge-functions/')) {
+      const result=spawnSync(process.execPath,['--check','--input-type=module'],{input:source,encoding:'utf8'});
+      if(result.status!==0)throw new Error(result.stderr||'Module parse failed');
+    } else {new vm.Script(source, { filename: label });}
   } catch (err) {
     failures.push({ label: label, message: err.message });
   }
