@@ -85,8 +85,8 @@ test('storage/service error -> 500 with no internal details', async () => {
 
 // ---------------- Envelope preservation ----------------
 
-test('kdp.v1 identity, trust, freshness, provenance and delivery preserved unchanged', async () => {
-  const res = await post(AUTH, { subjectId: 'org/emergency-vet/tx/austin/aves', predicate: 'emergency_availability' }, await svc());
+test('kdp.v1 identity, trust, freshness, provenance and delivery preserved during the fixture review period', async () => {
+  const res = await post(AUTH, { subjectId: 'org/emergency-vet/tx/austin/aves', predicate: 'emergency_availability' }, await svc(new Date('2026-07-20T12:00:00-05:00').getTime()));
   assert.equal(res.statusCode, 200);
   const env = JSON.parse(res.body).envelope;
   const item = env.items[0];
@@ -125,4 +125,11 @@ test('no raw database rows are returned (only envelope structure)', async () => 
   const body = JSON.parse(res.body);
   assert.equal(body.envelope.items[0].id, undefined);
   assert.ok(body.envelope.items[0].payload);
+});
+
+test('overdue emergency availability is not disclosed as a current HTTP fact', async () => {
+  const afterReview = new Date('2026-08-15T12:00:00-05:00').getTime();
+  const res = await post(AUTH, { subjectId: 'org/emergency-vet/tx/austin/aves', predicate: 'emergency_availability' }, await svc(afterReview));
+  assert.equal(res.statusCode, 404);
+  assert.ok(!res.body.includes('24/7/365 emergency'));
 });

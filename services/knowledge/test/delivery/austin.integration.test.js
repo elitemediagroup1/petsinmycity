@@ -32,10 +32,10 @@ test('Austin: a verified relationship-style claim resolves with provenance', asy
   await store.close();
 });
 
-test('Austin: a verified emergency-vet claim resolves', async () => {
+test('Austin: a verified emergency-vet claim resolves during its reviewed period', async () => {
   const store = await loadedStore();
   const s = new KnowledgeDeliveryService(store);
-  const r = await s.getKnowledge({ subjectId: 'org/emergency-vet/tx/austin/aves', predicate: 'emergency_availability', consumer: 'map' });
+  const r = await s.getKnowledge({ subjectId: 'org/emergency-vet/tx/austin/aves', predicate: 'emergency_availability', consumer: 'map', asOf: '2026-07-20T12:00:00-05:00' });
   assert.equal(r.state, ResultState.RESOLVED);
   assert.equal(r.items[0].payload.identity.subject, 'org/emergency-vet/tx/austin/aves');
   await store.close();
@@ -74,4 +74,16 @@ test('Austin: confidence and verification metadata are preserved in envelope', a
   assert.equal(r.items[0].payload.trust.verificationStatus, 'verified');
   assert.ok(typeof r.items[0].payload.trust.confidence === 'number' || r.items[0].payload.trust.confidence === null);
   await store.close();
+});
+
+// The real research fixture must become unavailable after its review deadline.
+// Pin both sides of that deadline instead of relying on the machine's clock.
+test('Austin: overdue emergency-vet availability is withheld after review_by', async () => {
+  const store = await loadedStore();
+  try {
+    const s = new KnowledgeDeliveryService(store);
+    const r = await s.getKnowledge({ subjectId: 'org/emergency-vet/tx/austin/aves', predicate: 'emergency_availability', consumer: 'map', asOf: '2026-08-15T12:00:00-05:00' });
+    assert.equal(r.state, ResultState.INADMISSIBLE);
+    assert.equal(r.items.length, 0);
+  } finally { await store.close(); }
 });
