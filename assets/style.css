@@ -238,3 +238,12 @@
 .listing-cta-banner p{color:#6b7280;font-size:0.95rem;line-height:1.55;margin:0 0 16px 0}
 .listing-cta-banner a{display:inline-flex;align-items:center;gap:6px;padding:12px 24px;background:#92400E;color:#fff;border-radius:999px;font-family:Nunito,sans-serif;font-weight:700;font-size:0.95rem;text-decoration:none}
 .listing-cta-banner a:hover{background:#7a3408}
+
+/* Shared shell: retain the established branding without hiding mobile navigation. */
+@media (max-width:768px){
+  header .pimc-nav{height:112px;gap:12px;padding:0 16px}
+  header .pimc-nav-logo{min-width:0;flex-shrink:1}
+  header .pimc-nav-logo img{height:auto;max-height:96px;max-width:calc(100vw - 88px)}
+  header .pimc-hamburger{flex-shrink:0}
+}
+.pimc-footer .footer-inner p{color:var(--charcoal)!important}
