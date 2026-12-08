@@ -1,0 +1,15 @@
+/* Progressive directory search: every state and city link exists without JavaScript. */
+(function(){
+ 'use strict';
+ var input=document.getElementById('place-search');if(!input)return;
+ var cards=Array.from(document.querySelectorAll('[data-place]'));
+ var status=document.getElementById('place-status');var empty=document.getElementById('place-empty');
+ var cities=Array.from(document.querySelectorAll('[data-city]'));var results=document.getElementById('city-results');
+ function filter(){var q=input.value.trim().toLocaleLowerCase();var count=0;
+  cards.forEach(function(card){var match=card.dataset.place.toLocaleLowerCase().includes(q);card.hidden=!match;if(match)count++;});
+  var cityCount=0;cities.forEach(function(city){var match=!!q&&city.dataset.city.toLocaleLowerCase().includes(q);city.hidden=!match;if(match)cityCount++;});if(results)results.hidden=!q||!cityCount;
+  status.textContent=(q?cityCount+' city '+(cityCount===1?'match':'matches')+' · ':'')+count+' state or district '+(count===1?'match':'matches');empty.hidden=count!==0||cityCount!==0;
+ }
+ var initial=new URLSearchParams(window.location.search).get('q');if(initial)input.value=initial;
+ input.addEventListener('input',filter);filter();
+}());

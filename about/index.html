@@ -321,8 +321,7 @@
     </div>
 </section>
 
-<script type="application/ld+json">
-{
+<script type="application/ld+json">{
   "@context": "https://schema.org",
   "@graph": [
     {
@@ -331,11 +330,8 @@
       "url": "https://petsinmycity.com/",
       "name": "PetsInMyCity",
       "description": "Free, pet-owner-first resources: local pet services, emergency planning, expert-reviewed care guides, tools, and honest product recommendations.",
-      "publisher": { "@id": "https://petsinmycity.com/#organization" },
-      "potentialAction": {
-        "@type": "SearchAction",
-        "target": { "@type": "EntryPoint", "urlTemplate": "https://petsinmycity.com/#cities?q={search_term_string}" },
-        "query-input": "required name=search_term_string"
+      "publisher": {
+        "@id": "https://petsinmycity.com/#organization"
       }
     },
     {
@@ -354,8 +350,18 @@
         "name": "Elite Media Group LLC",
         "url": "https://elitemediagroup.io"
       },
-      "knowsAbout": ["Pet care","Pet insurance","Veterinary services","Pet adoption","Dog care","Cat care","Pet emergency preparedness"],
-      "sameAs": ["https://consumersupporthelp.com"],
+      "knowsAbout": [
+        "Pet care",
+        "Pet insurance",
+        "Veterinary services",
+        "Pet adoption",
+        "Dog care",
+        "Cat care",
+        "Pet emergency preparedness"
+      ],
+      "sameAs": [
+        "https://consumersupporthelp.com"
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "email": "help@elitemediagroup.io",
@@ -370,8 +376,12 @@
       "url": "https://petsinmycity.com/about/",
       "name": "About PetsInMyCity",
       "description": "Learn who PetsInMyCity is, why it exists, how Lucy works, how products are recommended, our editorial standards, and our commitment to putting pet owners first.",
-      "isPartOf": { "@id": "https://petsinmycity.com/#website" },
-      "about": { "@id": "https://petsinmycity.com/#organization" },
+      "isPartOf": {
+        "@id": "https://petsinmycity.com/#website"
+      },
+      "about": {
+        "@id": "https://petsinmycity.com/#organization"
+      },
       "primaryImageOfPage": "https://petsinmycity.com/assets/logo.png",
       "inLanguage": "en-US"
     },
@@ -379,26 +389,84 @@
       "@type": "BreadcrumbList",
       "@id": "https://petsinmycity.com/about/#breadcrumb",
       "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://petsinmycity.com/" },
-        { "@type": "ListItem", "position": 2, "name": "About", "item": "https://petsinmycity.com/about/" }
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://petsinmycity.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "About",
+          "item": "https://petsinmycity.com/about/"
+        }
       ]
     },
     {
       "@type": "FAQPage",
       "@id": "https://petsinmycity.com/about/#faq",
       "mainEntity": [
-        { "@type": "Question", "name": "What is PetsInMyCity?", "acceptedAnswer": { "@type": "Answer", "text": "PetsInMyCity is a free, pet-owner-first resource that brings together local pet services, emergency planning, expert-reviewed care guides, helpful tools, and honest product recommendations, guided by Lucy, our AI pet assistant. It is operated by Elite Media Group LLC." } },
-        { "@type": "Question", "name": "Is PetsInMyCity free to use?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. PetsInMyCity is always free for pet owners. We keep the site free through referral fees from affiliate partners when you choose to use their services. You never pay us directly." } },
-        { "@type": "Question", "name": "Who is Lucy?", "acceptedAnswer": { "@type": "Answer", "text": "Lucy is our AI pet assistant. She is designed to educate first, ask questions to understand your situation, recommend trusted resources, and help you find nearby services. Lucy is not a replacement for a veterinarian, and medical emergencies always require a licensed vet." } },
-        { "@type": "Question", "name": "How does PetsInMyCity recommend products?", "acceptedAnswer": { "@type": "Answer", "text": "We recommend products based on usefulness first, because they fit a real need, not because they pay the highest commission. Affiliate links help keep PetsInMyCity free, but they never determine what we suggest." } },
-        { "@type": "Question", "name": "Can PetsInMyCity handle a pet emergency?", "acceptedAnswer": { "@type": "Answer", "text": "We can help you prepare and act quickly, for example with our Pet Emergency Planner and Emergency Finder, but we are not a substitute for professional care. In any medical emergency, contact a licensed veterinarian or emergency clinic immediately." } },
-        { "@type": "Question", "name": "Who builds and operates PetsInMyCity?", "acceptedAnswer": { "@type": "Answer", "text": "PetsInMyCity is built and operated by Elite Media Group, a company that creates technology and AI-powered platforms designed to help people make smarter everyday decisions. PetsInMyCity is the expression of that mission focused entirely on pet owners." } },
-        { "@type": "Question", "name": "Why should I trust PetsInMyCity?", "acceptedAnswer": { "@type": "Answer", "text": "PetsInMyCity puts education before products, uses AI designed to help rather than persuade, connects you to real local resources, is transparent about affiliate relationships, follows a safety-first philosophy, and is built for pet owners rather than advertisers." } }
+        {
+          "@type": "Question",
+          "name": "What is PetsInMyCity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PetsInMyCity is a free, pet-owner-first resource that brings together local pet services, emergency planning, expert-reviewed care guides, helpful tools, and honest product recommendations, guided by Lucy, our AI pet assistant. It is operated by Elite Media Group LLC."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is PetsInMyCity free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. PetsInMyCity is always free for pet owners. We keep the site free through referral fees from affiliate partners when you choose to use their services. You never pay us directly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is Lucy?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Lucy is our AI pet assistant. She is designed to educate first, ask questions to understand your situation, recommend trusted resources, and help you find nearby services. Lucy is not a replacement for a veterinarian, and medical emergencies always require a licensed vet."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does PetsInMyCity recommend products?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We recommend products based on usefulness first, because they fit a real need, not because they pay the highest commission. Affiliate links help keep PetsInMyCity free, but they never determine what we suggest."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can PetsInMyCity handle a pet emergency?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We can help you prepare and act quickly, for example with our Pet Emergency Planner and Emergency Finder, but we are not a substitute for professional care. In any medical emergency, contact a licensed veterinarian or emergency clinic immediately."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who builds and operates PetsInMyCity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PetsInMyCity is built and operated by Elite Media Group, a company that creates technology and AI-powered platforms designed to help people make smarter everyday decisions. PetsInMyCity is the expression of that mission focused entirely on pet owners."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should I trust PetsInMyCity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "PetsInMyCity puts education before products, uses AI designed to help rather than persuade, connects you to real local resources, is transparent about affiliate relationships, follows a safety-first philosophy, and is built for pet owners rather than advertisers."
+          }
+        }
       ]
     }
   ]
-}
-</script>
+}</script>
 
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>

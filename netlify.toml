@@ -1,11 +1,7 @@
 [build]
-  publish = "."
+  publish = "dist"
   functions = "netlify/functions"
-  # Deliberately the syntax check only, not `npm run build`.
-  # The test suite needs devDependencies (jsdom); a Netlify build with
-  # NODE_ENV=production would skip those and fail. Tests run in CI
-  # (.github/workflows) and locally via `npm run build:production`.
-  command = "npm run check:syntax"
+  command = "npm run check:syntax && npm run build:site"
 
 # Pinned Node runtime.
 #
