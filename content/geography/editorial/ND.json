@@ -1,0 +1,119 @@
+{
+  "Fargo": {
+    "intro": "Fargo’s pet guidance puts stray and nuisance reports with the Police Department, and animals captured by community service officers go to the Fargo City Animal Pound. For everyday walks, the city specifies a leash no longer than six feet and requires owners to carry waste-cleanup supplies. Designated dog parks provide the off-leash alternative.",
+    "sections": [
+      {
+        "heading": "Report the animal, then check the pound",
+        "text": "Fargo’s Animals page explains that a community service officer can respond to a stray-animal report and take a captured pet to the city pound. Use the police contact listed there, with the last-seen location and a description. A social-media post may help neighbors notice a pet, but it does not replace notifying the local service that may receive it.",
+        "sources": [
+          "https://www.fargond.gov/live/pets-stray-animals/animals"
+        ]
+      },
+      {
+        "heading": "Keep ordinary routes and dog parks distinct",
+        "text": "The city’s Pets & Stray Animals guidance calls for a leash of six feet or less away from your property and for carrying cleanup supplies. It points to Fargo dog parks for off-leash exercise. Plan the walk around that distinction rather than assuming a quiet trail or open grassy area has the same rules as a designated dog park.",
+        "sources": [
+          "https://fargond.gov/live/pets-stray-animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where do pets picked up by Fargo officers go?",
+        "answer": "The city says animals captured by its community service officers are taken to the Fargo City Animal Pound. Contact Fargo Police about a stray report or a possible impound.",
+        "sources": [
+          "https://www.fargond.gov/live/pets-stray-animals/animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.fargond.gov/live/pets-stray-animals/animals",
+        "label": "Fargo — Report the animal, then check the pound"
+      },
+      {
+        "url": "https://fargond.gov/live/pets-stray-animals",
+        "label": "Fargo — Keep ordinary routes and dog parks distinct"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bismarck": {
+    "intro": "For a missing animal in Bismarck, start with the Police Department’s impounded-animal listing and Animal Control contact. The city’s animal wardens are community service officers within the police department. They handle city animal-ordinance questions, while the impound page gives owners a direct way to check animals already in police custody.",
+    "sections": [
+      {
+        "heading": "Search the police impound channel",
+        "text": "Bismarck publishes a separate Impounded Animals page for found animals and possible adoptions. Check that listing when a pet disappears and contact the police department for more information about an animal that might match. Use photographs and identifying details when asking staff to compare records; a listing alone cannot confirm ownership or arrange release.",
+        "sources": [
+          "https://www.bismarcknd.gov/382/Impounded-Animals"
+        ]
+      },
+      {
+        "heading": "Use Animal Control for city-specific questions",
+        "text": "The city’s Animal Control page identifies wardens within the Police Department and links to ordinances covering licensing, nuisance noise, pet numbers, cruelty and impoundment. Those are local administrative and enforcement questions. Start there when moving to Bismarck or trying to resolve a recurring animal problem instead of relying on a neighboring community’s requirements.",
+        "sources": [
+          "https://www.bismarcknd.gov/381/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Bismarck’s impound information the same as a rescue adoption directory?",
+        "answer": "The city listing concerns animals found and impounded by the Police Department. It is a targeted place to check a missing pet; contact the department about identification and release rather than assuming a general rescue listing covers those animals.",
+        "sources": [
+          "https://www.bismarcknd.gov/382/Impounded-Animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bismarcknd.gov/382/Impounded-Animals",
+        "label": "Bismarck — Search the police impound channel"
+      },
+      {
+        "url": "https://www.bismarcknd.gov/381/Animal-Control",
+        "label": "Bismarck — Use Animal Control for city-specific questions"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Grand Forks": {
+    "intro": "Grand Forks has two distinct pet-service desks: Finance and Administrative Services handles dog and cat licensing, while Police handles animal-control concerns. Even indoor dogs and cats need a city license. Owners can apply online and upload vaccination documentation rather than arriving at the police desk expecting it to issue a license.",
+    "sections": [
+      {
+        "heading": "Prepare the licensing documents",
+        "text": "The city’s Pets in Grand Forks page directs license applications to Finance and Administrative Services at City Hall and offers online submission. Have current rabies verification available; owners claiming altered status also need the spay or neuter certificate. This is a city registration process, separate from registering a microchip with a private database.",
+        "sources": [
+          "https://www.grandforksgov.com/government/city-departments/finance-and-administrative-services/animals-in-grand-forks/pets-in-grand-forks"
+        ]
+      },
+      {
+        "heading": "Route a found dog through the local reunion system",
+        "text": "Circle of Friends asks people who find a dog in Grand Forks to contact the non-emergency police line for collection. Owners searching for a missing dog can check with the shelter directly. Pair that shelter inquiry with the police channel rather than assuming that a city license application or a neighborhood post also files an animal-control report.",
+        "sources": [
+          "https://www.cofpets.com/lost-found-a-dog/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an indoor cat need a Grand Forks license?",
+        "answer": "Yes. The city explicitly includes dogs and cats that remain indoors. Its Finance and Administrative Services department handles the license process.",
+        "sources": [
+          "https://www.grandforksgov.com/government/city-departments/finance-and-administrative-services/animals-in-grand-forks/pets-in-grand-forks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.grandforksgov.com/government/city-departments/finance-and-administrative-services/animals-in-grand-forks/pets-in-grand-forks",
+        "label": "Grand Forks — Prepare the licensing documents"
+      },
+      {
+        "url": "https://www.cofpets.com/lost-found-a-dog/",
+        "label": "Grand Forks — Route a found dog through the local reunion system"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

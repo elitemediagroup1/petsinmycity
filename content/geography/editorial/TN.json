@@ -1,0 +1,694 @@
+{
+  "Nashville": {
+    "intro": "Metro Animal Care & Control handles animal-service complaints across Nashville and Davidson County, with specific forms for vicious-dog concerns and bite reports. Describe the animal, location and incident through the service-request route rather than the website’s general feedback box. That distinction helps a request reach the operational team rather than the staff maintaining a web page.",
+    "sections": [
+      {
+        "heading": "Choose the incident form",
+        "text": "MACC’s complaint page links separate vicious-dog and animal-bite forms alongside its service-request contact. Use the route matching the incident and include observations that help officers assess the concern, rather than treating an adoption or website message as an enforcement report.",
+        "sources": [
+          "https://www.nashville.gov/departments/health/animal-care-and-control/animal-control-complaints"
+        ]
+      },
+      {
+        "heading": "Keep page feedback separate from assistance",
+        "text": "The page explicitly says its feedback form concerns website content and operation, not customer service. It directs general Metro assistance through hubNashville or 311, while animal-service requests have their own MACC contact. Select the relevant channel before submitting details.",
+        "sources": [
+          "https://www.nashville.gov/departments/health/animal-care-and-control/animal-control-complaints"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can the Nashville.gov page feedback form request animal-control response?",
+        "answer": "No. The page says that form is not for customer service. Use MACC’s service-request contact or the relevant incident form.",
+        "sources": [
+          "https://www.nashville.gov/departments/health/animal-care-and-control/animal-control-complaints"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nashville.gov/departments/health/animal-care-and-control/animal-control-complaints",
+        "label": "Nashville: Animal Control Complaints"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Memphis": {
+    "intro": "Memphis Animal Services requests are dispatched through the Memphis Police system. Report the animal’s location and the concern to the published nonemergency dispatch route, including the owner’s address if known. The agency separates loose dogs, healthy roaming cats, barking complaints and wildlife, so describe what is actually happening rather than assuming every animal sighting requires shelter pickup.",
+    "sections": [
+      {
+        "heading": "Give dispatch the location and owner details",
+        "text": "MAS asks callers to identify where the animal is and explain the concern. When a loose owned dog’s home is known, tell dispatch: officers may try to return it and work with the owner on containment instead of taking it directly to the shelter.",
+        "sources": [
+          "https://memphisanimalservices.com/request-animal-services-officer/"
+        ]
+      },
+      {
+        "heading": "Use the appropriate complaint category",
+        "text": "MAS says barking complaints are handled by Police through the same dispatch number, while its officers do not respond to healthy loose-cat complaints. Routine wildlife concerns go to TWRA or private wildlife management, with the agency describing only limited sick or injured wildlife authority.",
+        "sources": [
+          "https://memphisanimalservices.com/request-animal-services-officer/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Memphis Animal Services handle barking complaints itself?",
+        "answer": "No. MAS directs barking complaints to Police through the published nonemergency dispatch route.",
+        "sources": [
+          "https://memphisanimalservices.com/request-animal-services-officer/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://memphisanimalservices.com/request-animal-services-officer/",
+        "label": "Memphis Animal Services: Request an Officer"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Knoxville": {
+    "intro": "Knoxville’s Young-Williams Pet Resource Center now serves assistance and owner-surrender clients from Animal Village on Kingston Pike. That destination matters when a household seeks food or help keeping a pet, rather than searching for an impounded stray. Check the relevant Young-Williams service before traveling, and complete the required program or surrender forms first.",
+    "sections": [
+      {
+        "heading": "Use the assistance location",
+        "text": "Young-Williams identifies Animal Village at 6400 Kingston Pike in Bearden as the Pet Resource Center and food pantry location. Its pantry asks applicants to complete the assistance form before visiting. Confirm arrangements for the requested support rather than assuming every center has the same counter service.",
+        "sources": [
+          "https://www.young-williams.org/pet-resource-center/"
+        ]
+      },
+      {
+        "heading": "Complete both surrender documents",
+        "text": "The operator asks owners to submit a dog or cat profile and a surrender application. Staff then discuss assistance and appointment availability; owned-pet intake is appointment based and depends on space. Explain what would help keep the pet at home in those forms.",
+        "sources": [
+          "https://www.young-williams.org/pet-resource-center/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is the Pet Food Pantry still at whichever Young-Williams shelter I usually visit?",
+        "answer": "Young-Williams specifically moved the pantry and Pet Resource Center to Animal Village on Kingston Pike. Check that service’s current directions before visiting.",
+        "sources": [
+          "https://www.young-williams.org/pet-resource-center/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.young-williams.org/pet-resource-center/",
+        "label": "Young-Williams: Pet Resource Center Location and Intake"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Chattanooga": {
+    "intro": "Chattanooga’s animal-protection provider is McKamey Animal Center, which also serves Red Bank and Lakesite. Other Hamilton County communities may use a different agency. Start with the location of the animal concern before choosing a shelter, and use McKamey’s city-license guidance for a Chattanooga pet rather than assuming a countywide dog-registration route is identical.",
+    "sections": [
+      {
+        "heading": "Establish the service boundary",
+        "text": "McKamey’s FAQ names Chattanooga, Red Bank and Lakesite as its intake jurisdictions and identifies Humane Educational Society for the wider county area. Give the street and municipality when reporting a stray so staff can establish the correct response.",
+        "sources": [
+          "https://mckameyanimalcenter.org/faqs/"
+        ]
+      },
+      {
+        "heading": "Handle city licensing through McKamey",
+        "text": "McKamey’s Animal Protection Services page describes current rabies vaccination and a city license for pets living in its listed cities. The operator also provides a cruelty-reporting route. Keep a license inquiry separate from an immediate animal-welfare report.",
+        "sources": [
+          "https://mckameyanimalcenter.org/animal-protection-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the same agency automatically cover all Hamilton County communities?",
+        "answer": "No. McKamey explicitly identifies its municipal service area and distinguishes Humane Educational Society’s county-area role. Confirm the actual jurisdiction.",
+        "sources": [
+          "https://mckameyanimalcenter.org/faqs/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mckameyanimalcenter.org/faqs/",
+        "label": "McKamey Animal Center: FAQs"
+      },
+      {
+        "url": "https://mckameyanimalcenter.org/animal-protection-services/",
+        "label": "McKamey: Animal Protection Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Clarksville": {
+    "intro": "Clarksville-area pet owners requesting surrender through Montgomery County Animal Care & Control need an appointment, proof of ownership and the animal’s medical history. Intake depends on space, so start the discussion before arranging transport. The county also asks for a behavior assessment and familiar belongings, which help staff understand the pet beyond a basic species-and-age description.",
+    "sections": [
+      {
+        "heading": "Prepare records that establish ownership",
+        "text": "The county requests veterinary paperwork, ownership evidence and other relevant history for a surrender. Dogs need a suitable collar and leash; cats should arrive in carriers. Ask staff which records establish ownership in your circumstances before the appointment.",
+        "sources": [
+          "https://montgomerytn.gov/animal-control/surrendering-your-pet"
+        ]
+      },
+      {
+        "heading": "Complete the behavior assessment",
+        "text": "Montgomery County encourages its online behavior assessment before arrival and asks owners to bring familiar toys or bedding. Be clear about health and behavior concerns when requesting intake. Published appointment delays vary with shelter population, so confirm availability directly rather than relying on a fixed wait.",
+        "sources": [
+          "https://montgomerytn.gov/animal-control/surrendering-your-pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring an owned pet without first arranging county intake?",
+        "answer": "The county describes owner surrenders as appointment only and subject to space. Contact staff and confirm the arrangement first.",
+        "sources": [
+          "https://montgomerytn.gov/animal-control/surrendering-your-pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://montgomerytn.gov/animal-control/surrendering-your-pet",
+        "label": "Montgomery County: Surrendering Your Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Murfreesboro": {
+    "intro": "Rutherford County PAWS in Murfreesboro publishes separate front-desk service times and a Pet Help Desk contact. Plan enough time for adoption or reclaim paperwork rather than arriving just before closing. If you need help with an owned pet, describe that need through the assistance route instead of assuming the adoption counter alone can arrange every type of service.",
+    "sections": [
+      {
+        "heading": "Allow time for the front-desk transaction",
+        "text": "PAWS asks visitors to arrive at least thirty minutes before closing for adoption, reclaim and other front-desk services. Its schedule also includes a midday staff and animal rest period. Check the current service window before setting out.",
+        "sources": [
+          "https://rutherfordcountytn.gov/paws/index.asp"
+        ]
+      },
+      {
+        "heading": "Leave a useful message",
+        "text": "The county notes that PAWS receives many calls and asks callers to leave a name, number and brief explanation when prompted. It separately lists the Pet Help Desk and directs emergencies to local law enforcement. State whether the request concerns assistance, a missing pet or another service.",
+        "sources": [
+          "https://rutherfordcountytn.gov/paws/index.asp"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I assume an adoption can be completed at the last minute?",
+        "answer": "PAWS asks visitors to arrive at least thirty minutes before closing so staff have time to complete adoption, reclaim or other front-desk work.",
+        "sources": [
+          "https://rutherfordcountytn.gov/paws/index.asp"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://rutherfordcountytn.gov/paws/index.asp",
+        "label": "Rutherford County: PAWS Animal Services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Franklin": {
+    "intro": "Williamson County Animal Center in Franklin requires surrender appointments and generally accepts pets from county residents, with an exception for animals originally adopted there. Before transferring a pet, ask about its support programs, including behavior help and crisis fostering. Temporary housing and permanent surrender are different arrangements, so explain what the household actually needs.",
+    "sections": [
+      {
+        "heading": "Check the residence or return exception",
+        "text": "WCAC says it accepts its own adopted animals back regardless of the adopter’s current residence. Other owned-pet intake is limited to Williamson County residents and requires an appointment. For several adult animals, submit a separate form for each; a mother with kittens follows its specific form instructions.",
+        "sources": [
+          "https://www.adoptwcac.org/249/Surrender-a-Pet"
+        ]
+      },
+      {
+        "heading": "Ask about help that preserves ownership",
+        "text": "The center describes a training opportunity for behavior-related surrender concerns and crisis sheltering foster care for qualifying residents seeking or receiving help with domestic violence, mental health or substance use issues. Discuss the specific program rather than assuming permanent surrender is required.",
+        "sources": [
+          "https://www.adoptwcac.org/249/Surrender-a-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "If I moved away after adopting from WCAC, can I discuss returning that pet?",
+        "answer": "Yes. WCAC states that its own adopted pets may be returned regardless of the owner’s current residence. Arrange the return with intake staff.",
+        "sources": [
+          "https://www.adoptwcac.org/249/Surrender-a-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.adoptwcac.org/249/Surrender-a-Pet",
+        "label": "Williamson County Animal Center: Surrender a Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Johnson City": {
+    "intro": "Washington County-Johnson City Animal Shelter asks the actual owner to authorize surrender and requires proof of Johnson City or Washington County residence. Arrange an appointment before bringing an owned animal. A friend transporting someone else’s pet cannot simply substitute their own signature for the owner’s transfer of custody, so settle that authorization with staff first.",
+    "sections": [
+      {
+        "heading": "Bring the local eligibility documents",
+        "text": "The shelter requests photo identification, residency proof and relevant pet records, including medical or rabies documentation. Owners also complete a short account of the animal’s habits and behavior. Gather that information before the appointment so the animal’s history accompanies it.",
+        "sources": [
+          "https://wcjcanimalshelter.org/about-us/what-we-do/"
+        ]
+      },
+      {
+        "heading": "Confirm who must sign",
+        "text": "The shelter requires the actual owner to relinquish the pet. If another person brings the animal, its guidance still requires the owner’s signed transfer. Talk with intake staff about the necessary arrangement rather than assuming transport alone authorizes surrender.",
+        "sources": [
+          "https://wcjcanimalshelter.org/about-us/what-we-do/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I surrender a relative’s owned pet using only my own identification?",
+        "answer": "The shelter requires the animal’s actual owner to sign it over. Contact staff about authorization before transporting someone else’s pet.",
+        "sources": [
+          "https://wcjcanimalshelter.org/about-us/what-we-do/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://wcjcanimalshelter.org/about-us/what-we-do/",
+        "label": "Washington County-Johnson City Animal Shelter: Surrender Documentation"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Jackson": {
+    "intro": "Jackson Animal Care Center combines city animal-control work with practical help for pet owners, including short-term food assistance and retention supplies. If a household is struggling with winter shelter or basic equipment, describe that need before requesting surrender. The center’s city-limit lost-pet role and appointment-based owner intake remain separate from those assistance programs.",
+    "sections": [
+      {
+        "heading": "Ask about the specific retention need",
+        "text": "JACC describes winter bedding help for qualifying owners, a short-term Pet Food Bank and supplies such as shelters, collars and leashes. Ask staff about availability and eligibility for the item needed instead of assuming a general shelter visit guarantees supplies.",
+        "sources": [
+          "https://jacksonanimalcare.com/services/"
+        ]
+      },
+      {
+        "heading": "Use the correct animal-service route",
+        "text": "JACC identifies lost and found care for animals within Jackson city limits and requires appointments for owned-pet surrender. Its service page directs animal emergencies outside regular officer coverage through Jackson Police. Give the location and explain whether help is for an owned pet or a found animal.",
+        "sources": [
+          "https://jacksonanimalcare.com/services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Must a Jackson owner surrender a pet to ask about food assistance?",
+        "answer": "No. JACC describes its food bank and retention supplies as programs intended to help keep animals with their owners. Contact staff about the particular need.",
+        "sources": [
+          "https://jacksonanimalcare.com/services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://jacksonanimalcare.com/services/",
+        "label": "Jackson Animal Care Center: Services and Community Assistance"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hendersonville": {
+    "intro": "At Humane Society of Sumner County in Hendersonville, meeting a particular dog calls for advance scheduling, while cat visits follow a different arrangement. The society’s FAQ describes applications after meeting an animal and review when several people apply. Start with that organization’s instructions rather than assuming any animal shelter listing guarantees a walk-in dog introduction.",
+    "sections": [
+      {
+        "heading": "Arrange the dog meeting",
+        "text": "HSSC asks people interested in a specific dog to call for a thirty-minute appointment. Its site says appointments take priority over walk-ins, while no appointment is needed to view and meet cats during public visiting operations. Confirm current arrangements before traveling.",
+        "sources": [
+          "https://www.sumnerhumane.org/faq"
+        ]
+      },
+      {
+        "heading": "Understand the application review",
+        "text": "After meeting an animal, a prospective adopter may complete an application without an obligation to adopt. When multiple applications are received, the director reviews them and selects the placement; the society says unsuccessful applicants may not receive an individual notice.",
+        "sources": [
+          "https://www.sumnerhumane.org/faq"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will every HSSC applicant be notified if another household is selected?",
+        "answer": "The society says it cannot notify all applicants who are not chosen when it receives multiple applications. Follow up directly if you need to clarify your application’s status.",
+        "sources": [
+          "https://www.sumnerhumane.org/faq"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sumnerhumane.org/faq",
+        "label": "Humane Society of Sumner County: Adoption FAQ"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Smyrna": {
+    "intro": "Bark Springs Park gives Smyrna dogs an enclosed outing within Sharp Springs Park, with separate areas for small and large dogs. Use the Espey Drive access identified by the town and county tourism office. Plan water for a winter visit: the local visitor bureau specifically notes that the dog fountains are shut off during winter months.",
+    "sections": [
+      {
+        "heading": "Use the dog enclosure within Sharp Springs",
+        "text": "The town’s facility directory identifies Bark Springs Park on Espey Drive. Rutherford County’s visitor bureau describes it as an enclosed dog area within Sharp Springs Park, so head for that designated space rather than assuming the entire surrounding park permits loose dogs.",
+        "sources": [
+          "https://files.townofsmyrna.org/departments/parks_recreation/parks_facilities/index.php",
+          "https://visitrutherfordtn.com/vendor/bark-springs-park640/"
+        ]
+      },
+      {
+        "heading": "Prepare for seasonal amenities",
+        "text": "The visitor bureau lists separate small- and large-dog areas and dog drinking fountains, with winter fountain closure noted. Bring water when the fountains are winterized and review posted park rules on arrival before choosing the appropriate enclosure.",
+        "sources": [
+          "https://visitrutherfordtn.com/vendor/bark-springs-park640/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I rely on Bark Springs’ dog fountains during winter?",
+        "answer": "The Rutherford County visitor bureau says the fountains are closed in winter. Bring water for the dog and check current conditions.",
+        "sources": [
+          "https://visitrutherfordtn.com/vendor/bark-springs-park640/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://files.townofsmyrna.org/departments/parks_recreation/parks_facilities/index.php",
+        "label": "Town of Smyrna: Parks and Facilities Directory"
+      },
+      {
+        "url": "https://visitrutherfordtn.com/vendor/bark-springs-park640/",
+        "label": "Rutherford County Convention & Visitors Bureau: Bark Springs Park"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Spring Hill": {
+    "intro": "Spring Hill spans Maury and Williamson counties, making the county of an animal concern important when choosing service. The city’s service plans describe relying on county animal control rather than a standalone municipal program. Give the exact address before requesting help, then use the corresponding county’s intake or response instructions instead of assuming every Spring Hill pet goes to Franklin.",
+    "sections": [
+      {
+        "heading": "Identify the county of the incident",
+        "text": "Spring Hill’s published service plans identify Maury and Williamson counties for animal-control provision. Establish the actual location, especially near a boundary or annexed area, before deciding which county office should respond or hold a collected animal.",
+        "sources": [
+          "https://www.springhilltn.org/DocumentCenter/View/15069/Resolution-12-41-Plan-of-Services-Twin-Lakes-Drive-and-Right-of-Way"
+        ]
+      },
+      {
+        "heading": "Separate county response from shelter intake",
+        "text": "Maury County’s Animal Control page identifies its Columbia service center, while Williamson County publishes its own officer service information. Ask the appropriate county about the specific concern and destination; a routine field-service contact does not by itself schedule an owned-pet admission.",
+        "sources": [
+          "https://maurycountyanimalservices.com/35/Animal-Control",
+          "https://www.adoptwcac.org/270/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Spring Hill mailing address identify one animal-control county?",
+        "answer": "No. Spring Hill’s service documents identify both Maury and Williamson county roles. Give the exact location so the proper jurisdiction can be confirmed.",
+        "sources": [
+          "https://www.springhilltn.org/DocumentCenter/View/15069/Resolution-12-41-Plan-of-Services-Twin-Lakes-Drive-and-Right-of-Way"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.springhilltn.org/DocumentCenter/View/15069/Resolution-12-41-Plan-of-Services-Twin-Lakes-Drive-and-Right-of-Way",
+        "label": "Spring Hill: Published Plan of Services"
+      },
+      {
+        "url": "https://maurycountyanimalservices.com/35/Animal-Control",
+        "label": "Maury County: Animal Control"
+      },
+      {
+        "url": "https://www.adoptwcac.org/270/Animal-Control",
+        "label": "Williamson County Animal Center: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kingsport": {
+    "intro": "Petworks Animal Services is the animal-services provider for Kingsport city residents. Its found-animal guidance asks people to check identification and call for next steps when no owner can be located. For an injured found pet after the shelter closes, its answering service takes the message and alerts staff, rather than relying on an ordinary email being noticed immediately.",
+    "sections": [
+      {
+        "heading": "Report the found animal to Petworks",
+        "text": "Petworks describes checking a tag, QR code or microchip for owner details, then contacting the shelter if identification does not lead home. Staff may discuss temporary finder care or fostering while searching for the owner. Confirm that arrangement rather than assuming keeping the pet immediately transfers ownership.",
+        "sources": [
+          "https://www.petworkstn.com/surrender"
+        ]
+      },
+      {
+        "heading": "Call about an injured found pet",
+        "text": "The operator asks finders of injured cats or dogs to call the shelter. Outside opening times, its answering service takes the message and notifies the team. Describe the animal’s condition and location so the concern can be routed appropriately.",
+        "sources": [
+          "https://www.petworkstn.com/surrender"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Petworks’ phone route take an injured-animal report after closing?",
+        "answer": "Its published guidance says the answering service will take a message and notify staff when a finder calls about an injured pet outside opening hours.",
+        "sources": [
+          "https://www.petworkstn.com/surrender"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.petworkstn.com/surrender",
+        "label": "Petworks Kingsport: Found and Surrendered Animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bartlett": {
+    "intro": "Bartlett has its own municipal animal shelter and lost-pet network, including participating veterinary clinics. A missing pet should be reported locally and checked through those resources rather than assuming a Memphis shelter search covers Bartlett. The city emphasizes readable identification and microchips, but owners should still actively check for their animal and ask about current reclaim arrangements.",
+    "sections": [
+      {
+        "heading": "Use Bartlett’s local reunion contacts",
+        "text": "The city’s Lost & Found page lists the municipal shelter’s social channel, regional reporting resources and veterinary clinics that assist its reunion work. Contact relevant local clinics if an initial shelter search is unsuccessful, especially when a finder may have taken the animal to a nearby practice.",
+        "sources": [
+          "https://www.cityofbartlett.org/200/Lost-Found-Pets"
+        ]
+      },
+      {
+        "heading": "Confirm reclaim requirements with the city",
+        "text": "Bartlett says animals picked up by its Animal Control service are subject to pickup and boarding charges payable to its shelter. Ask staff about the individual animal and current documentation before arriving rather than treating an adoption fee or another city’s policy as the reclaim process.",
+        "sources": [
+          "https://www.cityofbartlett.org/200/Lost-Found-Pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Bartlett suggest checking anywhere beyond the shelter?",
+        "answer": "Yes. Its lost-pet guidance names participating veterinary clinics and encourages contacting other animal clinics or related agencies if the search is unsuccessful.",
+        "sources": [
+          "https://www.cityofbartlett.org/200/Lost-Found-Pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofbartlett.org/200/Lost-Found-Pets",
+        "label": "Bartlett: Lost & Found Pets"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gallatin": {
+    "intro": "Gallatin’s lost-pet guidance identifies Sumner County Animal Control on Union School Road as the receiving facility when a found animal cannot be returned directly home. The city urges owners to check in person because staff descriptions can differ from an owner’s breed label. Keep searching actively even when the animal has a collar or microchip.",
+    "sections": [
+      {
+        "heading": "Do not search by breed name alone",
+        "text": "Gallatin warns that shelter staff may describe a pet’s breed or mix differently and recommends repeated in-person checks. Compare photographs and distinguishing features, and contact the receiving facility rather than assuming no match exists because the wording differs.",
+        "sources": [
+          "https://www.gallatintn.gov/366/Find-My-Pet"
+        ]
+      },
+      {
+        "heading": "Understand the after-hours limitation",
+        "text": "The city’s page says after-hours animal-control calls are limited to immediate public danger and injured stray or wild animals needing immediate care. Nonurgent calls wait for regular coverage. Explain the nature of the concern instead of treating emergency coverage as continuous routine shelter access.",
+        "sources": [
+          "https://www.gallatintn.gov/366/Find-My-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I depend on a tag or chip to produce an automatic reunion call?",
+        "answer": "Gallatin cautions against relying solely on a call: tags can be lost and chip records may not be usable. Continue checking the receiving shelter yourself.",
+        "sources": [
+          "https://www.gallatintn.gov/366/Find-My-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gallatintn.gov/366/Find-My-Pet",
+        "label": "Gallatin: Find My Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lebanon": {
+    "intro": "Lebanon Police maintains a city Animal Control function, while Wilson County has a separate animal-control service with a Lebanon address. Start a city animal concern through the municipal route and give the actual location. A shared place name does not establish which agency collected an animal or which facility should handle a reclaim inquiry.",
+    "sections": [
+      {
+        "heading": "Report city concerns through Lebanon Police",
+        "text": "The department’s Animal Control page identifies officers responding to strays, cruelty and public-safety concerns and provides city supervisory contacts. Explain where the incident occurred and what happened so the municipal team can establish the appropriate follow-up.",
+        "sources": [
+          "https://www.lebanonpd.org/177/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Confirm the actual receiving agency",
+        "text": "Wilson County separately publishes its own lost-dog, adoption and reclaim information. If an animal was collected, find out which agency made the pickup before following a county reclaim procedure simply because the facility’s mailing address also says Lebanon.",
+        "sources": [
+          "https://wilsoncountytn.gov/212/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Lebanon Police Animal Control and Wilson County Animal Control one published service?",
+        "answer": "They maintain separate official service pages and contacts. Use the incident location and pickup agency to establish the correct route.",
+        "sources": [
+          "https://www.lebanonpd.org/177/Animal-Control",
+          "https://wilsoncountytn.gov/212/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lebanonpd.org/177/Animal-Control",
+        "label": "Lebanon Police: Animal Control"
+      },
+      {
+        "url": "https://wilsoncountytn.gov/212/Animal-Control",
+        "label": "Wilson County: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Collierville": {
+    "intro": "Collierville asks people who find a stray to contact Animal Services so authorized town personnel can collect it and verify its origin. A finder may later be able to foster or adopt, but must coordinate that through the department first. Shelter adoptions are also by appointment, so a found-animal call and an adoption meeting need separate arrangements.",
+    "sections": [
+      {
+        "heading": "Let the town coordinate collection",
+        "text": "The shelter FAQ says Collierville Animal Control and Police are responsible for stray pickup to verify origin and maintain public safety. Report the location and animal description to Animal Services rather than privately assuming ownership or transporting an unfamiliar animal without guidance.",
+        "sources": [
+          "https://www.colliervilletn.gov/government/animal-services/shelter-information"
+        ]
+      },
+      {
+        "heading": "Ask about the later foster or adoption route",
+        "text": "Collierville says a found pet must first be processed as lost, though the finder may be able to foster and eventually adopt through the department. Its FAQ identifies appointment-based adoptions. Confirm each step rather than treating possession of the animal as adoption approval.",
+        "sources": [
+          "https://www.colliervilletn.gov/government/animal-services/shelter-information"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I simply keep a found Collierville pet as my own?",
+        "answer": "The town says to contact Animal Services first and process the animal as lost. Any possible foster or later adoption must be coordinated with the department.",
+        "sources": [
+          "https://www.colliervilletn.gov/government/animal-services/shelter-information"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.colliervilletn.gov/government/animal-services/shelter-information",
+        "label": "Collierville: Shelter Information & FAQs"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cleveland": {
+    "intro": "Cleveland Animal Control serves residents within the City of Cleveland, rather than all surrounding Bradley County addresses. Its Police Department guidance describes several responses to animal complaints, from discussion and written notices to citation or impoundment. Provide the exact location and circumstances so staff can determine jurisdiction and an appropriate response instead of assuming every complaint means immediate removal.",
+    "sections": [
+      {
+        "heading": "Confirm the city-limit service area",
+        "text": "The city explicitly limits its Animal Control service to Cleveland residents. A Cleveland mailing address outside municipal limits may need a different route, so establish the property location before planning a shelter transaction or requesting pickup.",
+        "sources": [
+          "https://www.clevelandtn.gov/142/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Understand the complaint and listing routes",
+        "text": "Cleveland describes informal owner discussions, door notices, citations and impoundment among officer options. For information about animals currently at the facility, its official page directs visitors to the Cleveland TN Animal Control Division Facebook page. Use that city-linked listing source rather than an unrelated rescue gallery.",
+        "sources": [
+          "https://www.clevelandtn.gov/142/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Cleveland Animal Control describe every complaint as an automatic seizure?",
+        "answer": "No. Its guidance lists several officer responses, including discussion and written notices as well as citations and impoundment, depending on the situation.",
+        "sources": [
+          "https://www.clevelandtn.gov/142/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.clevelandtn.gov/142/Animal-Control",
+        "label": "Cleveland Police: Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Columbia": {
+    "intro": "Columbia directs animal services to Maury County rather than operating a separate city program. The county’s center combines adoption, intake and field services, but owned-pet admission generally requires an appointment and county eligibility. Begin with the county surrender form when permanent transfer is needed, and clearly explain any immediate health or safety risk to staff.",
+    "sections": [
+      {
+        "heading": "Use Maury County’s service center",
+        "text": "Columbia’s official page directs residents to Maury County Animal Services and identifies the Mapleash Avenue center. Its description includes a veterinary clinic for shelter animals, which should not be interpreted as an unrestricted public veterinary appointment service.",
+        "sources": [
+          "https://www.columbiatn.gov/735/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Request the intake arrangement",
+        "text": "Maury County asks people needing surrender to complete its form so staff can call to schedule. Its page generally requires an appointment and county residence while describing exceptions for health or public-safety risks. Explain urgency directly and await the agreed destination and timing.",
+        "sources": [
+          "https://maurycountyanimalservices.com/171/Surrender-A-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Columbia operate a separate city animal-services department?",
+        "answer": "The city’s own page says it does not provide animal services and directs residents to Maury County Government.",
+        "sources": [
+          "https://www.columbiatn.gov/735/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.columbiatn.gov/735/Animal-Services",
+        "label": "Columbia: Animal Services Referral"
+      },
+      {
+        "url": "https://maurycountyanimalservices.com/171/Surrender-A-Pet",
+        "label": "Maury County: Surrender a Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

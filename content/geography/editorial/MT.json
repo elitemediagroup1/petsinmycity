@@ -1,0 +1,211 @@
+{
+  "Billings": {
+    "intro": "Billings owners should check the current city sheltering instructions before taking in a stray: Yellowstone Valley Animal Shelter announced in November 2026 that it would stop accepting lost and stray animals from inside Billings city limits. Older descriptions of its city contract are no longer a reliable intake instruction.",
+    "sections": [
+      {
+        "heading": "A recent change affects stray intake",
+        "text": "YVAS’s November 5 notice directs Billings residents seeking stray or lost-animal assistance to the City of Billings. A November 20 statement also says the organization declined a proposed temporary city arrangement. Contact city Animal Control for the current receiving location rather than driving to YVAS on the strength of an older directory entry.",
+        "sources": [
+          "https://yvas.org/announcing-a-difficult-sheltering-decision/",
+          "https://yvas.org/statement-to-our-community/",
+          "https://www.billingsmt.gov/1786/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Keep the found location attached to the report",
+        "text": "The November notice distinguishes animals found inside Billings from YVAS’s continuing work with Laurel and Yellowstone County outside the city. Record the actual place where the animal was found, not just the finder’s home address. That information helps staff determine the applicable intake route during this service transition.",
+        "sources": [
+          "https://yvas.org/announcing-a-difficult-sheltering-decision/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Billings stray automatically go to YVAS?",
+        "answer": "No. Its November 2026 notice stopped that intake for animals from Billings city limits and directs residents to the city for current sheltering information. Check with Billings Animal Control first.",
+        "sources": [
+          "https://yvas.org/announcing-a-difficult-sheltering-decision/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://yvas.org/announcing-a-difficult-sheltering-decision/",
+        "label": "Billings — A recent change affects stray intake"
+      },
+      {
+        "url": "https://yvas.org/statement-to-our-community/",
+        "label": "Billings — A recent change affects stray intake"
+      },
+      {
+        "url": "https://www.billingsmt.gov/1786/Animal-Control",
+        "label": "Billings — A recent change affects stray intake"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Missoula": {
+    "intro": "Missoula walks require attention to the kind of public land you are using. The city’s parks guidance requires leashes on city streets, trails and parks; its conservation-land etiquette adds special care at busy trailheads and around wildlife. Start with the rules for the actual route rather than a general impression that Missoula is dog-friendly.",
+    "sections": [
+      {
+        "heading": "Read the rule for the specific outing",
+        "text": "Missoula’s Pets in Parks page asks owners to leash dogs and remove waste immediately. Conservation-land guidance discusses voice-and-sight control where that use is allowed, but it also stresses keeping dogs on a short leash at trailheads and parking areas. Check the designated area’s instructions before removing a leash; a broad recreation description is not permission everywhere.",
+        "sources": [
+          "https://www.missoula.gov/290/Pets-in-Parks",
+          "https://www.missoula.gov/302/Dog-Etiquette"
+        ]
+      },
+      {
+        "heading": "Give other trail users room",
+        "text": "The city’s etiquette advice tells owners to ask before a dog approaches another person or pet and to recall the dog immediately if contact is unwelcome. That is especially practical on narrow trails shared with bicycles or people walking leashed dogs. Plan for those encounters at the trailhead rather than waiting for a conflict farther along the route.",
+        "sources": [
+          "https://www.missoula.gov/302/Dog-Etiquette"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Missoula’s conservation-land etiquette notes override ordinary park leash rules?",
+        "answer": "No. Check the rules for the particular land and route. The city’s general parks page calls for leashes, and the conservation guidance does not make every city park an off-leash area.",
+        "sources": [
+          "https://www.missoula.gov/290/Pets-in-Parks",
+          "https://www.missoula.gov/302/Dog-Etiquette"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.missoula.gov/290/Pets-in-Parks",
+        "label": "Missoula — Read the rule for the specific outing"
+      },
+      {
+        "url": "https://www.missoula.gov/302/Dog-Etiquette",
+        "label": "Missoula — Read the rule for the specific outing"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Great Falls": {
+    "intro": "Great Falls gives dog owners a specific off-leash destination at the Pacific Steel and Recycling Trailside Dog Park beside River’s Edge Trail. For adoption, the city shelter uses an application followed by a scheduled meeting. Plan those as separate outings: a public dog park visit does not arrange a shelter meet-and-greet.",
+    "sections": [
+      {
+        "heading": "Pack water for the Trailside Dog Park",
+        "text": "The city park page identifies separate fenced areas for large and small dogs and notes that its drinking fountain is winterized during cold months. Bring your own water rather than depending on the fountain year-round. Keep the leash ready for arrival and departure, and review the posted rules before entering the appropriate fenced section.",
+        "sources": [
+          "https://greatfallsmt.gov/862/Dog-Park"
+        ]
+      },
+      {
+        "heading": "Arrange the adoption visit first",
+        "text": "Great Falls Animal Shelter describes an application review followed by a scheduled meet-and-greet. Begin with the application and let staff confirm the appointment and animal availability. Its adoption page explains the veterinary services included with adopted pets, with an age qualification for rabies vaccination; ask for the individual animal’s records rather than assuming every young pet has the same vaccination history.",
+        "sources": [
+          "https://greatfallsmt.gov/490/Adoptions"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I count on drinking water at the Great Falls dog park in winter?",
+        "answer": "No. The city says the fountain is winterized in cold months. Bring water for your dog when visiting the Trailside Dog Park.",
+        "sources": [
+          "https://greatfallsmt.gov/862/Dog-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://greatfallsmt.gov/862/Dog-Park",
+        "label": "Great Falls — Pack water for the Trailside Dog Park"
+      },
+      {
+        "url": "https://greatfallsmt.gov/490/Adoptions",
+        "label": "Great Falls — Arrange the adoption visit first"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bozeman": {
+    "intro": "Heart of the Valley is a useful Bozeman starting point for lost pets, adoption and support that may help a family keep a pet. Its published primary service area extends across several Gallatin and Madison Valley communities. Use the shelter’s actual program information rather than assuming each nearby town operates a separate adoption center.",
+    "sections": [
+      {
+        "heading": "Check the regional shelter’s service fit",
+        "text": "Heart of the Valley explicitly includes Bozeman in its primary service area alongside communities such as Belgrade, Three Forks and Big Sky. Its website separates lost-pet help, adoption and other programs. Tell staff whether you found an animal, are searching for one or need help with your own pet so they can direct you to the relevant process.",
+        "sources": [
+          "https://www.heartofthevalleyshelter.org/about-us/",
+          "https://www.heartofthevalleyshelter.org/"
+        ]
+      },
+      {
+        "heading": "Ask about support before a surrender decision",
+        "text": "The shelter lists training, behavior consultation, microchipping, tags, licensing and a Spay/Neuter Assistance Program among its community services. If a cost or behavior problem is making pet ownership difficult, ask which program fits and whether eligibility or an appointment applies. Program listings describe possible routes to help, not a promise that every service is immediately available.",
+        "sources": [
+          "https://www.heartofthevalleyshelter.org/about-us/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Heart of the Valley’s service area include Bozeman?",
+        "answer": "Yes. Bozeman is explicitly included in the shelter’s published primary service area. Contact it about the particular lost-pet, adoption or assistance service you need.",
+        "sources": [
+          "https://www.heartofthevalleyshelter.org/about-us/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.heartofthevalleyshelter.org/about-us/",
+        "label": "Bozeman — Check the regional shelter’s service fit"
+      },
+      {
+        "url": "https://www.heartofthevalleyshelter.org/",
+        "label": "Bozeman — Check the regional shelter’s service fit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Helena": {
+    "intro": "Inside Helena, the Police Department’s Animal Control and Urban Wildlife team handles city animal concerns. Lewis & Clark Humane Society provides a separate shelter and lost-pet reporting route. Distinguish a city enforcement request from a shelter inquiry, and identify whether the animal is inside Helena or elsewhere in Lewis and Clark County.",
+    "sections": [
+      {
+        "heading": "Use the city team for Helena incidents",
+        "text": "Helena’s official animal-control page describes city ordinance work, stray and leash patrols, welfare investigations and urban-wildlife response. It provides dispatch contact information for the team. The county also has animal-control information, so give the actual incident address and ask which agency is responsible if you are outside city limits.",
+        "sources": [
+          "https://www.helenamt.gov/Departments/Police-Department/Animal-ControlUrban-Wildlife",
+          "https://www.lccountymt.gov/Sheriff/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Add the shelter’s lost-pet channel",
+        "text": "Lewis & Clark Humane Society uses Petco Love Lost for lost-and-found reporting and lists its shelter at East Custer Avenue. Check its reporting instructions while contacting the appropriate field agency. If you are trying to rehome a pet you can safely keep temporarily, the organization also describes a Home To Home route rather than requiring every rehoming to begin with shelter admission.",
+        "sources": [
+          "https://lchsmontana.org/faqs/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Helena city animal complaint go straight to the county?",
+        "answer": "Helena publishes its own Police Department Animal Control and Urban Wildlife contact for city-limit concerns. Use the location of the incident to distinguish that service from county animal control.",
+        "sources": [
+          "https://www.helenamt.gov/Departments/Police-Department/Animal-ControlUrban-Wildlife"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.helenamt.gov/Departments/Police-Department/Animal-ControlUrban-Wildlife",
+        "label": "Helena — Use the city team for Helena incidents"
+      },
+      {
+        "url": "https://www.lccountymt.gov/Sheriff/Animal-Control",
+        "label": "Helena — Use the city team for Helena incidents"
+      },
+      {
+        "url": "https://lchsmontana.org/faqs/",
+        "label": "Helena — Add the shelter’s lost-pet channel"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

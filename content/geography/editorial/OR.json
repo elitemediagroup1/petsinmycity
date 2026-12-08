@@ -1,0 +1,478 @@
+{
+  "Portland": {
+    "intro": "Portland's animal-problem guidance directs ordinary domestic-animal complaints to Multnomah County Animal Services and wildlife issues to Oregon Fish and Wildlife. Check the incident address and jurisdiction when contacting an agency. For recreation, the city maintains a separate off-leash-area directory: permission to run loose belongs to the designated area, not automatically to an entire park.",
+    "sections": [
+      {
+        "heading": "Describe the animal and the situation when reporting",
+        "text": "The city's police directive distinguishes domestic-animal problems, wildlife matters and immediate public-safety hazards. It assigns ordinary domestic-animal enforcement to the county animal service and identifies Oregon Fish and Wildlife for wildlife. Use the appropriate agency and explain the actual location, condition and behavior. A report about recurring barking needs a different response from an animal currently creating a hazard in traffic.",
+        "sources": [
+          "https://www.portland.gov/policies/police-directives/field-operations-0600/063170-investigation-animal-problems"
+        ]
+      },
+      {
+        "heading": "Choose a listed off-leash area before leaving home",
+        "text": "Portland Parks publishes a directory of dog off-leash areas. Use its maps and site information to identify the permitted space and read the signs on arrival. Keep the leash available while traveling through other park areas. If your plan depends on an enclosure, a particular surface or a short accessible route, check the individual park details rather than assuming every listed dog area has the same layout.",
+        "sources": [
+          "https://www.portland.gov/parks/find-dog-off-leash-area"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Portland direct ordinary domestic-animal complaints?",
+        "answer": "The city police directive identifies Multnomah County Animal Services for domestic-animal complaints and Oregon Fish and Wildlife for wildlife situations. Confirm the incident address when reporting.",
+        "sources": [
+          "https://www.portland.gov/policies/police-directives/field-operations-0600/063170-investigation-animal-problems",
+          "https://www.portland.gov/parks/find-dog-off-leash-area"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.portland.gov/policies/police-directives/field-operations-0600/063170-investigation-animal-problems",
+        "label": "Describe the animal and the situation when reporting"
+      },
+      {
+        "url": "https://www.portland.gov/parks/find-dog-off-leash-area",
+        "label": "Choose a listed off-leash area before leaving home"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Salem": {
+    "intro": "Salem pet owners need to know which county serves their address. The city itself does not issue the dog licenses described on its pet page; it directs owners to Marion or Polk County. Around Minto-Brown Island Park, plan the route with the designated dog area in mind rather than treating the whole wildlife refuge as off leash.",
+    "sections": [
+      {
+        "heading": "Choose Marion or Polk County licensing",
+        "text": "Salem's Animals and Pets page links both county licensing services and explains that licenses are required at county level. Check your residence before applying, particularly after a move across the Willamette. The page also separates barking-dog reporting from wildlife resources, so use the contact for the task rather than assuming the license office handles every animal concern.",
+        "sources": [
+          "https://www.cityofsalem.net/community/household/animals-pets"
+        ]
+      },
+      {
+        "heading": "Find the designated area at Minto-Brown",
+        "text": "The city identifies a specific off-leash dog area inside Minto-Brown Island Park, alongside natural areas, trails and wildlife habitat. Choose that exercise area when planning off-leash play and follow the posted boundaries. A walk connecting the park to Riverfront or Wallace Marine Park is a broader trip than the designated dog area; check each part of the route rather than applying one enclosure's rules throughout.",
+        "sources": [
+          "https://www.cityofsalem.net/Home/Components/FacilityDirectory/FacilityDirectory/122/599"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I buy a Salem city dog license?",
+        "answer": "Salem says it does not require a separate city dog license and directs owners to the applicable Marion or Polk County licensing service.",
+        "sources": [
+          "https://www.cityofsalem.net/community/household/animals-pets",
+          "https://www.cityofsalem.net/Home/Components/FacilityDirectory/FacilityDirectory/122/599"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofsalem.net/community/household/animals-pets",
+        "label": "Choose Marion or Polk County licensing"
+      },
+      {
+        "url": "https://www.cityofsalem.net/Home/Components/FacilityDirectory/FacilityDirectory/122/599",
+        "label": "Find the designated area at Minto-Brown"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Eugene": {
+    "intro": "Eugene contracts with Greenhill Humane Society to operate the public animal shelter. The city's Animal Services team and the shelter have related but different roles, so identify whether you need a field report, a missing-pet search or an adoption visit. Eugene also publishes a licensing counter whose hours do not imply that a veterinarian is available there.",
+    "sections": [
+      {
+        "heading": "Use Greenhill for the public-shelter search",
+        "text": "Eugene's public-animal-shelter page identifies Greenhill Humane Society's Green Hill Road facility as the contracted shelter, shared with Springfield and Lane County. Contact the shelter for animals in its care and the city's animal-services route for a local field concern. When reporting a missing pet, provide the last-seen location and identifying details so a shelter search is tied to the right animal.",
+        "sources": [
+          "https://www.eugene-or.gov/2206/Public-Animal-Shelter"
+        ]
+      },
+      {
+        "heading": "Check what the licensing counter can do",
+        "text": "The city's spay-and-neuter clinic page describes counter services for Eugene and Lane County licensing and explicitly marks a counter period as having no veterinarian. A licensing visit is therefore not a way to obtain a medical exam. Use the current service schedule to arrange paperwork, and contact a full-service veterinarian when your pet needs medical attention.",
+        "sources": [
+          "https://www.eugene-or.gov/1041/Spay-and-Neuter-Clinic"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who operates Eugene’s public animal shelter?",
+        "answer": "Eugene identifies Greenhill Humane Society as its public-shelter contractor, along with Lane County and Springfield. Use the shelter’s current information for animals in its care.",
+        "sources": [
+          "https://www.eugene-or.gov/2206/Public-Animal-Shelter",
+          "https://www.eugene-or.gov/1041/Spay-and-Neuter-Clinic"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eugene-or.gov/2206/Public-Animal-Shelter",
+        "label": "Use Greenhill for the public-shelter search"
+      },
+      {
+        "url": "https://www.eugene-or.gov/1041/Spay-and-Neuter-Clinic",
+        "label": "Check what the licensing counter can do"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gresham": {
+    "intro": "Gresham is explicitly included in Multnomah County Animal Services' field-service area. That county route covers domestic-animal welfare and neighborhood animal concerns, while Main City Park offers a designated off-leash area for recreation. Keep the two tasks separate: an exercise enclosure is not an animal-intake location or a place to leave a found dog.",
+    "sections": [
+      {
+        "heading": "Use the county’s Gresham service coverage",
+        "text": "Multnomah County names Gresham in its investigations and field-services coverage, alongside other east-county communities. Its page lists rescue and protection work and explains how to contact staff for a non-emergency concern. Describe the address, animal and situation accurately. Barking complaints have their own reporting instructions, so check those rather than assuming every complaint can be completed with the same phone request.",
+        "sources": [
+          "https://www.multcopets.org/investigations-field-services"
+        ]
+      },
+      {
+        "heading": "Locate Main City Park’s dog area",
+        "text": "Gresham's Main City Park page lists an off-leash dog area among pathways, playgrounds, sports spaces and Johnson Creek. Use the designated space and follow the city's leash and cleanup requirements elsewhere. If you plan to continue along a path after dog-park play, reattach the leash before leaving the dog area and keep waste bags for the full outing.",
+        "sources": [
+          "https://www.greshamoregon.gov/services/parks-and-recreation/parks/main-city-park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Multnomah County Animal Services cover Gresham?",
+        "answer": "Yes. The county’s field-services page explicitly includes Gresham in its service area and supplies animal-welfare and neighborhood-reporting information.",
+        "sources": [
+          "https://www.multcopets.org/investigations-field-services",
+          "https://www.greshamoregon.gov/services/parks-and-recreation/parks/main-city-park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.multcopets.org/investigations-field-services",
+        "label": "Use the county’s Gresham service coverage"
+      },
+      {
+        "url": "https://www.greshamoregon.gov/services/parks-and-recreation/parks/main-city-park",
+        "label": "Locate Main City Park’s dog area"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hillsboro": {
+    "intro": "Washington County Animal Services is based at the Bonnie Hays shelter in Hillsboro. Its intake rules differ for dogs and cats: a stray dog does not need the same appointment arrangement as a cat. Call before transporting an animal so staff can check for an owner report and explain the correct process for that particular pet.",
+    "sections": [
+      {
+        "heading": "Call before bringing a stray to Bonnie Hays",
+        "text": "The county encourages a call before bringing a stray dog because staff may already have information that can reunite it with an owner. Its intake page says stray dogs do not require an appointment, while cat intake does. Give the found location and the animal's condition before setting out; you may be able to avoid a shelter trip or need a different arrangement.",
+        "sources": [
+          "https://www.washingtoncountyor.gov/animal-services/bringing-animal-shelter"
+        ]
+      },
+      {
+        "heading": "Ask about a healthy outdoor cat before removing it",
+        "text": "Washington County offers very limited intake for healthy adult outdoor cats and advises people to consider whether a cat has a nearby owner or caretaker. Sick, injured or endangered cats require a call to the shelter for guidance. Read the current policy rather than using the dog-intake process for every cat seen outdoors; those are distinct decisions with different effects on owner reunification.",
+        "sources": [
+          "https://www.washingtoncountyor.gov/animal-services/bringing-animal-shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I use the same drop-off process for a stray dog and a cat in Hillsboro?",
+        "answer": "Washington County’s intake page treats them differently: it lists no appointment for a stray dog but requires a scheduled cat intake. Call the shelter for the animal’s specific situation.",
+        "sources": [
+          "https://www.washingtoncountyor.gov/animal-services/bringing-animal-shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.washingtoncountyor.gov/animal-services/bringing-animal-shelter",
+        "label": "Call before bringing a stray to Bonnie Hays"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bend": {
+    "intro": "Bend dog owners license through Deschutes County, and the city stresses that a rabies tag is not the same thing as a dog license. For exercise, choose an approved off-leash area and check whether it is enclosed. Bend Park and Recreation District lists fenced, partly fenced and unfenced options, which require different planning for a dog still learning recall.",
+    "sections": [
+      {
+        "heading": "Keep the county license and vaccine records distinct",
+        "text": "Bend Police's community-resources page says dogs must have the Deschutes County license as well as the relevant vaccination record. It also directs owners with a missing pet to the Humane Society of Central Oregon. Use the city's current instructions for reclaim or found-animal help, and do not assume the rabies tag alone completes the licensing requirement.",
+        "sources": [
+          "https://bendoregon.gov/departments/public-safety/police/community-resources/"
+        ]
+      },
+      {
+        "heading": "Choose the boundary your dog can manage",
+        "text": "The park district identifies different enclosure types: Hollinshead is unfenced, Awbrey Reservoir is only partly fenced, and several other off-leash areas are fenced. Check the individual listing before choosing a destination. An off-leash designation does not promise a physical barrier, and park use still requires supervision. Keep your dog leashed outside the designated area as the city's rules require.",
+        "sources": [
+          "https://www.bendparksandrec.org/parks-trails/dogs-in-parks/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are all Bend off-leash areas fenced?",
+        "answer": "No. The park district lists both fenced and unfenced areas and identifies Awbrey Reservoir as partly fenced. Check the individual park before relying on an enclosure.",
+        "sources": [
+          "https://bendoregon.gov/departments/public-safety/police/community-resources/",
+          "https://www.bendparksandrec.org/parks-trails/dogs-in-parks/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bendoregon.gov/departments/public-safety/police/community-resources/",
+        "label": "Keep the county license and vaccine records distinct"
+      },
+      {
+        "url": "https://www.bendparksandrec.org/parks-trails/dogs-in-parks/",
+        "label": "Choose the boundary your dog can manage"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Beaverton": {
+    "intro": "For Beaverton-area dog outings, check the park operator as well as the city name. Tualatin Hills Park and Recreation District maintains nearby off-leash areas with seasonal and all-weather sections. Washington County Animal Services at Bonnie Hays is the regional pet-resource starting point for lost-and-found, licensing and animal-related assistance at a Washington County address.",
+    "sections": [
+      {
+        "heading": "Plan for winter dog-park sections",
+        "text": "THPRD's dog-park page says the grass enclosures at Winkelman and PCC close during winter while their all-season areas remain available. Check the currently open paddock rather than assuming a listed park is either wholly open or wholly closed. The district requires dogs to be leashed and controlled outside designated off-leash space, so keep the leash on for the route through the surrounding park.",
+        "sources": [
+          "https://www.tualatinhillsparks.org/285/Dog-Parks"
+        ]
+      },
+      {
+        "heading": "Use the county page for the pet-service task",
+        "text": "Washington County Animal Services separates dog licensing, lost-and-found reports, barking complaints and shelter-intake guidance. It is based at Bonnie Hays in Hillsboro. Choose the service matching your request and confirm the address involved when you call. A Beaverton-area outing may cross city or park-district boundaries, while your license and an animal report still depend on the actual residence or incident location.",
+        "sources": [
+          "https://www.washingtoncountyor.gov/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a winter grass closure mean an entire THPRD dog park is closed?",
+        "answer": "The district says Winkelman and PCC have all-season areas that remain open when their grass enclosures close for winter. Check the current park information before a visit.",
+        "sources": [
+          "https://www.tualatinhillsparks.org/285/Dog-Parks",
+          "https://www.washingtoncountyor.gov/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tualatinhillsparks.org/285/Dog-Parks",
+        "label": "Plan for winter dog-park sections"
+      },
+      {
+        "url": "https://www.washingtoncountyor.gov/animal-services",
+        "label": "Use the county page for the pet-service task"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Medford": {
+    "intro": "Medford's park rules make the leash boundary clear: dogs stay on a six-foot leash under a capable handler's control outside designated off-leash spaces. The city identifies dog areas at Bear Creek, Hawthorne, Cedar Links and Howard Elementary parks. Check the specific destination first, because some Medford sports facilities prohibit dogs altogether.",
+    "sections": [
+      {
+        "heading": "Choose a permitted park and dog area",
+        "text": "Medford's general park rules list designated off-leash areas and say dogs are not permitted at Lithia and Driveway Fields. An invitation to a game at a city facility does not establish that a pet can accompany you. Read the rules for the named location before leaving home and keep the dog leashed while moving through ordinary park space.",
+        "sources": [
+          "https://www.medfordoregon.gov/Government/Departments/Parks-Recreation-and-Facilities/General-Park-Rules"
+        ]
+      },
+      {
+        "heading": "Plan the Bear Creek visit around several uses",
+        "text": "Bear Creek Park's city listing includes an off-leash dog area, trails, play spaces and sports facilities at Highland Drive. Decide whether you are going for dog play or a longer leashed walk, and follow the boundaries between those uses. The dog area's presence does not change the rules on every trail or field in this large, shared recreation space.",
+        "sources": [
+          "https://www.medfordoregon.gov/Government/Departments/Parks-Recreation-and-Facilities/City-Parks-and-Facilities/Bear-Creek-Park_"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I bring my dog to every Medford city sports field?",
+        "answer": "No. Medford’s general park rules specifically prohibit dogs at Lithia and Driveway Fields. Check the named destination before taking your pet to a game.",
+        "sources": [
+          "https://www.medfordoregon.gov/Government/Departments/Parks-Recreation-and-Facilities/General-Park-Rules",
+          "https://www.medfordoregon.gov/Government/Departments/Parks-Recreation-and-Facilities/City-Parks-and-Facilities/Bear-Creek-Park_"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.medfordoregon.gov/Government/Departments/Parks-Recreation-and-Facilities/General-Park-Rules",
+        "label": "Choose a permitted park and dog area"
+      },
+      {
+        "url": "https://www.medfordoregon.gov/Government/Departments/Parks-Recreation-and-Facilities/City-Parks-and-Facilities/Bear-Creek-Park_",
+        "label": "Plan the Bear Creek visit around several uses"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Corvallis": {
+    "intro": "Corvallis Community Service Officers handle city animal-control issues, and impounded animals go to Heartland Humane Shelter and Care. Benton County's sheriff directs city-limit requests back to Corvallis. If you find a pet, report it through the city officer or shelter route even if you are able to care for it temporarily.",
+    "sections": [
+      {
+        "heading": "Use the city officer route inside Corvallis",
+        "text": "The city's Community Service Officer page covers animal-control work and directs missing-pet owners to Heartland Humane. It also provides a contact for a needed officer response. Benton County's animal-control page expressly distinguishes Corvallis city limits from county coverage. Give the actual incident location so your request is sent to the proper jurisdiction rather than automatically to the sheriff.",
+        "sources": [
+          "https://www.corvallisoregon.gov/police/page/community-service-officers",
+          "https://sheriff.bentoncountyor.gov/animal-control/"
+        ]
+      },
+      {
+        "heading": "Report a found animal while arranging safe care",
+        "text": "Corvallis says a finder must notify a Community Service Officer or Heartland Humane within 48 hours. Heartland publishes found-dog, found-cat and other-species listings and asks finders to contact the shelter. If you cannot keep the animal until shelter service is available, ask the city officer service for the next step. Temporary care does not make the animal unreported or automatically yours.",
+        "sources": [
+          "https://www.heartlandhumane.org/our-services",
+          "https://www.corvallisoregon.gov/police/page/community-service-officers"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Benton County Sheriff the first animal-control contact inside Corvallis city limits?",
+        "answer": "The sheriff’s page directs Corvallis city-limit animal-control requests to the city. Corvallis identifies its Community Service Officers and Heartland Humane shelter route.",
+        "sources": [
+          "https://www.corvallisoregon.gov/police/page/community-service-officers",
+          "https://www.heartlandhumane.org/our-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.corvallisoregon.gov/police/page/community-service-officers",
+        "label": "Use the city officer route inside Corvallis"
+      },
+      {
+        "url": "https://www.heartlandhumane.org/our-services",
+        "label": "Report a found animal while arranging safe care"
+      },
+      {
+        "url": "https://sheriff.bentoncountyor.gov/animal-control/",
+        "label": "Benton County city-limit referral"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Springfield": {
+    "intro": "Springfield Animal Control says dogs it picks up are first held at its station before transfer to Greenhill Humane Society. Search through the city service promptly if your dog has only recently gone missing. The city's online licensing system also handles owner-contact changes, renewals and records for dogs that have moved or died.",
+    "sections": [
+      {
+        "heading": "Check the first stop as well as Greenhill",
+        "text": "Springfield's animal-services page describes an initial station hold of approximately 24 hours for picked-up dogs, followed by transfer to Greenhill. Call the city animal-control service about a recent disappearance and check Greenhill's current dogs as well. Give the time and location last seen; searching just one facility can miss an animal that is still at the first stage or has already been transferred.",
+        "sources": [
+          "https://springfield-or.gov/city/police-department/patrol/animal-services/"
+        ]
+      },
+      {
+        "heading": "Choose the correct report form",
+        "text": "The city distinguishes its dog-bite form for a bite to a human from its animal-complaint form for other aggressive-dog or animal incidents. Its licensing tools are a further separate task. Read the form description before submitting so the report captures what happened rather than placing an enforcement concern in an unrelated licensing request. Seek appropriate medical care promptly when a person or pet is injured.",
+        "sources": [
+          "https://springfield-or.gov/city/police-department/patrol/animal-services/dog-bite/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Could a dog picked up in Springfield still be at the animal-control station?",
+        "answer": "Yes. The city describes an initial hold at its station for approximately 24 hours before transport to Greenhill Humane Society. Contact Springfield Animal Control and check the shelter records.",
+        "sources": [
+          "https://springfield-or.gov/city/police-department/patrol/animal-services/",
+          "https://springfield-or.gov/city/police-department/patrol/animal-services/dog-bite/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://springfield-or.gov/city/police-department/patrol/animal-services/",
+        "label": "Check the first stop as well as Greenhill"
+      },
+      {
+        "url": "https://springfield-or.gov/city/police-department/patrol/animal-services/dog-bite/",
+        "label": "Choose the correct report form"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tigard": {
+    "intro": "Tigard Police's community-resource directory sends animal-control questions to Washington County. For exercise, Potso Dog Park offers separate fenced spaces for small and large dogs in the Tigard Triangle. Use the current city facility listing to plan the entrance and parking, because older park materials may show a different street reference.",
+    "sections": [
+      {
+        "heading": "Use Washington County for animal-service help",
+        "text": "The Tigard police resource page lists Washington County Animal Control among its livability contacts. Follow the county's relevant lost-pet, licensing or complaint route and give the address involved. This is a service referral, not an assurance that a police administrative desk or a dog park can receive an animal you have found.",
+        "sources": [
+          "https://www.tigard-or.gov/your-government/departments/police/contacts-community-resources"
+        ]
+      },
+      {
+        "heading": "Pick the correct Potso enclosure",
+        "text": "Tigard's facility page describes separate fenced areas for little and big dogs, shaded seating and parking directly beside Potso Dog Park. Check that current listing for access and posted conditions before the visit. Choose the enclosure that suits your dog and remain present; a fence helps define the exercise area but does not replace supervision or make the surrounding street and greenspace off leash.",
+        "sources": [
+          "https://www.tigard-or.gov/Home/Components/FacilityDirectory/FacilityDirectory/128/396"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who does Tigard refer animal-control questions to?",
+        "answer": "Tigard Police’s contacts and community-resources page lists Washington County Animal Control for animal-related livability concerns.",
+        "sources": [
+          "https://www.tigard-or.gov/your-government/departments/police/contacts-community-resources",
+          "https://www.tigard-or.gov/Home/Components/FacilityDirectory/FacilityDirectory/128/396"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tigard-or.gov/your-government/departments/police/contacts-community-resources",
+        "label": "Use Washington County for animal-service help"
+      },
+      {
+        "url": "https://www.tigard-or.gov/Home/Components/FacilityDirectory/FacilityDirectory/128/396",
+        "label": "Pick the correct Potso enclosure"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Albany": {
+    "intro": "Albany Police provides city animal-control services and publishes local rules about roaming animals, nuisance complaints and the number of dogs at a property. Read the city instructions before assuming a county address or shelter listing defines every rule. A household planning another dog may need to check an exemption process as well as ordinary pet licensing.",
+    "sections": [
+      {
+        "heading": "Check the property rule before adding another dog",
+        "text": "Albany's animal-control page describes a limit of two dogs older than six months at a property, with an approved kennel or exemption process identified through city forms. If you are planning a multi-dog household, ask about the current rule and the application that fits your situation before bringing another dog home. Do not substitute a neighbor's arrangement for confirmation from the city.",
+        "sources": [
+          "https://albanyoregon.gov/police/programs/animal-control"
+        ]
+      },
+      {
+        "heading": "Use the city’s report route for local animal concerns",
+        "text": "Albany Police's page describes responses to animals at large, animal cruelty and municipal pet-code issues, and supplies online and non-emergency reporting information. Record where the animal is and what is happening. For a recurring noise or sanitation concern, provide factual dates and observations so the request can be assessed against the city's published nuisance rules rather than an unspecific complaint.",
+        "sources": [
+          "https://albanyoregon.gov/police/programs/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should an Albany household check a rule before keeping more than two adult dogs?",
+        "answer": "Yes. Albany’s animal-control page describes a two-dog property limit with approved kennel and exemption provisions. Contact the city about the current process for your circumstances.",
+        "sources": [
+          "https://albanyoregon.gov/police/programs/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://albanyoregon.gov/police/programs/animal-control",
+        "label": "Check the property rule before adding another dog"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

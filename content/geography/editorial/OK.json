@@ -1,0 +1,234 @@
+{
+  "Oklahoma City": {
+    "intro": "Oklahoma City’s Animal Welfare service distinguishes domestic-animal response, animal-bite reports and wildlife questions. Its field-service guidance directs bites within city limits to Animal Welfare and treats wildlife removal differently from care for injured or orphaned wildlife. Describe the situation and precise location before assuming every animal belongs at the same shelter intake desk.",
+    "sections": [
+      {
+        "heading": "Report a bite through the city channel",
+        "text": "The official Animal Control page directs animal bites within Oklahoma City limits to Animal Welfare. Give the location and identifying information you have rather than submitting only a general found-pet post. City boundaries matter across the metro: the agency needs to know where the incident happened, not just where the caller lives.",
+        "sources": [
+          "https://www.okc.gov/Services/Animal-Welfare/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Distinguish wildlife rescue from removal",
+        "text": "OKC’s guidance separates wildlife removal, for which it points to private services, from injured or orphaned wildlife brought to the shelter for transfer to WildCare Oklahoma. Call for current instructions before transporting an animal and do not attempt an unsafe capture. A healthy wild animal in a yard is a different request from a distressed domestic pet.",
+        "sources": [
+          "https://www.okc.gov/Services/Animal-Welfare/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is ordinary wildlife removal an OKC shelter service?",
+        "answer": "The city’s Animal Control guidance points to a private service for wildlife removal. It describes a separate pathway for injured or orphaned wildlife, so ask about the actual situation before transporting.",
+        "sources": [
+          "https://www.okc.gov/Services/Animal-Welfare/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.okc.gov/Services/Animal-Welfare/Animal-Control",
+        "label": "Oklahoma City — Report a bite through the city channel"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tulsa": {
+    "intro": "Tulsa Animal Services provides an assistance-resource route before owner surrender, and its current guidance requires surrender appointments. If food, housing or behavior is making it hard to keep a pet, start with that support conversation. For adoption, the city asks prospective owners to bring identification and complete its application process.",
+    "sections": [
+      {
+        "heading": "Discuss alternatives before arranging surrender",
+        "text": "Tulsa’s Local Assistance Resources page lists help intended to keep pets with their families or find another placement. It says owner surrenders require an appointment and describes a significant scheduling lead time. Contact staff about current options rather than bringing a pet without a confirmed arrangement.",
+        "sources": [
+          "https://www.cityoftulsa.org/government/departments/animal-services/local-assistance-resources/"
+        ]
+      },
+      {
+        "heading": "Prepare an adoption visit",
+        "text": "The city’s adoption page asks applicants to meet its age and identification requirements and complete an application. It also says animals are not placed on hold. Ask about the specific pet and current process before traveling; a listing you saved earlier does not reserve an animal or guarantee that the same pet is still available.",
+        "sources": [
+          "https://www.cityoftulsa.org/government/departments/animal-services/adoption/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I arrive at Tulsa Animal Services for an unplanned owner surrender?",
+        "answer": "The city says owner-surrendered animals are accepted by appointment. Start with the assistance-resource contact to discuss support, alternatives and current scheduling.",
+        "sources": [
+          "https://www.cityoftulsa.org/government/departments/animal-services/local-assistance-resources/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoftulsa.org/government/departments/animal-services/local-assistance-resources/",
+        "label": "Tulsa — Discuss alternatives before arranging surrender"
+      },
+      {
+        "url": "https://www.cityoftulsa.org/government/departments/animal-services/adoption/",
+        "label": "Tulsa — Prepare an adoption visit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Norman": {
+    "intro": "Norman Animal Welfare combines a city shelter with a formal foster program. Fostering is temporary care under the city’s program, not an immediate transfer of ownership. The application requires several approval steps, so contact the program before assuming you can take an animal home the same day you decide to help.",
+    "sections": [
+      {
+        "heading": "Prepare for foster approval",
+        "text": "Norman’s foster application calls for a volunteer application, authorization for a background investigation, the foster application itself and orientation. Ask staff which animals need the kind of care your home can provide and what preparation is required. A foster animal remains part of Norman Animal Welfare’s program during that placement.",
+        "sources": [
+          "https://www.normanok.gov/animal-welfare-foster-application"
+        ]
+      },
+      {
+        "heading": "Ask for the individual adoption record",
+        "text": "Norman’s city shelter page describes spay/neuter and other veterinary services for adopted animals. Ask for the actual animal’s medical and vaccination record and the next recommended appointment rather than treating a general adoption description as a complete health history. The city’s separate fee page is the place to confirm current charges or promotions.",
+        "sources": [
+          "https://www.normanok.gov/residents-visitors/animal-welfare",
+          "https://www.normanok.gov/residents-visitors/animal-welfare/fees"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does fostering a Norman shelter animal make it mine?",
+        "answer": "No. The city’s foster agreement describes temporary care and states that the animal remains Norman Animal Welfare’s responsibility and property within the program. Ask about the separate adoption process if interested.",
+        "sources": [
+          "https://www.normanok.gov/animal-welfare-foster-application"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.normanok.gov/animal-welfare-foster-application",
+        "label": "Norman — Prepare for foster approval"
+      },
+      {
+        "url": "https://www.normanok.gov/residents-visitors/animal-welfare",
+        "label": "Norman — Ask for the individual adoption record"
+      },
+      {
+        "url": "https://www.normanok.gov/residents-visitors/animal-welfare/fees",
+        "label": "Norman — Ask for the individual adoption record"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lawton": {
+    "intro": "Lawton Animal Welfare is the city’s public service for animals running loose and animal-ordinance concerns, with a shelter on Southwest Sixth Street. Owners searching for a pet should ask about recent reclaims and shelter intake, while people hoping to help can choose between the city’s regular and short-term volunteer application routes.",
+    "sections": [
+      {
+        "heading": "Start with the city welfare service",
+        "text": "Lawton identifies collecting loose animals and enforcing city animal ordinances among its priorities. Report the location and behavior you can observe, and ask about an animal that may have been received if your own pet is missing. A private rescue adoption search does not replace checking the municipal service’s records.",
+        "sources": [
+          "https://www.lawtonok.gov/262/Animal-Welfare"
+        ]
+      },
+      {
+        "heading": "Choose the right volunteer application",
+        "text": "The city page links both a new-volunteer application and a short-term volunteer form, alongside volunteer guidance. Ask staff which route fits your availability and what tasks or orientation are needed. That is a different arrangement from fostering or adopting, so confirm the commitment before planning to take a shelter animal home.",
+        "sources": [
+          "https://www.lawtonok.gov/262/Animal-Welfare"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lawton offer a short-term volunteer application?",
+        "answer": "Yes. The official Animal Welfare page links a separate short-term volunteer form as well as its new-volunteer application. Contact staff about current opportunities and preparation.",
+        "sources": [
+          "https://www.lawtonok.gov/262/Animal-Welfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lawtonok.gov/262/Animal-Welfare",
+        "label": "Lawton — Start with the city welfare service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Moore": {
+    "intro": "Moore Animal Welfare asks residents to report a stray’s location rather than trying to collect it themselves. If someone does choose to hold a found animal outside service hours, the city warns that they may need to care for it until the shelter reopens. Owner surrender is a separate, appointment-based process dependent on space.",
+    "sections": [
+      {
+        "heading": "Report the location before attempting capture",
+        "text": "Moore’s current guidance recommends calling Animal Control with the animal’s whereabouts. Describe whether it is loose or already safely confined and any immediate concern you can see. Do not assume an officer is available for every after-hours pickup or that detaining an animal creates an immediate shelter placement.",
+        "sources": [
+          "https://www.cityofmooreok.gov/pets"
+        ]
+      },
+      {
+        "heading": "Arrange surrender and keep records distinct",
+        "text": "The city may accept owner surrenders by appointment when space allows. Contact staff first about options and the current process. Its page also lists annual tax registration for dogs and cats over four months; that local registration is separate from a surrender fee, microchip profile or adoption application.",
+        "sources": [
+          "https://www.cityofmooreok.gov/pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I drop off a Moore owner-surrendered pet without arranging it?",
+        "answer": "The city says owner surrender may be accepted by appointment only and depends on available space. Call before bringing the animal.",
+        "sources": [
+          "https://www.cityofmooreok.gov/pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofmooreok.gov/pets",
+        "label": "Moore — Report the location before attempting capture"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Stillwater": {
+    "intro": "Stillwater Animal Welfare and the private Humane Society of Stillwater share the Karen Kay Mullendore Municipal Animal Complex, but they are different organizations. City Animal Welfare serves residents inside Stillwater city limits. For a found animal or a missing-pet check, identify the municipal service rather than assuming every desk at the shared complex has the same role.",
+    "sections": [
+      {
+        "heading": "Use the city service for city-limit response",
+        "text": "Stillwater places Animal Welfare within its Police Department and identifies city-limit shelter and field responsibilities. Its animal-control page publishes a daytime contact and an after-hours route. Keep the actual found location with the report so the team can distinguish city service from a request outside its area.",
+        "sources": [
+          "https://stillwaterok.gov/180/Animal-Welfare",
+          "https://stillwaterok.gov/194/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Plan a household-specific adoption meeting",
+        "text": "The city encourages a meet-and-greet with dogs already in your household and asks cat adopters to bring a carrier. Call ahead to arrange the dog introduction rather than arriving with several animals unexpectedly. Adoption paperwork is completed at the office, and staff provide the pet’s medical records and information about its current food.",
+        "sources": [
+          "https://stillwaterok.gov/196/Adopt-a-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Stillwater Animal Welfare and the Humane Society the same organization?",
+        "answer": "No. The city says its Animal Welfare service shares the complex with the Humane Society of Stillwater, which is a private organization. Confirm which service you are contacting.",
+        "sources": [
+          "https://stillwaterok.gov/180/Animal-Welfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://stillwaterok.gov/180/Animal-Welfare",
+        "label": "Stillwater — Use the city service for city-limit response"
+      },
+      {
+        "url": "https://stillwaterok.gov/194/Animal-Control",
+        "label": "Stillwater — Use the city service for city-limit response"
+      },
+      {
+        "url": "https://stillwaterok.gov/196/Adopt-a-Pet",
+        "label": "Stillwater — Plan a household-specific adoption meeting"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

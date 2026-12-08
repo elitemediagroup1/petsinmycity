@@ -1,0 +1,121 @@
+{
+  "Jackson": {
+    "intro": "For a Jackson shelter or adoption inquiry, Mississippi Animal Rescue League is a local nonprofit starting point with its own intake and adoption information. Do not confuse Jackson city with Jackson County’s shelter in Gautier. Those are different communities, and a county name in a search result does not establish a city receiving service.",
+    "sections": [
+      {
+        "heading": "Use the Jackson organization’s own information",
+        "text": "MARL identifies its shelter in Jackson and describes an open-admission model. Contact its staff about the individual animal and current arrangements before transport; that description does not establish a municipal officer-dispatch service.",
+        "sources": [
+          "https://msarl.org/"
+        ]
+      },
+      {
+        "heading": "An empty feed does not mean no animals",
+        "text": "MARL’s home page displayed an unavailable Petfinder feed during this review. Use the shelter’s contact and adoption information for a current animal inquiry instead of interpreting a failed listing widget as evidence that no pets are in care.",
+        "sources": [
+          "https://msarl.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Jackson County Animal Shelter the city of Jackson shelter?",
+        "answer": "No. Jackson County’s published shelter is in Gautier; MARL’s own website identifies its separate Jackson location.",
+        "sources": [
+          "https://msarl.org/",
+          "https://www.co.jackson.ms.us/161/The-Shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://msarl.org/",
+        "label": "Mississippi Animal Rescue League — Jackson shelter"
+      },
+      {
+        "url": "https://www.co.jackson.ms.us/161/The-Shelter",
+        "label": "Jackson County — shelter location in Gautier"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gulfport": {
+    "intro": "Humane Society of South Mississippi in Gulfport requires an appointment for owner-surrendered pets. Its rehoming guidance offers Home To Home while an owner awaits an intake appointment. Contact the shelter about that process before bringing an animal; a walk-in adoption visit is not the same as a confirmed surrender arrangement.",
+    "sections": [
+      {
+        "heading": "Arrange owner surrender first",
+        "text": "HSSM’s pet-surrender page describes appointment-based intake. Give staff the pet’s history and the circumstances prompting rehoming so they can explain the appropriate next step and current availability.",
+        "sources": [
+          "https://www.hssm.org/pet-surrender"
+        ]
+      },
+      {
+        "heading": "Consider its direct rehoming option",
+        "text": "The operator suggests posting on Home To Home while waiting for intake. Ask HSSM about the service and its current instructions rather than paying an unrelated listing service that merely appears beside the shelter in search results.",
+        "sources": [
+          "https://www.hssm.org/pet-surrender"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I arrive without an appointment to surrender my pet?",
+        "answer": "HSSM’s published instructions say owner surrender is by appointment only.",
+        "sources": [
+          "https://www.hssm.org/pet-surrender"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hssm.org/pet-surrender",
+        "label": "Humane Society of South Mississippi — pet surrender"
+      },
+      {
+        "url": "https://www.hssm.org/contact",
+        "label": "HSSM — contact information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Southaven": {
+    "intro": "Southaven has a municipal Animal Control Division and shelter for domestic dogs and cats. Its remit includes animals in distress, animals causing distress and city ordinance concerns. The division also works with police and code enforcement, so describe the actual problem rather than choosing a contact solely because the animal is near your property.",
+    "sections": [
+      {
+        "heading": "Tell staff whether you need response or shelter information",
+        "text": "The city describes capture, reclaim and adoption as different possible outcomes. Ask about the animal’s current status and the appropriate service rather than treating a shelter adoption inquiry as a complaint report.",
+        "sources": [
+          "https://southaven.org/85/Animal-Control",
+          "https://southaven.org/92/Daily-Operations"
+        ]
+      },
+      {
+        "heading": "The shelter has defined accommodations",
+        "text": "Southaven says it accommodates domestic dogs and cats, with temporary livestock holding while a more suitable facility is found. An animal outside those categories may need a referral rather than a routine shelter admission.",
+        "sources": [
+          "https://southaven.org/92/Daily-Operations"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Southaven’s shelter permanently house livestock?",
+        "answer": "The city describes temporary livestock holding until more appropriate facilities can be arranged.",
+        "sources": [
+          "https://southaven.org/92/Daily-Operations"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://southaven.org/85/Animal-Control",
+        "label": "Southaven — Animal Control"
+      },
+      {
+        "url": "https://southaven.org/92/Daily-Operations",
+        "label": "Southaven — shelter operations"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

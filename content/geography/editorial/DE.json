@@ -1,0 +1,80 @@
+{
+  "Wilmington": {
+    "intro": "Wilmington identifies Delaware’s Office of Animal Welfare as its animal-control provider. Delaware Animal Services handles the response, while a shelter partner may receive an animal afterward. If you are searching for a missing pet, establish where officers transported it before choosing a shelter destination.",
+    "sections": [
+      {
+        "heading": "Response and sheltering are separate",
+        "text": "The city page names the state animal-welfare office and identifies Brandywine Valley SPCA as a shelter partner. Ask staff to confirm the current receiving campus; a partner’s adoption location is not proof that your animal is there.",
+        "sources": [
+          "https://www.wilmingtonde.gov/about-us/animal-control"
+        ]
+      },
+      {
+        "heading": "Start with the state service",
+        "text": "Use Delaware Animal Services for the animal-control route described by Wilmington. The state site also links to lost-pet and licensing resources, giving residents a direct way to continue the task after making an initial report.",
+        "sources": [
+          "https://animalservices.delaware.gov/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Wilmington run the animal-control service itself?",
+        "answer": "The city identifies the Division of Public Health’s Office of Animal Welfare as its animal-control provider.",
+        "sources": [
+          "https://www.wilmingtonde.gov/about-us/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wilmingtonde.gov/about-us/animal-control",
+        "label": "Animal Control | Wilmington, DE"
+      },
+      {
+        "url": "https://animalservices.delaware.gov/",
+        "label": "Delaware Office of Animal Welfare - Home1"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dover": {
+    "intro": "Dover is an exception to Delaware’s statewide dog-control arrangements. The Office of Animal Welfare says Dover retains responsibility for dog control inside city limits. Cruelty and neglect reports follow the state animal-welfare route, so choose the contact according to the problem rather than treating every animal issue alike.",
+    "sections": [
+      {
+        "heading": "Loose-dog complaints stay local",
+        "text": "The state’s violation-reporting page explicitly distinguishes Dover and Newark from its general dog-control service area. For a dog running loose in Dover city limits, begin with the city’s dog-control contact rather than assuming the statewide intake form is the complete process.",
+        "sources": [
+          "https://animalservices.delaware.gov/report_violation/25?os=av..."
+        ]
+      },
+      {
+        "heading": "Give a usable address for welfare reports",
+        "text": "Delaware Animal Services asks cruelty or neglect reporters to identify where the animal is located. The state form allows an unknown owner name, but an exact animal location is important for investigation and follow-up.",
+        "sources": [
+          "https://animalservices.delaware.gov/report_violation/25?os=av..."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the same office handle every Dover animal complaint?",
+        "answer": "No. Dover retains city dog control; the state separately directs cruelty and neglect concerns to Delaware Animal Services.",
+        "sources": [
+          "https://animalservices.delaware.gov/report_violation/25?os=av..."
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://animalservices.delaware.gov/",
+        "label": "Delaware Office of Animal Welfare - Home1"
+      },
+      {
+        "url": "https://animalservices.delaware.gov/report_violation/25?os=av...",
+        "label": "Report a Violation - Delaware Office of Animal Welfare"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

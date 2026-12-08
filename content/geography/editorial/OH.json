@@ -1,0 +1,647 @@
+{
+  "Columbus": {
+    "intro": "Columbus directs lost or stray dogs to Franklin County Dog Shelter and cats or other small companion animals to Columbus Humane. Its city permit process also distinguishes chickens from other farm or domestic animals. Choose the right species-specific route before bringing an animal or submitting paperwork.",
+    "sections": [
+      {
+        "heading": "Use the species-specific lost-pet referral",
+        "text": "The city Animals and Pets page separates the dog shelter from Columbus Humane resources for cats, rabbits, ferrets and birds. Tell staff the species and found location when asking about intake. The nearest general shelter listing may not be the appropriate destination for that animal.",
+        "sources": [
+          "https://www.columbus.gov/Community/Animals-Pets"
+        ]
+      },
+      {
+        "heading": "Check the permit application category",
+        "text": "Columbus publishes a chicken permit application, including a Spanish version, separately from its application for other covered animals. It also links a coop guide and enclosure-material guidance. Consult Public Health before setting up a backyard flock rather than assuming ordinary pet registration covers the proposed arrangement.",
+        "sources": [
+          "https://www.columbus.gov/Community/Animals-Pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Columbus use one lost-pet referral for all species?",
+        "answer": "The city distinguishes Franklin County Dog Shelter for dogs from Columbus Humane resources for cats and other listed small companion animals.",
+        "sources": [
+          "https://www.columbus.gov/Community/Animals-Pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.columbus.gov/Community/Animals-Pets",
+        "label": "Use the species-specific lost-pet referral"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cleveland": {
+    "intro": "Cleveland Animal Care and Control operates CITY DOGS as its adoption and volunteer program. The division provides stray-animal and welfare services but explicitly does not offer ordinary veterinary or grooming care. Choose a city animal-control request or a private care appointment according to the actual need.",
+    "sections": [
+      {
+        "heading": "Use CITY DOGS for adoption and volunteering",
+        "text": "The city identifies CITY DOGS as the program helping kennel dogs find homes and offering volunteer work such as walking, fostering and adoption support. Contact the program about current application and training requirements. A volunteer interest does not itself authorize handling a shelter animal.",
+        "sources": [
+          "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control"
+        ]
+      },
+      {
+        "heading": "Check the service limits",
+        "text": "The division FAQ says it does not provide veterinary or grooming services and directs pet-health questions to a veterinarian. It also explains how to ask whether a reported animal was picked up. Use that direct inquiry with the location and description when tracing a missing pet.",
+        "sources": [
+          "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Cleveland Animal Care and Control provide ordinary grooming or veterinary visits?",
+        "answer": "Its FAQ says it does not provide those services; contact the relevant veterinary or grooming provider separately.",
+        "sources": [
+          "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control",
+          "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control",
+        "label": "Use CITY DOGS for adoption and volunteering"
+      },
+      {
+        "url": "https://www.clevelandohio.gov/city-hall/departments/public-safety/divisions/animal-care-control/faqs",
+        "label": "Check the service limits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cincinnati": {
+    "intro": "Cincinnati uses several animal-reporting routes depending on the species, situation and location. Its 311 page identifies Cincinnati Animal CARE for county dog-warden and lost-pet services, while city police may respond to dangerous or injured animals. Choose the specific complaint category rather than a general message.",
+    "sections": [
+      {
+        "heading": "Use the city routing guide",
+        "text": "Cincinnati identifies Animal CARE as the county contracted dog-control and shelter provider and directs lost-and-found reports there. Its 311 service can help determine the relevant agency. Give the incident location and species so a dog issue and a wildlife concern are not confused.",
+        "sources": [
+          "https://www.cincinnati-oh.gov/311/requests/animal-control/"
+        ]
+      },
+      {
+        "heading": "Separate barking and roadway requests",
+        "text": "The same city page lists distinct requests for a barking disturbance happening now, an off-leash dog, bites and deceased-animal removal. It distinguishes public property from private-property situations. Select the category matching the actual location and current circumstances so the report reaches the intended team.",
+        "sources": [
+          "https://www.cincinnati-oh.gov/311/requests/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Cincinnati 311 route every animal matter to the same agency?",
+        "answer": "No. The city says the responsible agency varies with the issue, animal type and location, and publishes separate request categories.",
+        "sources": [
+          "https://www.cincinnati-oh.gov/311/requests/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cincinnati-oh.gov/311/requests/animal-control/",
+        "label": "Use the city routing guide"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Toledo": {
+    "intro": "Toledo separates loose-dog reports, suspected mistreatment and barking complaints among different contacts. Lucas County Canine Care and Control handles lost or loose dogs; Toledo Area Humane Society is the city listed cruelty resource. Use the municipal guide to choose the right route for the concern.",
+    "sections": [
+      {
+        "heading": "Use the dog-service distinction",
+        "text": "Toledo directs lost or loose dogs to Lucas County Canine Care and Control and gives police non-emergency instructions after business hours. It sends suspected mistreatment to Toledo Area Humane Society and barking complaints to Engage Toledo or police. Give the precise location and observed behavior.",
+        "sources": [
+          "https://toledo.oh.gov/residents/neighborhoods/nuisance-animals/dog-concerns"
+        ]
+      },
+      {
+        "heading": "Ask a licensed operator about nuisance wildlife",
+        "text": "The city nuisance-animal page directs property-damage or health-risk wildlife situations to commercial operators licensed through Ohio wildlife authorities. It also recommends securing trash and removing outdoor pet food. A wildlife-removal request is different from a stray-dog pickup.",
+        "sources": [
+          "https://toledo.oh.gov/residents/neighborhoods/nuisance-animals"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should suspected dog mistreatment in Toledo use the ordinary loose-dog route?",
+        "answer": "The city guide identifies Toledo Area Humane Society for mistreatment concerns and Lucas County Canine Care and Control for lost or loose dogs.",
+        "sources": [
+          "https://toledo.oh.gov/residents/neighborhoods/nuisance-animals/dog-concerns",
+          "https://toledo.oh.gov/residents/neighborhoods/nuisance-animals"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://toledo.oh.gov/residents/neighborhoods/nuisance-animals/dog-concerns",
+        "label": "Use the dog-service distinction"
+      },
+      {
+        "url": "https://toledo.oh.gov/residents/neighborhoods/nuisance-animals",
+        "label": "Ask a licensed operator about nuisance wildlife"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Akron": {
+    "intro": "Akron owners can use Summit County Animal Control for regional lost-dog records and licensing resources, while the county directory separately lists Akron Animal Warden for city nuisance reports. Check the task before choosing a contact: a kennel search and a neighborhood complaint are not the same request.",
+    "sections": [
+      {
+        "heading": "Use the city nuisance referral",
+        "text": "Summit County Animal Control lists Akron Animal Warden and Akron 311 separately in its nuisance-reporting directory. Describe the actual city address and issue when requesting assistance. Do not assume the county adoption contact is the only channel for an active neighborhood concern.",
+        "sources": [
+          "https://co.summitoh.net/departments/Division-of-Animal-Control.html"
+        ]
+      },
+      {
+        "heading": "Check county dog records and registration",
+        "text": "The county division provides temporary care for lost and stray dogs, links current animal listings and directs licensing through its county program. Keep any animal ID when following up and confirm the facility visit arrangements. Updated tag records can help staff identify the owner.",
+        "sources": [
+          "https://co.summitoh.net/departments/Division-of-Animal-Control.html"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the Summit County directory list a separate Akron nuisance-animal contact?",
+        "answer": "Yes. It identifies Akron Animal Warden and 311 within its municipality-specific nuisance reporting guidance.",
+        "sources": [
+          "https://co.summitoh.net/departments/Division-of-Animal-Control.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://co.summitoh.net/departments/Division-of-Animal-Control.html",
+        "label": "Use the city nuisance referral"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dayton": {
+    "intro": "Dayton owners use Montgomery County Animal Resource Center resources for lost dogs and registration. The center gives distinct instructions for a county license tag, a rabies tag and an animal without identification. Preserve the tag information when asking for help rather than treating every found dog as unidentified.",
+    "sections": [
+      {
+        "heading": "Read the tag before choosing the search",
+        "text": "ARC says a Montgomery County license number can be checked through the county dog portal or its staff. A rabies tag is traced through Public Health, while a pet without visible identification can be scanned for a microchip through police, a veterinarian or ARC.",
+        "sources": [
+          "https://mcanimals.org/app/uploads/2025/10/What-to-do-if-You-Find-a-Dog_Updated-10.08.25.pdf"
+        ]
+      },
+      {
+        "heading": "Make the found-dog reports",
+        "text": "The center asks finders to report a dog to ARC with a photo and also to Petco Love Lost. Its home page links the current lost-and-found records and registration program. Check the visit purpose before arriving: Sunday access is specifically described as lost-and-found searches only.",
+        "sources": [
+          "https://mcanimals.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Dayton finders trace a rabies tag through the same lookup as a county license?",
+        "answer": "ARC distinguishes them: county license numbers use the county dog program, while rabies tags are referred to Public Health for tracing.",
+        "sources": [
+          "https://mcanimals.org/app/uploads/2025/10/What-to-do-if-You-Find-a-Dog_Updated-10.08.25.pdf",
+          "https://mcanimals.org/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mcanimals.org/app/uploads/2025/10/What-to-do-if-You-Find-a-Dog_Updated-10.08.25.pdf",
+        "label": "Read the tag before choosing the search"
+      },
+      {
+        "url": "https://mcanimals.org/",
+        "label": "Make the found-dog reports"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Parma": {
+    "intro": "Parma Animal Shelter offers a supported foster-to-adopt option for certain longer-stay cats, alongside ordinary dog and cat adoption applications. Ask staff about the individual animal and suitable home environment. A general program description does not mean every animal is eligible for a trial placement.",
+    "sections": [
+      {
+        "heading": "Ask about the longer-stay cat program",
+        "text": "The shelter describes a supported fostering period before adoption for participating longer-stay cats. Check eligibility and the actual placement agreement with staff before planning to take an animal home. That program is different from assuming an ordinary adoption automatically includes a trial.",
+        "sources": [
+          "https://parmashelter.org/"
+        ]
+      },
+      {
+        "heading": "Use the cat adoption information",
+        "text": "The shelter provides separate dog and cat application links and a cat-adoption contact for questions about personality and home-environment recommendations. It describes veterinary preparation including alteration and microchipping. Discuss the individual animal needs rather than choosing only by a photograph.",
+        "sources": [
+          "https://parmashelter.org/adopt/cats/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Parma shelter advertise a foster-to-adopt option?",
+        "answer": "Yes, for participating longer-stay cats. Ask staff which animals qualify and review the current placement agreement.",
+        "sources": [
+          "https://parmashelter.org/",
+          "https://parmashelter.org/adopt/cats/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://parmashelter.org/",
+        "label": "Ask about the longer-stay cat program"
+      },
+      {
+        "url": "https://parmashelter.org/adopt/cats/",
+        "label": "Use the cat adoption information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Canton": {
+    "intro": "The Stark County Sheriff Dog Warden facility is on Mahoning Road in Canton. Its own adoption listing asks people to note the cage number and call about availability before traveling. Keep that identifier with the animal photograph so staff can answer about the correct dog.",
+    "sections": [
+      {
+        "heading": "Use the county facility contact",
+        "text": "Stark County agency information identifies the Dog Warden at 1801 Mahoning Road NE. Use that county contact when asking about a dog found in the area, supplying the actual found location. A similarly named rescue listing does not itself establish the official pickup destination.",
+        "sources": [
+          "https://starkcountyohio.gov/i_want_to/agency_directory.php"
+        ]
+      },
+      {
+        "heading": "Confirm the listed dog is still available",
+        "text": "The Dog Warden adoption profile asks online viewers to note the cage number and telephone staff before visiting. Listings can change as animals are reclaimed or placed. Confirm both the animal current status and the meeting arrangements instead of treating an online picture as a reservation.",
+        "sources": [
+          "https://www.petfinder.com/member/us/oh/canton/stark-county-sheriff-office-dog-warden-division-oh175/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What identifier does the Stark County Dog Warden ask online adopters to note?",
+        "answer": "Its adoption profile asks people to note the cage number and call to confirm availability before traveling.",
+        "sources": [
+          "https://starkcountyohio.gov/i_want_to/agency_directory.php",
+          "https://www.petfinder.com/member/us/oh/canton/stark-county-sheriff-office-dog-warden-division-oh175/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://starkcountyohio.gov/i_want_to/agency_directory.php",
+        "label": "Use the county facility contact"
+      },
+      {
+        "url": "https://www.petfinder.com/member/us/oh/canton/stark-county-sheriff-office-dog-warden-division-oh175/",
+        "label": "Confirm the listed dog is still available"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lorain": {
+    "intro": "Lorain County Dog Kennel handles county stray-dog records, while nuisance wildlife has a separate referral list. For a dog missing from Lorain, start with the kennel rather than a commercial wildlife operator. The county also warns owners about fraudulent websites claiming to sell dog licenses.",
+    "sections": [
+      {
+        "heading": "Use the county dog records",
+        "text": "The kennel describes temporary housing for stray dogs and publishes animals currently in its care. Contact staff with the dog identifiers and Lorain found or missing location. Ask about a potential match directly instead of assuming every pictured animal is immediately available for adoption.",
+        "sources": [
+          "https://loraincountyohio.gov/269/Dog-Kennel"
+        ]
+      },
+      {
+        "heading": "Start licensing from the official county page",
+        "text": "Lorain County warns about fraudulent dog-license websites and lists authorized registration routes. Follow the county licensing link before supplying owner information or payment. A search advertisement using Ohio or dog-license language is not by itself proof of an official vendor.",
+        "sources": [
+          "https://www.loraincountyohio.gov/282/Licensing-Your-Dog"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why should Lorain owners begin licensing from the county page?",
+        "answer": "The county specifically warns that fraudulent websites claim to sell Ohio dog licenses and identifies its legitimate registration routes.",
+        "sources": [
+          "https://loraincountyohio.gov/269/Dog-Kennel",
+          "https://www.loraincountyohio.gov/282/Licensing-Your-Dog"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://loraincountyohio.gov/269/Dog-Kennel",
+        "label": "Use the county dog records"
+      },
+      {
+        "url": "https://www.loraincountyohio.gov/282/Licensing-Your-Dog",
+        "label": "Start licensing from the official county page"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hamilton": {
+    "intro": "Hamilton Ohio is in Butler County, whose Sheriff coordinates animal response through county dispatch for city incidents. It should not be confused with Hamilton County animal services around Cincinnati. Use the exact city and county when reporting a dog or searching for a missing pet.",
+    "sections": [
+      {
+        "heading": "Use the Butler County dispatch assignment",
+        "text": "The Butler Sheriff Dog Warden page explicitly gives Butler County dispatch for animal-related issues in the City of Hamilton. Provide the actual Hamilton address and describe the concern. A search for Hamilton animal control can otherwise return the unrelated Hamilton County provider.",
+        "sources": [
+          "https://www.butlersheriff.org/k-9"
+        ]
+      },
+      {
+        "heading": "File the shelter report in person",
+        "text": "The Sheriff directs missing-pet owners to visit Animal Friends Humane Society and leave a report with a current photo if their pet is not there. It says a Dog Warden Facebook posting does not constitute that report. Use social sharing as a supplement to the actual shelter search.",
+        "sources": [
+          "https://www.butlersheriff.org/k-9"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Hamilton Ohio served by the Hamilton County provider simply because of its name?",
+        "answer": "No. The Butler Sheriff page explicitly assigns City of Hamilton animal issues to Butler County dispatch.",
+        "sources": [
+          "https://www.butlersheriff.org/k-9"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.butlersheriff.org/k-9",
+        "label": "Use the Butler County dispatch assignment"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Youngstown": {
+    "intro": "Mahoning County Dog Warden is based on North Meridian Road in Youngstown and requires an approved adoption application before an appointment to meet a dog. Its office hours and kennel meeting arrangements are different. Apply first rather than assuming an open office means unarranged kennel visits.",
+    "sections": [
+      {
+        "heading": "Arrange the adoption appointment",
+        "text": "The county Dog Warden page says meetings with adoptable dogs are by appointment after approval of an application. It links the adoption form and current dog listings. Ask staff which animal is available and what the meeting involves before traveling to North Meridian Road.",
+        "sources": [
+          "https://mcse.mahoningcountyoh.gov/229/Dog-Warden"
+        ]
+      },
+      {
+        "heading": "Read listing status carefully",
+        "text": "The county says its Facebook photos or posts include both adoptable dogs and dogs still on stray hold awaiting owners. A photograph therefore does not automatically mean adoption eligibility. If searching for a missing pet, give the description and last-seen location directly to staff.",
+        "sources": [
+          "https://www.mahoningcountyoh.gov/m/directory/department?did=39"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can every dog pictured by Mahoning County be adopted immediately?",
+        "answer": "The county says its postings include dogs still on stray hold as well as adoptable dogs; ask staff about the particular animal status.",
+        "sources": [
+          "https://mcse.mahoningcountyoh.gov/229/Dog-Warden",
+          "https://www.mahoningcountyoh.gov/m/directory/department?did=39"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://mcse.mahoningcountyoh.gov/229/Dog-Warden",
+        "label": "Arrange the adoption appointment"
+      },
+      {
+        "url": "https://www.mahoningcountyoh.gov/m/directory/department?did=39",
+        "label": "Read listing status carefully"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Springfield": {
+    "intro": "Springfield Ohio dog services are provided through Clark County Dog Warden, whose shelter is on Urbana Road. The county publishes different availability for wardens and shelter visitors. Check the actual service before traveling, and use Clark County Ohio information rather than the unrelated Springfield Massachusetts program.",
+    "sections": [
+      {
+        "heading": "Distinguish officers from public shelter access",
+        "text": "Clark County lists wardens and shelter opening arrangements separately. An officer may be available when the public counter is closed, so contact the service about the particular report or reclaim. Provide the Springfield found location to establish that this is the Ohio county program.",
+        "sources": [
+          "https://www.clarkcountyohio.gov/512/Dog-Warden"
+        ]
+      },
+      {
+        "heading": "Check licensing during a reclaim",
+        "text": "The county says a current dog license is required for redemption and can be purchased if needed. Ask staff what identification, vaccination or ownership records to bring and verify applicable charges. Finding a likely online match is only the start of arranging the dog return.",
+        "sources": [
+          "https://www.clarkcountyohio.gov/512/Dog-Warden"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Clark County publish the same schedule for wardens and shelter visitors?",
+        "answer": "No. Its Dog Warden page lists officer availability separately from public shelter hours; confirm the service needed before visiting.",
+        "sources": [
+          "https://www.clarkcountyohio.gov/512/Dog-Warden"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.clarkcountyohio.gov/512/Dog-Warden",
+        "label": "Distinguish officers from public shelter access"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kettering": {
+    "intro": "Kettering provides supplemental animal services through a police Community Service Specialist, alongside Montgomery County Animal Resource Center. The city maintains its own lost-pet file and gives specific restrictions on personal live traps. Start with the local service before setting a trap or assuming a county report covers the city record.",
+    "sections": [
+      {
+        "heading": "File the Kettering lost-pet report",
+        "text": "The city asks owners to begin by filing a report with its Community Service Specialist. Duplicate records are kept by police dispatch for around-the-clock access. Supply the pet identifiers and last-seen location, and check the county center as well when tracing a possible shelter pickup.",
+        "sources": [
+          "https://www.ketteringoh.org/animal-control/"
+        ]
+      },
+      {
+        "heading": "Ask before using a live trap",
+        "text": "Kettering says residents are not permitted to set personal live traps and describes a request process for stray cats or dogs. It also gives instructions for using a licensed operator with city approval. Contact the specialist about the actual situation rather than buying or setting equipment first.",
+        "sources": [
+          "https://www.ketteringoh.org/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Kettering maintain a city lost-pet record?",
+        "answer": "Yes. The Community Service Specialist keeps a file, with duplicate reports available through police dispatch.",
+        "sources": [
+          "https://www.ketteringoh.org/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ketteringoh.org/animal-control/",
+        "label": "File the Kettering lost-pet report"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Elyria": {
+    "intro": "Elyria owners can search the Lorain County Dog Kennel for county stray-dog records. Wildlife nuisance assistance is published separately, with commercial operators listed as a courtesy rather than county-affiliated contractors. Choose the dog service or wildlife route according to the animal and situation.",
+    "sections": [
+      {
+        "heading": "Contact the kennel about a missing dog",
+        "text": "Lorain County FAQ directs all missing-or-found dog questions to the Dog Kennel. Give the Elyria location and the dog identifying features so staff can compare incoming records. A commercial nuisance-animal directory is not a lost-dog database.",
+        "sources": [
+          "https://loraincountyohio.gov/m/faq?cat=20"
+        ]
+      },
+      {
+        "heading": "Check the wildlife operator arrangements",
+        "text": "The county nuisance-animal page links commercial operator contacts and explains that the commissioners are not affiliated with them. Ask an operator about its actual scope and charges before arranging work. A courtesy listing does not imply a free county pickup or endorsement of a particular business.",
+        "sources": [
+          "https://loraincountyohio.gov/396/Nuisance-Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are nuisance-wildlife operators on the Lorain County list county employees?",
+        "answer": "The county expressly says it has no affiliation with the listed operators and provides their information as a courtesy.",
+        "sources": [
+          "https://loraincountyohio.gov/m/faq?cat=20",
+          "https://loraincountyohio.gov/396/Nuisance-Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://loraincountyohio.gov/m/faq?cat=20",
+        "label": "Contact the kennel about a missing dog"
+      },
+      {
+        "url": "https://loraincountyohio.gov/396/Nuisance-Animal-Control",
+        "label": "Check the wildlife operator arrangements"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Middletown": {
+    "intro": "Middletown Ohio directs animal complaints to its police animal-control contact rather than the general online code-complaint portal. Butler County Sheriff guidance confirms that city routing. For a bite, the city Health Department also provides a separate intake form, making the report type important.",
+    "sections": [
+      {
+        "heading": "Do not use the general property-complaint queue",
+        "text": "The city Citizenserve portal handles code complaints and requests but expressly directs animal-related complaints to Middletown Police Animal Control. The Butler Sheriff directory gives the same city route. Provide the location and animal concern through that contact rather than assuming the portal automatically sends it to an officer.",
+        "sources": [
+          "https://www2.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=114"
+        ]
+      },
+      {
+        "heading": "Use the bite-report resource when appropriate",
+        "text": "Middletown Health Department publishes an Animal Bite Intake Form and notes that reportable bites are not limited to dogs. Use the current city reporting instructions for the incident and identify the species and location. A general animal-control complaint and the health reporting record are different steps.",
+        "sources": [
+          "https://cityofmiddletown.org/638/Animal-Bites-Rabies"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Middletown animal complaint use the general Citizenserve code form?",
+        "answer": "The city portal explicitly directs animal-related complaints to the police animal-control contact instead.",
+        "sources": [
+          "https://www2.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=114",
+          "https://cityofmiddletown.org/638/Animal-Bites-Rabies"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www2.citizenserve.com/Portal/PortalController?Action=showHomePage&ctzPagePrefix=Portal_&installationID=114",
+        "label": "Do not use the general property-complaint queue"
+      },
+      {
+        "url": "https://cityofmiddletown.org/638/Animal-Bites-Rabies",
+        "label": "Use the bite-report resource when appropriate"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Newark": {
+    "intro": "Newark Ohio owners can register a cat or dog microchip number with the city, in addition to using the chip registry. Licking County publishes a separate lost-and-found board whose notices expire after fourteen days. Keep both records in mind during a prolonged search.",
+    "sections": [
+      {
+        "heading": "Ask about the city chip record",
+        "text": "Newark code provides an optional registration form for owners with microchipped cats or dogs, available from Animal Control or the Public Safety director office. Keep that municipal record current as well as the microchip company account. One does not automatically establish that the other has been updated.",
+        "sources": [
+          "https://codelibrary.amlegal.com/codes/newark/latest/newark_oh/0-0-0-35347"
+        ]
+      },
+      {
+        "heading": "Renew a county lost-pet notice",
+        "text": "Licking County says public lost-or-found notices are automatically removed after fourteen days unless the county decides otherwise. Repost if the pet is still missing and continue checking with the shelter directly. The county board also provides an owner lookup using a dog tag number.",
+        "sources": [
+          "https://apps.lickingcounty.gov/animal-control/lost-and-found/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will a Licking County lost-pet notice remain online indefinitely?",
+        "answer": "The county says notices normally expire after fourteen days and need reposting if the pet is still missing or held by a finder.",
+        "sources": [
+          "https://codelibrary.amlegal.com/codes/newark/latest/newark_oh/0-0-0-35347",
+          "https://apps.lickingcounty.gov/animal-control/lost-and-found/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://codelibrary.amlegal.com/codes/newark/latest/newark_oh/0-0-0-35347",
+        "label": "Ask about the city chip record"
+      },
+      {
+        "url": "https://apps.lickingcounty.gov/animal-control/lost-and-found/",
+        "label": "Renew a county lost-pet notice"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cuyahoga Falls": {
+    "intro": "Cuyahoga Falls directs loose-dog and barking reports to police non-emergency, while deceased-animal pickup goes to Sanitation. Its animal FAQ also describes a skunk-abatement reimbursement process. These are separate city services, so record the location and choose the matching request.",
+    "sections": [
+      {
+        "heading": "Use police for the loose-dog report",
+        "text": "The city says police check a found dog for a chip and try to identify its owner before transfer to the county facility when necessary. Give the precise location and description when reporting. A county adoption inquiry does not itself request city pickup of an animal currently loose.",
+        "sources": [
+          "https://www.cityofcf.com/services/animal-control-issues"
+        ]
+      },
+      {
+        "heading": "Read the skunk program paperwork",
+        "text": "Cuyahoga Falls describes reimbursement using a removal receipt, the operator contract and a completed request form submitted to Mayor Court. Check the current program terms and eligibility before commissioning work. A program description is not blanket approval for every wildlife expense or unarranged trapping method.",
+        "sources": [
+          "https://www.cityofcf.com/services/animal-control-issues"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who handles deceased-animal pickup under the Cuyahoga Falls FAQ?",
+        "answer": "The city identifies Sanitation and asks for the address or approximate location, separately from police contacts for loose dogs and barking.",
+        "sources": [
+          "https://www.cityofcf.com/services/animal-control-issues"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofcf.com/services/animal-control-issues",
+        "label": "Use police for the loose-dog report"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

@@ -1,0 +1,1007 @@
+{
+  "Seattle": {
+    "intro": "Seattle Animal Shelter serves city residents through its own licensing, animal-control and shelter services. Check the city-residency requirement before planning an owner surrender, and arrange that process in advance. A Seattle mailing address outside city limits or a wildlife encounter may call for a different service than the municipal pet shelter.",
+    "sections": [
+      {
+        "heading": "Arrange an owner surrender through the city process",
+        "text": "Seattle's shelter FAQ limits owner surrenders to City of Seattle residents and says a waitlist is often necessary. Contact the shelter before bringing an animal and ask about the current surrender or rehoming options. The shelter's location on 15th Avenue West is the animal-service destination; the fact that its doors are open for another service does not reserve intake space for an owned pet.",
+        "sources": [
+          "https://www.seattle.gov/animal-shelter/resources/faq"
+        ]
+      },
+      {
+        "heading": "Follow wildlife-specific guidance for a wild animal",
+        "text": "Seattle publishes a separate wildlife page with licensed-rehabilitator resources and Washington Fish and Wildlife information. Read that current guidance before moving a sick or injured wild animal. A wild bird, bat or raccoon is a different service request from a lost domestic pet, and temporary restrictions can affect what the municipal shelter can collect.",
+        "sources": [
+          "https://www.seattle.gov/animal-shelter/animal-control/wildlife"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can anyone in the Seattle area surrender a pet to Seattle Animal Shelter?",
+        "answer": "The shelter says owner surrenders are for City of Seattle residents and may involve a waitlist. Contact staff about the current process before bringing the animal.",
+        "sources": [
+          "https://www.seattle.gov/animal-shelter/resources/faq",
+          "https://www.seattle.gov/animal-shelter/animal-control/wildlife"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.seattle.gov/animal-shelter/resources/faq",
+        "label": "Arrange an owner surrender through the city process"
+      },
+      {
+        "url": "https://www.seattle.gov/animal-shelter/animal-control/wildlife",
+        "label": "Follow wildlife-specific guidance for a wild animal"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Spokane": {
+    "intro": "SCRAPS provides Spokane's domestic-animal protection service as part of a regional system. If your pet is missing, search its impounded and adoptable-animal records and have proof of ownership ready for reclaim. The shelter's Spokane Valley location can still be the right place to check for an animal lost inside Spokane city limits.",
+    "sections": [
+      {
+        "heading": "Use the regional service for a city animal concern",
+        "text": "Spokane County's animal-protection page includes Spokane among the jurisdictions served by SCRAPS officers. Report the location and situation through that service when asking about domestic-animal welfare or enforcement. County branding does not mean it operates only in unincorporated areas. Describe a present safety problem clearly rather than treating every animal-related call as the same urgency.",
+        "sources": [
+          "https://www.spokanecounty.gov/2522/Animal-Protection"
+        ]
+      },
+      {
+        "heading": "Bring ownership records to a reclaim",
+        "text": "SCRAPS checks incoming strays for licenses, tags and microchips. Its reclaim page directs owners to online impounded and adoptable-animal records and allows in-person searching. It requires proof of ownership, such as veterinary records, and payment of applicable fees. Save an animal's listing information when you see a possible match and confirm the current reclaim arrangements with shelter staff.",
+        "sources": [
+          "https://www.spokanecounty.gov/600/Redeeming-Your-Lost-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why might a Spokane pet be at a shelter with a Spokane Valley address?",
+        "answer": "SCRAPS is regional and serves Spokane as well as Spokane Valley and other listed jurisdictions. Its reclaim facility is on East Trent Avenue in Spokane Valley.",
+        "sources": [
+          "https://www.spokanecounty.gov/2522/Animal-Protection",
+          "https://www.spokanecounty.gov/600/Redeeming-Your-Lost-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.spokanecounty.gov/2522/Animal-Protection",
+        "label": "Use the regional service for a city animal concern"
+      },
+      {
+        "url": "https://www.spokanecounty.gov/600/Redeeming-Your-Lost-Pet",
+        "label": "Bring ownership records to a reclaim"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tacoma": {
+    "intro": "Tacoma Animal Control and Compliance Officers handle city-limit animal reports, while the Humane Society for Tacoma and Pierce County provides contracted shelter care. Use the incident location to choose the responding agency. A shelter search for your missing pet and a request for an officer at a welfare concern are separate steps.",
+    "sections": [
+      {
+        "heading": "Prepare specific observations for a welfare report",
+        "text": "Tacoma asks callers reporting suspected neglect to provide the animal's location, description, relevant history and other concrete details. Give what you have actually observed rather than a general accusation. The city's page also distinguishes its ordinary service coverage from immediate danger requiring emergency response. Check the current instructions when a situation changes or occurs outside normal officer availability.",
+        "sources": [
+          "https://tacoma.gov/government/departments/police/animal-control/"
+        ]
+      },
+      {
+        "heading": "Check the shelter and city contacts together",
+        "text": "Tacoma Humane's animal-control directory explains that the organization does not provide field animal-control services. It houses animals through jurisdictional contracts and lists Tacoma's responding contact separately from other Pierce County cities. If an animal has been picked up, ask where it was taken and follow the shelter's reclaim instructions; do not assume a request to the adoption desk dispatches an officer.",
+        "sources": [
+          "https://www.thehumanesociety.org/resources/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Tacoma Humane dispatch animal-control officers?",
+        "answer": "The shelter says it does not provide field animal-control services. Use Tacoma’s city animal-control contact for a Tacoma incident and the shelter for animals in its care.",
+        "sources": [
+          "https://tacoma.gov/government/departments/police/animal-control/",
+          "https://www.thehumanesociety.org/resources/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://tacoma.gov/government/departments/police/animal-control/",
+        "label": "Prepare specific observations for a welfare report"
+      },
+      {
+        "url": "https://www.thehumanesociety.org/resources/animal-control/",
+        "label": "Check the shelter and city contacts together"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bellevue": {
+    "intro": "Bellevue receives animal control, sheltering and pet licensing through Regional Animal Services of King County. Use the regional licensing record when you move or arrange a pet sitter. Bellevue's pet-license page highlights a Vacation Pet Alert option, which lets owners supply alternate care contacts while they are away.",
+    "sections": [
+      {
+        "heading": "Start with the regional provider Bellevue identifies",
+        "text": "The city's pet-license page names RASKC as its animal-service provider. Follow the county links for a new license, renewal or lost-pet assistance, and confirm the address involved. The county's provider lookup is useful near municipal boundaries because some nearby cities issue their own licenses instead of participating in the same regional arrangement.",
+        "sources": [
+          "https://bellevuewa.gov/am/node/64736"
+        ]
+      },
+      {
+        "heading": "Add a care contact before traveling",
+        "text": "Bellevue describes the regional Vacation Pet Alert program as a way to provide information about the person caring for your pet while you are away. Check the current registration instructions and make sure the sitter's number is reachable. Keep your pet's license and microchip records current too, so a found-animal report can connect to someone who is actually available to collect the pet.",
+        "sources": [
+          "https://bellevuewa.gov/am/node/64736"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who provides Bellevue animal control and pet licensing?",
+        "answer": "Bellevue identifies Regional Animal Services of King County as the provider for animal control, sheltering and pet licensing.",
+        "sources": [
+          "https://bellevuewa.gov/am/node/64736"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bellevuewa.gov/am/node/64736",
+        "label": "Start with the regional provider Bellevue identifies"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kent": {
+    "intro": "Kent is home to the King County Pet Adoption Center and participates in Regional Animal Services of King County. Use the center's current service information before a shelter or licensing visit. For a dog outing, Kent's park rules identify designated dog-park space, including Morrill Meadows, rather than making every city park off leash.",
+    "sections": [
+      {
+        "heading": "Check the purpose and cutoff for a center visit",
+        "text": "King County lists its Pet Adoption Center on 64th Avenue South in Kent and distinguishes adoption timing from the building's closing time. Confirm whether your visit is for adoption, reclaim or licensing before leaving. A center address is useful for more than one task, but each service can require different records and arrangements.",
+        "sources": [
+          "https://cd.kingcounty.gov/so-so/dept/executive-services/animals-pets-pests/regional-animal-services/pet-licenses/licensing-locations"
+        ]
+      },
+      {
+        "heading": "Use Kent’s park rules for local exercise",
+        "text": "Kent's park-rules page includes the Morrill Meadows dog park and refers animal concerns to King County Animal Control. Read the current park and enclosure rules before taking your dog off leash. If an outing continues onto paths or other recreation areas, check those spaces separately and carry cleanup bags for the whole walk.",
+        "sources": [
+          "https://www.kentwa.gov/departments/kent-parks/about-kent-parks/park-rules"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where is the regional Pet Adoption Center listed for Kent?",
+        "answer": "King County lists the center at 21615 64th Avenue South in Kent. Check the relevant service and current visit arrangements before going.",
+        "sources": [
+          "https://cd.kingcounty.gov/so-so/dept/executive-services/animals-pets-pests/regional-animal-services/pet-licenses/licensing-locations",
+          "https://www.kentwa.gov/departments/kent-parks/about-kent-parks/park-rules"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cd.kingcounty.gov/so-so/dept/executive-services/animals-pets-pests/regional-animal-services/pet-licenses/licensing-locations",
+        "label": "Check the purpose and cutoff for a center visit"
+      },
+      {
+        "url": "https://www.kentwa.gov/departments/kent-parks/about-kent-parks/park-rules",
+        "label": "Use Kent’s park rules for local exercise"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Everett": {
+    "intro": "Everett Animal Services operates the city's shelter, animal-control service and pet licensing. Its services page says visits are by appointment, so arrange the task you need rather than relying on a general opening-hour listing. For a wildlife problem, use the different referrals in its FAQ: the city's ordinary animal-control jurisdiction covers domestic animals and livestock.",
+    "sections": [
+      {
+        "heading": "Book the service rather than assuming a walk-in",
+        "text": "Everett's services page separates lost-and-found, rehoming, microchips, licensing and clinic resources. It describes all services as appointment-based. Contact staff with the purpose of the visit and check the current arrangement before driving to Smith Island Road. Income-limited public clinic services and an owner reclaim are different bookings, even when they take place through the same animal-services organization.",
+        "sources": [
+          "https://www.everettwa.gov/153/Services-Resources"
+        ]
+      },
+      {
+        "heading": "Have an address ready for an animal complaint",
+        "text": "The city's FAQ asks complainants to have an animal-owner address and animal description ready or to use its animal-service request form. It also distinguishes domestic animals and livestock from wildlife, which falls under Washington Fish and Wildlife. Explain the species and location when asking for assistance so staff can direct the request rather than receiving an incomplete general complaint.",
+        "sources": [
+          "https://www.everettwa.gov/1422/Animal-Control-FAQs"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I simply walk in for an Everett Animal Shelter service?",
+        "answer": "Everett’s services page says services are by appointment. Contact the shelter about the specific visit you need and confirm the current arrangements.",
+        "sources": [
+          "https://www.everettwa.gov/153/Services-Resources",
+          "https://www.everettwa.gov/1422/Animal-Control-FAQs"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.everettwa.gov/153/Services-Resources",
+        "label": "Book the service rather than assuming a walk-in"
+      },
+      {
+        "url": "https://www.everettwa.gov/1422/Animal-Control-FAQs",
+        "label": "Have an address ready for an animal complaint"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Spokane Valley": {
+    "intro": "Spokane Valley contracts with SCRAPS for animal protection. The city distinguishes an animal emergency from a non-urgent complaint such as barking or an unlicensed pet. Use the correct report route, and if your animal is already at SCRAPS, follow the separate reclaim process with proof of ownership.",
+    "sections": [
+      {
+        "heading": "Choose the emergency or non-urgent route",
+        "text": "The city's SCRAPS page gives a telephone route for animal emergencies and an online complaint form for non-urgent concerns. It identifies injury, abuse and aggressive animals at large among emergency situations. Describe what is happening now and use the current instructions; an ordinary barking complaint should not be submitted as though it were a dangerous animal in traffic.",
+        "sources": [
+          "https://www.spokanevalleywa.gov/519/SCRAPS--Animal-Protection"
+        ]
+      },
+      {
+        "heading": "Search both reclaim and adoption records",
+        "text": "SCRAPS's reclaim information directs missing-pet owners to impounded and adoptable animals and encourages an in-person check when needed. Proof of ownership and applicable fees are part of reclaim. Have veterinary records or other identifying evidence ready and retain the listing information for a possible match. The page publishes different holding rules for identified and unidentified animals, so begin the search promptly.",
+        "sources": [
+          "https://www.spokanecounty.gov/600/Redeeming-Your-Lost-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does Spokane Valley want a non-urgent barking complaint reported?",
+        "answer": "Its SCRAPS page directs non-urgent animal concerns, including barking and unlicensed pets, to the non-emergency complaint form.",
+        "sources": [
+          "https://www.spokanevalleywa.gov/519/SCRAPS--Animal-Protection",
+          "https://www.spokanecounty.gov/600/Redeeming-Your-Lost-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.spokanevalleywa.gov/519/SCRAPS--Animal-Protection",
+        "label": "Choose the emergency or non-urgent route"
+      },
+      {
+        "url": "https://www.spokanecounty.gov/600/Redeeming-Your-Lost-Pet",
+        "label": "Search both reclaim and adoption records"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Renton": {
+    "intro": "Renton operates a city animal-control and pet-license system. Residents inside city limits need licenses for dogs and cats from four months of age, with annual renewal and the tag kept on the animal. Check your actual residence before using a regional county application, because Renton's local licensing route differs from several nearby cities.",
+    "sections": [
+      {
+        "heading": "Use the Renton city-limit licensing route",
+        "text": "The city's animal-license page states the local age threshold and annual renewal requirement. Start with that page when registering a new pet or updating an existing city record. If you have moved into a Renton mailing address, establish whether the home is within city limits before selecting the provider; the postal city name alone may not resolve the service boundary.",
+        "sources": [
+          "https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Our-Department/Patrol-Services/Animal-Control/Animal-Licenses"
+        ]
+      },
+      {
+        "heading": "Separate a field report from foster or adoption interest",
+        "text": "Renton's Animal Control page groups local reporting and animal-license information with its animal foster program and adoption opportunities. Choose the relevant city service when contacting staff. Someone asking about a foster placement is arranging temporary care, while an owner searching for a missing animal needs the local lost-animal information and a specific description or identification record.",
+        "sources": [
+          "https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Our-Department/Patrol-Services/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Renton use its own pet-license requirements?",
+        "answer": "Yes. Renton’s city-limit page requires licenses for dogs and cats aged four months and older, annual renewal and the license on the animal.",
+        "sources": [
+          "https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Our-Department/Patrol-Services/Animal-Control/Animal-Licenses",
+          "https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Our-Department/Patrol-Services/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Our-Department/Patrol-Services/Animal-Control/Animal-Licenses",
+        "label": "Use the Renton city-limit licensing route"
+      },
+      {
+        "url": "https://www.rentonwa.gov/Government/Departments-and-Offices/Police/Our-Department/Patrol-Services/Animal-Control",
+        "label": "Separate a field report from foster or adoption interest"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Federal Way": {
+    "intro": "Federal Way licenses pets through its own city system and uses Burien C.A.R.E.S. for the shelter partnership identified after its 2025 transition. Check those current routes before relying on an older Tacoma-shelter reference. A city license, an animal-response request and a shelter reclaim are related tasks with different contacts.",
+    "sections": [
+      {
+        "heading": "Confirm the address before using the city application",
+        "text": "Federal Way's online licensing page is for residents within city limits. It requires current rabies vaccination for licensed dogs and cats and describes a permanent-license option for eligible older or disabled owners with altered pets. Check the current eligibility and registration instructions rather than assuming every resident or every pet qualifies for that option.",
+        "sources": [
+          "https://www.federalwaywa.gov/page/animal-licensing"
+        ]
+      },
+      {
+        "heading": "Use the updated shelter partnership",
+        "text": "Tacoma Humane's animal-control directory states that Federal Way moved its stray-animal and owner-surrender partnership to Burien C.A.R.E.S. starting in 2025. If you have an older saved shelter number, confirm the destination with Federal Way Animal Services before traveling. Explain where the animal was found and whether you are seeking owner reclaim, reporting a stray or discussing surrender.",
+        "sources": [
+          "https://www.thehumanesociety.org/resources/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I rely on an old Tacoma shelter referral for Federal Way?",
+        "answer": "The shelter operator’s directory records a 2025 transition of Federal Way’s stray and surrender partnership to Burien C.A.R.E.S. Confirm the current destination with city animal services.",
+        "sources": [
+          "https://www.federalwaywa.gov/page/animal-licensing",
+          "https://www.thehumanesociety.org/resources/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.federalwaywa.gov/page/animal-licensing",
+        "label": "Confirm the address before using the city application"
+      },
+      {
+        "url": "https://www.thehumanesociety.org/resources/animal-control/",
+        "label": "Use the updated shelter partnership"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Yakima": {
+    "intro": "Yakima's Community Service Officers handle city-limit animal welfare, nuisance and dangerous-dog concerns, but their published page says they cannot currently respond to routine stray-dog or stray-and-feral-cat reports. Describe the actual situation when calling rather than assuming every roaming animal receives the same pickup service. Animals officers do collect go to Yakima Humane Society.",
+    "sections": [
+      {
+        "heading": "Check the current response limits",
+        "text": "Yakima Police limits its animal-service coverage to city limits and directs outside locations to the county sheriff or the appropriate jurisdiction. The page lists welfare, dangerous-dog, bite and nuisance work while stating its current limit on ordinary stray pickup. Tell staff whether an animal is injured, threatening someone or simply roaming so your request reflects the service actually needed.",
+        "sources": [
+          "https://yakimapolice.org/animal-control/"
+        ]
+      },
+      {
+        "heading": "Prepare documentation for repeat barking",
+        "text": "The city describes evidence requirements for a barking case, including declarations from separate households or a recording covering the required period. Follow the current instructions from Community Service Officers and keep factual dates and observations. For a pet already collected by an officer, the page identifies Yakima Humane Society near the arboretum as the shelter destination; ask about current reclaim arrangements directly.",
+        "sources": [
+          "https://yakimapolice.org/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Yakima promise routine pickup of every stray dog?",
+        "answer": "No. Its published animal-control page says it is currently unable to respond to routine stray-dog or stray-and-feral-cat reports, while describing other welfare and safety services.",
+        "sources": [
+          "https://yakimapolice.org/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://yakimapolice.org/animal-control/",
+        "label": "Check the current response limits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kirkland": {
+    "intro": "Kirkland Animal Control attempts to identify and return a found pet locally, then uses Everett Animal Shelter when the owner cannot be reached or traced. Search that shelter as well as reporting to Kirkland if your pet disappears. A current Kirkland license record helps the city contact the right person before a shelter transfer becomes necessary.",
+    "sections": [
+      {
+        "heading": "Report a found pet through Kirkland’s dispatch route",
+        "text": "The city directs stray-animal reports and pets found with a Kirkland tag to its non-emergency police dispatch. Supply the tag information, found location and animal description. The animal-control officer can use traceable identification to contact an owner, so an accurate phone number and address on the local license record can make a practical difference.",
+        "sources": [
+          "https://www.kirklandwa.gov/Government/Departments/Police-Department/Animal-Services/Lost-and-Found-Pets"
+        ]
+      },
+      {
+        "heading": "Search Everett after a possible transfer",
+        "text": "Kirkland contracts with Everett Animal Shelter for care of its stray animals. The city's shelter page says an animal may be transferred there if identification cannot connect it to an available owner. Ask about both the Kirkland report and Everett's current lost-animal records. Before a reclaim trip, confirm the visit arrangements and bring the ownership evidence requested by shelter staff.",
+        "sources": [
+          "https://www.kirklandwa.gov/Government/Departments/Police-Department/Animal-Services/Animal-Shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why should I check Everett Animal Shelter for a missing Kirkland pet?",
+        "answer": "Kirkland contracts with Everett for sheltering stray animals that cannot be directly reunited with an owner. Contact Kirkland and check the shelter’s lost-animal records.",
+        "sources": [
+          "https://www.kirklandwa.gov/Government/Departments/Police-Department/Animal-Services/Lost-and-Found-Pets",
+          "https://www.kirklandwa.gov/Government/Departments/Police-Department/Animal-Services/Animal-Shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kirklandwa.gov/Government/Departments/Police-Department/Animal-Services/Lost-and-Found-Pets",
+        "label": "Report a found pet through Kirkland’s dispatch route"
+      },
+      {
+        "url": "https://www.kirklandwa.gov/Government/Departments/Police-Department/Animal-Services/Animal-Shelter",
+        "label": "Search Everett after a possible transfer"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Vancouver": {
+    "intro": "Vancouver animal-protection reports go to Clark County Animal Protection and Control, while the Humane Society for Southwest Washington provides contracted shelter services. Use the county for a field concern and the shelter's lost-animal records for a missing pet. Check the animal's listed campus before traveling, because HSSW publishes pets at both Vancouver and Longview locations.",
+    "sections": [
+      {
+        "heading": "Use Clark County’s Vancouver coverage",
+        "text": "Clark County's reporting page expressly includes the City of Vancouver along with unincorporated Clark County. Follow its report instructions for welfare and other animal concerns and give the street location. Vancouver's code-compliance resources make the same referral for cruelty or neglect. City branding is therefore not a reason to start an animal case through an unrelated building-code complaint.",
+        "sources": [
+          "https://clark.wa.gov/community-development/report-animal-concerns"
+        ]
+      },
+      {
+        "heading": "Check the campus on a possible shelter match",
+        "text": "HSSW's found-pet listing identifies whether an animal is at its Vancouver or Longview campus. It asks owners to keep checking the listings even after filing a report. Open the individual animal details before arranging a reclaim visit and bring the ownership information staff requests. The county's lost-pet page links to this shelter system and recommends keeping microchip contacts current.",
+        "sources": [
+          "https://southwesthumane.org/lost-found/found-pets-in-our-care?campaign=679083"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why should I check the location on an HSSW lost-pet listing?",
+        "answer": "HSSW lists animals at both its Vancouver and Longview campuses. The location is included in the animal details, so confirm it before traveling to reclaim a possible match.",
+        "sources": [
+          "https://clark.wa.gov/community-development/report-animal-concerns",
+          "https://southwesthumane.org/lost-found/found-pets-in-our-care?campaign=679083"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://clark.wa.gov/community-development/report-animal-concerns",
+        "label": "Use Clark County’s Vancouver coverage"
+      },
+      {
+        "url": "https://southwesthumane.org/lost-found/found-pets-in-our-care?campaign=679083",
+        "label": "Check the campus on a possible shelter match"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bellingham": {
+    "intro": "Whatcom Humane Society provides Bellingham's animal-control and rescue services as well as shelter care. Its domestic shelter, farm facility and wildlife rehabilitation center have different access arrangements. Identify the species and service before choosing a destination; a wildlife emergency should begin with the wildlife team's instructions rather than an unannounced visit to the domestic-animal lobby.",
+    "sections": [
+      {
+        "heading": "Start a missing-pet search promptly",
+        "text": "Whatcom Humane's services page describes identification checks, stray holds and reclaim fees based on the jurisdiction where an animal was found. Contact the shelter with a description and ownership records rather than assuming an online listing is the only way to identify your pet. Ask about the current reclaim process and check repeatedly if a matching animal has not yet appeared.",
+        "sources": [
+          "https://whatcomhumane.org/services/"
+        ]
+      },
+      {
+        "heading": "Choose the correct facility before traveling",
+        "text": "The society identifies a domestic-animal shelter on Division Street, a separate farm facility and a wildlife rehabilitation center. Its about page says the wildlife center is not open to the public and asks people to call for assistance. Farm visits are by appointment. Describe the animal and need first so staff can arrange an appropriate location or give instructions before you move it.",
+        "sources": [
+          "https://whatcomhumane.org/about/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I simply bring injured wildlife to Whatcom Humane’s domestic shelter lobby?",
+        "answer": "The society identifies a separate wildlife rehabilitation center and asks callers to obtain assistance because that facility is not open to the public. Contact the wildlife team for instructions first.",
+        "sources": [
+          "https://whatcomhumane.org/services/",
+          "https://whatcomhumane.org/about/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://whatcomhumane.org/services/",
+        "label": "Start a missing-pet search promptly"
+      },
+      {
+        "url": "https://whatcomhumane.org/about/",
+        "label": "Choose the correct facility before traveling"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kennewick": {
+    "intro": "Kennewick participates in Tri-Cities Animal Services with Pasco and Richland, but the city says it has no general pet-licensing requirement. A shared shelter does not make all three cities' rules identical. Use Kennewick's own nuisance guidance for barking complaints and the regional service for a loose or dangerous-animal report.",
+    "sections": [
+      {
+        "heading": "Use the regional animal-service route",
+        "text": "Kennewick names Tri-Cities Animal Services as the provider and links non-emergency dispatch, the service office and an online reporting hub. Its page directs concerns about service records, including incidents in Kennewick, to the City of Pasco. Keep the incident location and any report number when following up so a request can be matched to the proper regional record.",
+        "sources": [
+          "https://www.go2kennewick.com/247/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Read Kennewick’s own licensing and nuisance rules",
+        "text": "The city explicitly states that ordinary pet licensing is not required, while separately discussing dangerous- or potentially dangerous-dog declarations. Its animal-control page also links a specific barking-dog complaint process. Do not buy another city's standard license simply because all three use the same regional service; check the rule for the residence and the kind of animal record involved.",
+        "sources": [
+          "https://www.go2kennewick.com/247/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does sharing Tri-Cities Animal Services mean Kennewick requires a standard pet license?",
+        "answer": "No. Kennewick’s animal-control page says the city has no general licensing requirement. Dangerous-dog declarations are discussed separately.",
+        "sources": [
+          "https://www.go2kennewick.com/247/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.go2kennewick.com/247/Animal-Control",
+        "label": "Use the regional animal-service route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Auburn": {
+    "intro": "Auburn directs pet-license questions to Auburn Valley Humane Society and publishes city-specific purchase and renewal instructions. Use that local route instead of assuming every King County city licenses through the same regional system. The city lists both its customer-service center and the humane society as places to obtain a license.",
+    "sections": [
+      {
+        "heading": "Choose the Auburn licensing provider",
+        "text": "The city's pet-license page identifies Auburn Valley Humane Society for licensing questions and lists local in-person purchase locations. It describes annual licenses and a juvenile category for younger pets. Check the current documents and fee for your animal before applying, and use the city-limit instructions when deciding whether this is the right licensing system for your residence.",
+        "sources": [
+          "https://www.cityofauburnwa.gov/city_hall/community_development/permits_licenses_inspections/pet_license"
+        ]
+      },
+      {
+        "heading": "Ask about the applicable discount documentation",
+        "text": "Auburn describes discounted licenses for eligible city residents with spayed or neutered pets, including disability-related eligibility routes. Read the current form requirements and gather the requested records before going to a counter. A household's eligibility and the pet's altered status are separate parts of the application; a general statement that a pet qualifies does not replace the documentation the city requests.",
+        "sources": [
+          "https://www.cityofauburnwa.gov/city_hall/community_development/permits_licenses_inspections/pet_license"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who does Auburn identify for pet-license questions?",
+        "answer": "Auburn’s pet-license page directs licensing questions to Auburn Valley Humane Society and lists city customer service and the humane society as purchase locations.",
+        "sources": [
+          "https://www.cityofauburnwa.gov/city_hall/community_development/permits_licenses_inspections/pet_license"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofauburnwa.gov/city_hall/community_development/permits_licenses_inspections/pet_license",
+        "label": "Choose the Auburn licensing provider"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pasco": {
+    "intro": "Pasco hosts the Tri-Cities Animal Services shelter on South 18th Avenue, serving Pasco, Richland and Kennewick through their shared authority. The operator separates lost-and-found reports, general animal reports and cat-colony reports online. Choose the specific report rather than assuming a shelter contact message completes every kind of field-service request.",
+    "sections": [
+      {
+        "heading": "Use the report matching the situation",
+        "text": "Tri-Cities Animal Services provides separate links for a lost or found pet, a non-emergency general animal report and a cat colony. It also publishes barking-complaint instructions and a log form. Describe what happened and select the relevant process. A missing-pet report helps reunification, while a recurring nuisance case needs the information requested in its own instructions.",
+        "sources": [
+          "https://www.tricitiesanimalservices.com/services-4"
+        ]
+      },
+      {
+        "heading": "Check Pasco’s local license information",
+        "text": "Pasco's Animal Services page links its own animal-license and renewal information alongside regional shelter and adoption resources. The regional operator likewise links city-specific rules rather than declaring one uniform licensing policy for the three cities. Use the Pasco page for a Pasco residence and confirm the current requirements before applying or carrying over a registration from another city.",
+        "sources": [
+          "https://www.pasco-wa.gov/141/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is there one online form for every Tri-Cities animal issue?",
+        "answer": "No. The operator separates lost-and-found, general non-emergency reports and cat-colony reporting, and provides additional barking-complaint instructions.",
+        "sources": [
+          "https://www.tricitiesanimalservices.com/services-4",
+          "https://www.pasco-wa.gov/141/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tricitiesanimalservices.com/services-4",
+        "label": "Use the report matching the situation"
+      },
+      {
+        "url": "https://www.pasco-wa.gov/141/Animal-Services",
+        "label": "Check Pasco’s local license information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Redmond": {
+    "intro": "Redmond receives animal control, sheltering and pet licensing through Regional Animal Services of King County. For a dog outing, also check the city's current dog-park project information: temporary sites and permanent facilities can have different schedules and entrances. A familiar past pop-up location is not a guarantee that the same area is available today.",
+    "sections": [
+      {
+        "heading": "Use the regional pet record after a move or travel change",
+        "text": "Redmond's pet-license page links RASKC's online system and lists local walk-in options. It highlights Vacation Pet Alert for supplying care contacts while you are away. Keep that information consistent with the license and microchip records, and check the service provider for your actual address before using a local counter merely because it is nearby.",
+        "sources": [
+          "https://www.redmond.gov/678/Pet-Licenses"
+        ]
+      },
+      {
+        "heading": "Check the city’s dog-park project updates",
+        "text": "Redmond's public project page distinguishes its pop-up dog parks from the permanent Luke McRedmond facility and posts installation or access changes. Read the current update before choosing an entrance or arranging an off-leash visit. Temporary work may affect only part of a park, so use the city's specific access notice rather than assuming either full closure or unrestricted access.",
+        "sources": [
+          "https://www.letsconnectredmond.com/dogpark"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Redmond direct pet-license purchases?",
+        "answer": "Redmond links the Regional Animal Services of King County online system and lists local walk-in locations. Confirm your address and the current counter service before visiting.",
+        "sources": [
+          "https://www.redmond.gov/678/Pet-Licenses",
+          "https://www.letsconnectredmond.com/dogpark"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.redmond.gov/678/Pet-Licenses",
+        "label": "Use the regional pet record after a move or travel change"
+      },
+      {
+        "url": "https://www.letsconnectredmond.com/dogpark",
+        "label": "Check the city’s dog-park project updates"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Marysville": {
+    "intro": "Marysville offers free lifetime licenses for spayed or neutered dogs and cats, with proof of the procedure required. Intact animals use a different annual-license arrangement. Establish whether your home is inside the city before applying, because Snohomish County directs city residents to their municipality's designated animal service rather than treating the entire county as one licensing area.",
+    "sections": [
+      {
+        "heading": "Supply the proof needed for a lifetime license",
+        "text": "The city's animal-license page requests owner contacts, the pet's identifying details and written evidence of spay or neuter to qualify for its lifetime option. Intact animals are not eligible for that category. Prepare the documents before submitting, and use the current fee and replacement-tag information on the city page instead of an old renewal notice for a different type of pet.",
+        "sources": [
+          "https://www.marysvillewa.gov/1441/Apply-for-Animal-Licenses"
+        ]
+      },
+      {
+        "heading": "Check the municipality before selecting animal services",
+        "text": "Snohomish County's agency finder uses an address map and city listings to distinguish unincorporated county coverage from municipal services, including Marysville. Start with the actual residence or incident location when choosing the provider. The county's name on a regional directory does not establish that its unincorporated-area license is the correct registration for a city home.",
+        "sources": [
+          "https://snohomishcountywa.gov/5478/Find-Your-Animal-Services-Agency"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What does Marysville require for its free lifetime pet license?",
+        "answer": "The city limits that category to spayed or neutered dogs and cats and requires written proof of the procedure, along with the application’s owner and pet details.",
+        "sources": [
+          "https://www.marysvillewa.gov/1441/Apply-for-Animal-Licenses",
+          "https://snohomishcountywa.gov/5478/Find-Your-Animal-Services-Agency"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.marysvillewa.gov/1441/Apply-for-Animal-Licenses",
+        "label": "Supply the proof needed for a lifetime license"
+      },
+      {
+        "url": "https://snohomishcountywa.gov/5478/Find-Your-Animal-Services-Agency",
+        "label": "Check the municipality before selecting animal services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Shoreline": {
+    "intro": "Shoreline uses Regional Animal Services of King County for animal control and licensing, while its city page identifies PAWS as the primary shelter and notes that the RASKC shelter may sometimes be used. If your pet is missing, ask which facility received it instead of assuming the officer's regional agency name tells you the shelter destination.",
+    "sections": [
+      {
+        "heading": "Confirm the shelter destination on a lost-pet search",
+        "text": "Shoreline's Animal Services page distinguishes RASKC field services from its primary PAWS shelter arrangement. Contact the listed service with the found or last-seen location and check the relevant shelter records. Ask where an animal was taken before arranging transport; the city page expressly notes that more than one shelter can be involved.",
+        "sources": [
+          "https://www.shorelinewa.gov/services/animal-services"
+        ]
+      },
+      {
+        "heading": "Use the park-specific reporting contact",
+        "text": "The city says Shoreline park code-enforcement officers also enforce leash laws in city parks and gives a parks contact for off-leash activity outside designated areas. Use that route for a park-rule concern while following RASKC's animal-control reporting instructions for welfare or other incidents. Keep your own dog leashed outside an approved dog area and carry bags for cleanup.",
+        "sources": [
+          "https://www.shorelinewa.gov/services/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should a Shoreline missing-pet search check only RASKC’s shelter?",
+        "answer": "Shoreline’s page identifies PAWS as its primary shelter and says RASKC’s shelter may also be used. Contact the service and confirm where a particular animal was taken.",
+        "sources": [
+          "https://www.shorelinewa.gov/services/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.shorelinewa.gov/services/animal-services",
+        "label": "Confirm the shelter destination on a lost-pet search"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sammamish": {
+    "intro": "Sammamish directs animal-abuse, hoarding and noisy-animal concerns to Regional Animal Services of King County. Its local pet-waste guidance adds a practical everyday task: bag waste and put it in the trash so rainfall does not carry it into streams and lakes. Animal reporting and ordinary neighborhood cleanup are different responsibilities with different next steps.",
+    "sections": [
+      {
+        "heading": "Send animal concerns through RASKC",
+        "text": "The city's compliance FAQ specifically refers suspected animal abuse, hoarding and noisy animals to RASKC. Use that animal-service route and provide the location and factual observations. The regional licensing page lists Sammamish among participating cities, but nearby municipalities can use separate providers. Confirm the actual address rather than assuming every Eastside mailing address belongs to the same service.",
+        "sources": [
+          "https://www.sammamish.us/government/community-development/compliance/compliance-help-info/faqs/"
+        ]
+      },
+      {
+        "heading": "Keep waste out of stormwater",
+        "text": "Sammamish explains that rain can move pet waste through storm drains to nearby streams and lakes. Its disposal guidance is to bag dog waste or kitty litter securely and place it in the garbage. Carry bags even on a short neighborhood walk and collect yard waste promptly; a backyard pile can also become a runoff source when the weather changes.",
+        "sources": [
+          "https://www.sammamish.us/our-community/environment-sustainability/help-keep-clean/pet-waste/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who does Sammamish identify for a noisy-animal or animal-welfare concern?",
+        "answer": "The city compliance FAQ directs noisy animals, suspected abuse and hoarding concerns to Regional Animal Services of King County.",
+        "sources": [
+          "https://www.sammamish.us/government/community-development/compliance/compliance-help-info/faqs/",
+          "https://www.sammamish.us/our-community/environment-sustainability/help-keep-clean/pet-waste/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sammamish.us/government/community-development/compliance/compliance-help-info/faqs/",
+        "label": "Send animal concerns through RASKC"
+      },
+      {
+        "url": "https://www.sammamish.us/our-community/environment-sustainability/help-keep-clean/pet-waste/",
+        "label": "Keep waste out of stormwater"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Richland": {
+    "intro": "Richland participates in Tri-Cities Animal Services and says a general animal license is not required for pets. Use the city-specific rule rather than assuming a shared shelter creates the same licensing requirement in Pasco, Richland and Kennewick. Richland's customer-service guidance also separates deceased domestic animals in public rights-of-way from wildlife and privately owned pets.",
+    "sections": [
+      {
+        "heading": "Use the Tri-Cities service with Richland’s local rules",
+        "text": "Richland's licensing page states that pet licensing is not required and refers animal-control issues to Tri-Cities Animal Services. The operator confirms that its authority comprises Richland, Pasco and Kennewick and links each city's rules. Check the local page when moving across city boundaries; a shelter partnership and a municipal licensing policy answer different questions.",
+        "sources": [
+          "https://www.richlandwa.gov/residents/customer-service/animal-licensing-not-required"
+        ]
+      },
+      {
+        "heading": "Describe location and species for deceased-animal requests",
+        "text": "Richland's customer-service FAQ assigns deceased cats and dogs in the public right-of-way to Tri-City Animal Control Services. It separates wildlife creating a roadway hazard from wildlife elsewhere and directs an owner with a deceased pet on private property to a veterinarian or pet-cremation service. Give those details when asking for help rather than expecting one street-pickup service to cover every situation.",
+        "sources": [
+          "https://www.richlandwa.gov/residents/customer-service/frequently-asked-questions"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Richland require the same ordinary pet license as Pasco?",
+        "answer": "Richland’s own page states that general pet licensing is not required. Use the requirements for the actual city of residence even though the cities share animal services.",
+        "sources": [
+          "https://www.richlandwa.gov/residents/customer-service/animal-licensing-not-required",
+          "https://www.richlandwa.gov/residents/customer-service/frequently-asked-questions"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.richlandwa.gov/residents/customer-service/animal-licensing-not-required",
+        "label": "Use the Tri-Cities service with Richland’s local rules"
+      },
+      {
+        "url": "https://www.richlandwa.gov/residents/customer-service/frequently-asked-questions",
+        "label": "Describe location and species for deceased-animal requests"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lakewood": {
+    "intro": "Lakewood shares animal-control officers with DuPont and Steilacoom and contracts shelter care to Tacoma-Pierce County Humane Society. Start with Lakewood's hotline, reporting app or online service for a local field concern. If your pet is already missing, also check the contracted shelter rather than expecting an animal-control administrative office to hold every collected animal.",
+    "sections": [
+      {
+        "heading": "Use the city report options for a field response",
+        "text": "Lakewood's page lists an animal-control hotline, MyLakewood311 and an online reporting system. Its officers cover several neighboring jurisdictions and address welfare, stray and nuisance concerns. Provide the exact location and the nature of the problem. The city gives separate emergency instructions for immediate danger or injured animals, so read the current route when the situation is urgent.",
+        "sources": [
+          "https://cityoflakewood.us/police-homepage/animal-control-2/"
+        ]
+      },
+      {
+        "heading": "Arrange the shelter step before transporting an animal",
+        "text": "The city identifies the Humane Society on Center Street in Tacoma for contracted shelter care and notes a transport cutoff for officer pickups. Ask staff about the appropriate next step if you find a stray late in the day. Ordinary wildlife concerns use a separate Fish and Wildlife referral, while the city's own response to wildlife on private property is limited to the conditions it lists.",
+        "sources": [
+          "https://cityoflakewood.us/police-homepage/animal-control-2/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which shelter does Lakewood identify for lost-animal care?",
+        "answer": "Lakewood says it contracts with Tacoma-Pierce County Humane Society for shelter care and links its lost-and-found information.",
+        "sources": [
+          "https://cityoflakewood.us/police-homepage/animal-control-2/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cityoflakewood.us/police-homepage/animal-control-2/",
+        "label": "Use the city report options for a field response"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lacey": {
+    "intro": "Lacey uses Joint Animal Services with Olympia, Tumwater and unincorporated Thurston County. That shared provider still has different city and county licensing rules: dogs and cats inside Lacey city limits need licenses, while county cat licensing is voluntary. Confirm the actual address before selecting a license category or reporting an animal concern.",
+    "sections": [
+      {
+        "heading": "Use the shared service Lacey identifies",
+        "text": "Lacey's animal-services page links Joint Animal Services for adoption, lost-and-found, pet licensing and surrender information. Select the service that matches your task and check the current visit arrangements before going to the facility. A request about a missing pet needs identifying details and a last-seen location; it is different from reserving an adoption visit or discussing an owned-animal surrender.",
+        "sources": [
+          "https://cityoflacey.org/departments/animal-services/"
+        ]
+      },
+      {
+        "heading": "Choose the city license category",
+        "text": "Joint Animal Services says Lacey requires dog and cat licenses and offers online, mailed and in-person purchase routes. Its page also describes discounts with documentation requirements. Use the actual jurisdiction on the application and gather any spay/neuter or eligibility record before submitting. Having a Lacey mailing address does not by itself settle whether a home is inside city limits.",
+        "sources": [
+          "https://jointanimalservices.org/licensing/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a cat license optional inside Lacey?",
+        "answer": "Joint Animal Services says cats and dogs within Lacey city limits require licenses. It describes voluntary cat licensing for unincorporated Thurston County separately.",
+        "sources": [
+          "https://cityoflacey.org/departments/animal-services/",
+          "https://jointanimalservices.org/licensing/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cityoflacey.org/departments/animal-services/",
+        "label": "Use the shared service Lacey identifies"
+      },
+      {
+        "url": "https://jointanimalservices.org/licensing/",
+        "label": "Choose the city license category"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Olympia": {
+    "intro": "Olympia participates in Joint Animal Services, the regional provider also serving Lacey, Tumwater and unincorporated Thurston County. Its licensing page covers dogs and cats in the city and separately notes Olympia potbellied-pig licensing. Read the category for your actual residence and animal rather than applying the unincorporated county's cat rules to an Olympia home.",
+    "sections": [
+      {
+        "heading": "Identify the city on the regional application",
+        "text": "Joint Animal Services requires dog and cat licenses for Olympia city residents and lists a further city requirement for potbellied pigs. It distinguishes those rules from neighboring jurisdictions. Use the correct residence category and ask staff about the documentation for your animal. A regional provider can administer several different local requirements without making every pet category uniform across its service area.",
+        "sources": [
+          "https://jointanimalservices.org/licensing/"
+        ]
+      },
+      {
+        "heading": "Choose the regional resource for the task",
+        "text": "The service partnership's municipal information links separate adoption, lost-and-found, licensing and surrender resources. For a missing animal, use the lost-pet channel and check current shelter records; for an animal you own and need to rehome, discuss intake arrangements before arrival. Those contacts help staff plan the service, and an adoption opening time alone does not establish surrender availability.",
+        "sources": [
+          "https://cityoflacey.org/departments/animal-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Joint Animal Services publish a special Olympia licensing category beyond cats and dogs?",
+        "answer": "Yes. Its licensing page separately notes that potbellied pigs within Olympia city limits must also be licensed. Check the current application instructions for the animal involved.",
+        "sources": [
+          "https://jointanimalservices.org/licensing/",
+          "https://cityoflacey.org/departments/animal-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://jointanimalservices.org/licensing/",
+        "label": "Identify the city on the regional application"
+      },
+      {
+        "url": "https://cityoflacey.org/departments/animal-services/",
+        "label": "Choose the regional resource for the task"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bothell": {
+    "intro": "Bothell provides municipal animal services and licenses dogs and cats through its own DocuPet partnership. Check city limits before using a county application, especially around Bothell's county boundary. The city also has specific disposal guidance for dog waste: put it in the garbage, even when the bag is marketed as compostable.",
+    "sections": [
+      {
+        "heading": "Use Bothell’s local license and dispatch routes",
+        "text": "Bothell's animal-services page describes municipal responses to cruelty, barking, stray and dangerous animals and links its DocuPet licensing. It provides non-emergency dispatch for an officer response. Choose between a license-record task and a field-service request, and give the full incident location rather than assuming the county shown in a postal address determines the responding animal agency.",
+        "sources": [
+          "https://www.bothellwa.gov/283/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Keep dog waste out of the organics bin",
+        "text": "Bothell explains that pet waste can reach streams through untreated stormwater and says it does not belong in residential compost or the organics container. That applies even when a waste bag is labeled biodegradable or compostable. Bag it and use the garbage route; a special bag does not change the city's disposal instructions or make the material suitable for garden compost.",
+        "sources": [
+          "https://bothellwa.gov/567/Pet-Waste"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Bothell dog waste go in an organics bin if the bag is compostable?",
+        "answer": "The city says no. Pet waste belongs in the garbage, and compostable or biodegradable bag labeling does not change that instruction.",
+        "sources": [
+          "https://www.bothellwa.gov/283/Animal-Services",
+          "https://bothellwa.gov/567/Pet-Waste"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bothellwa.gov/283/Animal-Services",
+        "label": "Use Bothell’s local license and dispatch routes"
+      },
+      {
+        "url": "https://bothellwa.gov/567/Pet-Waste",
+        "label": "Keep dog waste out of the organics bin"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Burien": {
+    "intro": "Burien contracts animal care and control to C.A.R.E.S., which also operates its shelter. Use the city's local pet-license and lost-and-found links rather than a general King County licensing assumption. Burien's page describes a first-time ride-home benefit for a found pet wearing a current city license, making an up-to-date local tag useful beyond paperwork.",
+    "sections": [
+      {
+        "heading": "Use C.A.R.E.S. for the Burien animal-service route",
+        "text": "The city identifies C.A.R.E.S. for dangerous-dog and bite reports, stray-dog impound, domestic-animal rescue and animal-code work. Its page separates lost-pet, found-pet and license links. Give the incident location and explain the task so a shelter search, an owner reclaim and a field report are not confused. The listed rescue role covers domestic animals rather than wildlife.",
+        "sources": [
+          "https://www.burienwa.gov/residents/public_safety/animal_care_control"
+        ]
+      },
+      {
+        "heading": "Keep the city tag and contact details current",
+        "text": "Burien says a lost pet wearing a current city license can receive a first-time free ride home. That depends on having traceable local identification, so update the owner record after a move or phone change and keep the tag attached. Ask about current reclaim requirements and fees if an animal has already been impounded; the ride-home description is not a promise that every shelter visit is free.",
+        "sources": [
+          "https://www.burienwa.gov/residents/public_safety/animal_care_control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Burien use C.A.R.E.S. for animal control as well as shelter care?",
+        "answer": "Yes. The city identifies C.A.R.E.S. as its animal-control contractor and says it also operates an animal shelter.",
+        "sources": [
+          "https://www.burienwa.gov/residents/public_safety/animal_care_control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.burienwa.gov/residents/public_safety/animal_care_control",
+        "label": "Use C.A.R.E.S. for the Burien animal-service route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

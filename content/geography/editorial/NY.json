@@ -1,0 +1,491 @@
+{
+  "New York City": {
+    "intro": "New York City offers a useful distinction when a dog is found: a city license tag can be checked through Dog eLocator, while Animal Care Centers of NYC provides a broader lost-and-found reporting route. Use the tag number if available, and search ACC’s current records rather than waiting for an animal to appear as adoptable.",
+    "sections": [
+      {
+        "heading": "Check a city tag through eLocator",
+        "text": "NYC Health links Dog eLocator for dogs carrying a city license tag. That is a municipal tag lookup, not a microchip search; read the number on the tag and follow the city tool’s instructions.",
+        "sources": [
+          "https://www.nyc.gov/site/doh/services/lost-and-found-pets.page"
+        ]
+      },
+      {
+        "heading": "Report and search through ACC",
+        "text": "City guidance recommends filing a lost report and checking ACC for new arrivals. A shelter visit may also be needed. Use current ACC location information before travel because a report is not confirmation that a pet is at a particular center.",
+        "sources": [
+          "https://www.nyc.gov/site/doh/services/lost-and-found-pets.page",
+          "https://portal.311.nyc.gov/article/?kanumber=KA-02852"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Dog eLocator a microchip database?",
+        "answer": "No. NYC’s eLocator starts with the number on a city dog-license tag; ACC’s lost-and-found service covers the broader missing-pet task.",
+        "sources": [
+          "https://www.nyc.gov/site/doh/services/lost-and-found-pets.page"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nyc.gov/site/doh/services/lost-and-found-pets.page",
+        "label": "NYC Health — lost and found pets"
+      },
+      {
+        "url": "https://portal.311.nyc.gov/article/?kanumber=KA-02852",
+        "label": "NYC311 — lost or found pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Buffalo": {
+    "intro": "Buffalo operates a municipal animal shelter and publishes dog licensing separately through the city. A shelter adoption does not replace the registration task for a resident’s dog. Use the shelter’s own adoption information for animals in care and the city’s licensing requirements when preparing the dog’s household paperwork.",
+    "sections": [
+      {
+        "heading": "Use the municipal shelter listing",
+        "text": "Buffalo’s Adopt a Pet page identifies the City of Buffalo Animal Shelter. Confirm the individual animal and the current adoption arrangements there rather than assuming a listing from a different Erie County organization describes the city shelter.",
+        "sources": [
+          "https://www.buffalony.gov/521/Adopt-a-Pet"
+        ]
+      },
+      {
+        "heading": "Check dog licensing by age",
+        "text": "Buffalo’s licensing page says city dogs four months or older must be licensed. Follow its current application and documentation instructions; a veterinary vaccination record and a municipal license are related but different records.",
+        "sources": [
+          "https://www.buffalony.gov/289/Dog-Licensing-Requirements"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Buffalo publish a city dog-license requirement?",
+        "answer": "Yes. The city’s Dog Licensing Requirements page covers dogs four months of age or older within Buffalo.",
+        "sources": [
+          "https://www.buffalony.gov/289/Dog-Licensing-Requirements"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.buffalony.gov/521/Adopt-a-Pet",
+        "label": "City of Buffalo Animal Shelter | Buffalo, NY"
+      },
+      {
+        "url": "https://www.buffalony.gov/289/Dog-Licensing-Requirements",
+        "label": "Dog Licensing Requirements | Buffalo, NY"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Yonkers": {
+    "intro": "Yonkers Animal Shelter uses an adoption application to understand the prospective household and experience with pets. That review helps staff consider a suitable placement; an online photograph is only a starting point. Contact the municipal shelter about the specific animal before planning a visit or assuming an application guarantees availability.",
+    "sections": [
+      {
+        "heading": "Make the household information useful",
+        "text": "Yonkers explains that its application informs placement decisions. Describe the household and your animal experience accurately, including factors staff need to discuss before a pet joins the home.",
+        "sources": [
+          "https://www.yonkersny.gov/441/Adoption"
+        ]
+      },
+      {
+        "heading": "Check the municipal source for available animals",
+        "text": "The city shelter page links adoptable pets on Petfinder. Confirm directly with Yonkers staff that the animal is still available and ask which application or meeting step comes next.",
+        "sources": [
+          "https://www.yonkersny.gov/440/Animal-Shelter",
+          "https://www.yonkersny.gov/441/Adoption"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does the Yonkers application ask about my household?",
+        "answer": "The city says that information and the applicant’s animal experience help shelter staff place pets in suitable homes.",
+        "sources": [
+          "https://www.yonkersny.gov/441/Adoption"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.yonkersny.gov/440/Animal-Shelter",
+        "label": "Animal Shelter | Yonkers, NY"
+      },
+      {
+        "url": "https://www.yonkersny.gov/441/Adoption",
+        "label": "Adoption | Yonkers, NY"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rochester": {
+    "intro": "Rochester Animal Services provides field animal control for the City of Rochester and directs lost-or-found pet questions through Animal Services or 311. Its published approach includes helping an animal get home without entering the shelter when appropriate. Begin with that local guidance rather than assuming every found pet needs immediate shelter transport.",
+    "sections": [
+      {
+        "heading": "Ask 311 about a found pet",
+        "text": "The city specifically identifies 311 and Animal Services as sources of lost-and-found guidance. Give the location, the animal’s identifying details and whether it is contained so staff can explain the appropriate next step.",
+        "sources": [
+          "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/rochester-animal-services-animal-control"
+        ]
+      },
+      {
+        "heading": "Bat concerns use a different public-health route",
+        "text": "Rochester’s field-service list distinguishes ordinary animal bites and scratches from bat matters, which it directs to Monroe County Health Department. Describe the species involved when reporting an exposure; do not treat every incident as a routine shelter question.",
+        "sources": [
+          "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/rochester-animal-services-animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Rochester help a found animal return home without shelter admission?",
+        "answer": "Its field-services page expressly describes that possibility and directs owners and finders to 311 or Animal Services for guidance.",
+        "sources": [
+          "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/rochester-animal-services-animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofrochester.gov/departments/department-recreation-and-human-services-drhs/rochester-animal-services-animal-control",
+        "label": "Rochester Animal Services: Animal Control & Community Outreach | City of Rochester, New York"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Syracuse": {
+    "intro": "Syracuse’s Dog Resources page brings together city-linked adoption partners and separate community support organizations. The city asks residents to contact individual groups about their programs. Use that distinction when you need financial help, rescue information or an adoption conversation; a place in the directory does not mean every organization performs the same municipal function.",
+    "sections": [
+      {
+        "heading": "Contact the provider for its actual program",
+        "text": "The city notes that its contracted adoption partners are distinct from other listed groups. Confirm the animal and the service directly with the organization rather than treating the whole resource page as a single intake desk.",
+        "sources": [
+          "https://www.syr.gov/Living/Knowing-the-Rules/What-to-Know-About-Dogs/Dog-Resources"
+        ]
+      },
+      {
+        "heading": "Look for help with the specific barrier",
+        "text": "Syracuse lists Shamrock Animal Fund among resources for owners facing veterinary-cost constraints. Ask the named program about its current eligibility and process; a directory mention does not guarantee funding for an individual bill.",
+        "sources": [
+          "https://www.syr.gov/Living/Knowing-the-Rules/What-to-Know-About-Dogs/Dog-Resources"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does being listed on Syracuse’s resource page mean a group is a city adoption contractor?",
+        "answer": "No. The city distinguishes contracted adoption partners and encourages direct questions to the individual organizations.",
+        "sources": [
+          "https://www.syr.gov/Living/Knowing-the-Rules/What-to-Know-About-Dogs/Dog-Resources"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.syr.gov/Living/Knowing-the-Rules/What-to-Know-About-Dogs/Dog-Resources",
+        "label": "Dog Resources – City of Syracuse"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Albany": {
+    "intro": "Albany’s municipal Animal Control contact and Mohawk Hudson Humane Society’s regional agency directory are useful first stops for an animal incident. The humane society directs stray or injured-animal reports to the local officer or police department. Identify Albany city as the incident location rather than selecting an officer from another Albany County municipality.",
+    "sections": [
+      {
+        "heading": "Use the city entry, not the county name alone",
+        "text": "The humane society’s directory lists local animal agencies separately and includes City Albany. Give the actual city or town where the animal is located so the report reaches the service responsible for that place.",
+        "sources": [
+          "https://www.albanyny.gov/352/Animal-Control",
+          "https://mohawkhumane.org/local-animal-agencies"
+        ]
+      },
+      {
+        "heading": "A shelter contact is not officer dispatch",
+        "text": "Mohawk Hudson directs reports of stray or injured animals to local animal control or police. Ask the responding service about the receiving destination rather than assuming a direct shelter message sends an officer.",
+        "sources": [
+          "https://mohawkhumane.org/local-animal-agencies"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I call a regional shelter to request an Albany officer response?",
+        "answer": "Mohawk Hudson’s agency directory directs stray or injured-animal reports to local Animal Control or police; Albany also publishes its municipal contact.",
+        "sources": [
+          "https://www.albanyny.gov/352/Animal-Control",
+          "https://mohawkhumane.org/local-animal-agencies"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.albanyny.gov/352/Animal-Control",
+        "label": "Albany — Animal Control"
+      },
+      {
+        "url": "https://mohawkhumane.org/local-animal-agencies",
+        "label": "Mohawk Hudson Humane Society — municipal agency directory"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "New Rochelle": {
+    "intro": "New Rochelle’s dog-license process distinguishes new applications from renewals and asks new applicants for residency evidence as well as veterinary records. Keep the owner’s name consistent across the documents. The city offers in-person and mail instructions, so choose the appropriate route before assembling the application.",
+    "sections": [
+      {
+        "heading": "Bring proof of residency for a new license",
+        "text": "The city lists documents such as a utility bill or lease/mortgage statement, along with current rabies evidence and applicable spay/neuter documentation. A pet’s veterinary record alone does not establish the applicant’s New Rochelle residence.",
+        "sources": [
+          "https://newrochelleny.gov/364/Dog-Licenses"
+        ]
+      },
+      {
+        "heading": "Use the renewal paperwork for an existing license",
+        "text": "New Rochelle provides a separate renewal list, including the mailed renewal application and updated rabies evidence if the prior certificate has expired. Check which records the clerk already has before sending an incomplete renewal.",
+        "sources": [
+          "https://newrochelleny.gov/364/Dog-Licenses"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does New Rochelle ask for residence evidence on a new dog license?",
+        "answer": "Yes. Its new-license instructions list proof of residency alongside the animal’s veterinary documentation.",
+        "sources": [
+          "https://newrochelleny.gov/364/Dog-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://newrochelleny.gov/364/Dog-Licenses",
+        "label": "New Rochelle — dog-license documents and renewal routes"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mount Vernon": {
+    "intro": "Mount Vernon’s published dog-license instructions place the application with the City Clerk and ask residents to schedule an appointment. Prepare a current rabies certificate and, where applicable, proof of spay or neuter. Check with the clerk before traveling so the appointment arrangement and required records are confirmed for your application.",
+    "sections": [
+      {
+        "heading": "Arrange the clerk visit",
+        "text": "The city’s dog-license flyer states that licenses are issued by appointment. Use the clerk contact shown in the current official document rather than assuming general City Hall opening hours mean licensing is available without notice.",
+        "sources": [
+          "https://www.pd.cmvny.com/DocumentCenter/View/3058/Dog-License-Flyer-PDF"
+        ]
+      },
+      {
+        "heading": "Check the vaccination record details",
+        "text": "Mount Vernon’s instructions specify a certificate including vaccine information, veterinarian identification and the vaccination’s date and duration. Ask the veterinary office for a complete certificate if you only have a receipt or tag.",
+        "sources": [
+          "https://www.pd.cmvny.com/DocumentCenter/View/3058/Dog-License-Flyer-PDF"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a rabies tag alone the document requested by Mount Vernon?",
+        "answer": "The city asks for a current rabies vaccination certificate with the specified vaccine and veterinary details.",
+        "sources": [
+          "https://www.pd.cmvny.com/DocumentCenter/View/3058/Dog-License-Flyer-PDF"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pd.cmvny.com/DocumentCenter/View/3058/Dog-License-Flyer-PDF",
+        "label": "Mount Vernon — official dog-license instructions"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Schenectady": {
+    "intro": "Schenectady’s reclaim process involves both Mohawk Hudson Humane Society and the City Clerk. First identify the dog with the humane society; if it is your dog, the city directs licensing and redemption-payment steps through the clerk. A shelter match is therefore the beginning of reclaim, not necessarily permission to collect the dog immediately.",
+    "sections": [
+      {
+        "heading": "Confirm the dog before visiting the clerk",
+        "text": "The city directs owners to Mohawk Hudson’s stray listings and asks them to identify the dog with the humane society. Check regularly, since new animals may appear after the first search.",
+        "sources": [
+          "https://www.cityofschenectady.gov/173/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Complete the municipal release steps",
+        "text": "Schenectady says owners then bring rabies proof to the City Clerk, obtain a license if needed and pay the applicable redemption charges. Confirm completion before making a collection trip to the receiving shelter.",
+        "sources": [
+          "https://www.cityofschenectady.gov/173/Animal-Control",
+          "https://www.cityofschenectady.gov/227/Dog-License-Application"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I go straight to the shelter after finding my dog online?",
+        "answer": "Schenectady’s instructions include City Clerk licensing and redemption steps after the humane society confirms the animal.",
+        "sources": [
+          "https://www.cityofschenectady.gov/173/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofschenectady.gov/173/Animal-Control",
+        "label": "Animal Control | Schenectady, NY"
+      },
+      {
+        "url": "https://www.cityofschenectady.gov/227/Dog-License-Application",
+        "label": "Dog License Application | Schenectady, NY"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Utica": {
+    "intro": "Utica’s municipal animal-control service and City Clerk perform different jobs. The clerk publishes dog-license forms and instructions, including in-person, mail and City Hall drop-box application routes. Use Animal Control for an animal incident and the clerk’s current paperwork for registration rather than expecting an enforcement report to create a license.",
+    "sections": [
+      {
+        "heading": "Prepare the annual license application",
+        "text": "Utica’s official instructions cover resident dogs four months or older and require current rabies documentation. Use the application linked by the clerk and check the complete supporting-document list before submitting it.",
+        "sources": [
+          "https://www.cityofutica.com/Assets/Departments/City-Clerk/Forms/2024/Dog%20License%20Instructions_.pdf"
+        ]
+      },
+      {
+        "heading": "Animal Control is the enforcement service",
+        "text": "Utica describes its department as responsible for animal-welfare and municipal animal-law enforcement. That service is separate from the clerk’s administrative processing of license applications.",
+        "sources": [
+          "https://cityofutica.com/how-do-i/animal-control/index"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Utica license applications use the City Hall drop box?",
+        "answer": "The clerk’s published instructions list the City Hall drop box alongside in-person and mailed applications.",
+        "sources": [
+          "https://www.cityofutica.com/Assets/Departments/City-Clerk/Forms/2024/Dog%20License%20Instructions_.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofutica.com/Assets/Departments/City-Clerk/Forms/2024/Dog%20License%20Instructions_.pdf",
+        "label": "Utica City Clerk — dog-license instructions"
+      },
+      {
+        "url": "https://cityofutica.com/how-do-i/animal-control/index",
+        "label": "Utica — Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "White Plains": {
+    "intro": "White Plains issues a numbered metal tag with a dog’s paper license. The city says the tag’s found-dog phone number reaches police, giving a finder a route back to the owner. Treat the registration and the tag worn by the dog as complementary parts of local identification, especially after moving or adding a new pet.",
+    "sections": [
+      {
+        "heading": "Keep the numbered tag with the dog",
+        "text": "The clerk’s licensing page explains how the tag directs a finder to the Police Department. Check that the dog is wearing the correct tag rather than storing all the identification only with household paperwork.",
+        "sources": [
+          "https://www.cityofwhiteplains.com/380/Dog-Licenses"
+        ]
+      },
+      {
+        "heading": "Use the City Clerk for application questions",
+        "text": "White Plains links its dog-license application and gives a clerk contact for questions. Start there for a new registration or a change in the household instead of asking an unrelated regional rescue to complete city paperwork.",
+        "sources": [
+          "https://www.cityofwhiteplains.com/380/Dog-Licenses"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does the phone number on a White Plains dog-license tag lead?",
+        "answer": "The city says it connects a finder to the Police Department for help returning the dog.",
+        "sources": [
+          "https://www.cityofwhiteplains.com/380/Dog-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofwhiteplains.com/380/Dog-Licenses",
+        "label": "White Plains — dog licenses and identification tags"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hempstead": {
+    "intro": "This guide covers the Incorporated Village of Hempstead, which is distinct from the larger Town of Hempstead. The village publishes its own municipal contacts, while the town maintains a wider dog-park directory. Confirm the jurisdiction and the particular park’s access rules before assuming a resource labeled “Hempstead” applies to your household.",
+    "sections": [
+      {
+        "heading": "Know which Hempstead is named",
+        "text": "The village’s official site identifies it as the Incorporated Village of Hempstead. Use that municipal identity when asking about an address or local service; the similarly named town has a broader geographic remit.",
+        "sources": [
+          "https://www.villageofhempstead.org/"
+        ]
+      },
+      {
+        "heading": "Check the individual dog park before travel",
+        "text": "The town’s directory lists parks beyond the village, including Newbridge Road Park in Bellmore, and describes separate small- and large-dog areas. Verify residency or membership rules for the chosen site rather than treating the directory as unrestricted village park access.",
+        "sources": [
+          "https://hempsteadny.gov/269/Dog-Parks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are the village and Town of Hempstead the same government?",
+        "answer": "No. The village identifies itself separately, and the town publishes its own broader facilities directory. Confirm the service jurisdiction for your address.",
+        "sources": [
+          "https://www.villageofhempstead.org/",
+          "https://hempsteadny.gov/269/Dog-Parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.villageofhempstead.org/",
+        "label": "Incorporated Village of Hempstead — official municipal site"
+      },
+      {
+        "url": "https://hempsteadny.gov/269/Dog-Parks",
+        "label": "Town of Hempstead — dog-park directory"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Troy": {
+    "intro": "Troy’s City Clerk accepts dog-license applications in person or by mail. The city asks for the completed application, owner identification and veterinary documentation, with the license and tag mailed back after a mailed application is processed. Gather those records before applying rather than assuming a rabies tag alone is the city license.",
+    "sections": [
+      {
+        "heading": "Check the complete packet",
+        "text": "Troy lists owner identification, current rabies evidence and proof of spay or neuter among its application materials. Its page also describes details expected on the vaccination certificate, so ask for a full veterinary record if yours is incomplete.",
+        "sources": [
+          "https://troyny.gov/166/Dog-Licenses"
+        ]
+      },
+      {
+        "heading": "Use the mailing route when appropriate",
+        "text": "The city explicitly offers mail as an alternative to a clerk visit. Follow the current application and payment instructions and allow for processing and return of the paper license and dog tag.",
+        "sources": [
+          "https://troyny.gov/166/Dog-Licenses"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I apply for Troy’s dog license by mail?",
+        "answer": "Yes. Troy’s City Clerk publishes mail and in-person application routes and says mailed applications receive the license and tag by return mail.",
+        "sources": [
+          "https://troyny.gov/166/Dog-Licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://troyny.gov/166/Dog-Licenses",
+        "label": "Dog Licenses | Troy, NY"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

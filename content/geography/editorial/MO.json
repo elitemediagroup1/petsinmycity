@@ -1,0 +1,526 @@
+{
+  "Kansas City": {
+    "intro": "Kansas City, Missouri separates municipal field enforcement from shelter operations. The city’s Neighborhood Services Animal Services Division handles reports through 311 or myKCMO, while KC Pet Project manages the municipal shelter at the KC Campus for Animal Care. Use the right channel for an officer request versus a missing-pet search.",
+    "sections": [
+      {
+        "heading": "Keep the report number",
+        "text": "The city asks people reporting an animal violation to provide the incident address or cross street and a detailed description, then retain the case or activity number. That reference helps with follow-up through 311 or myKCMO. An adoption inquiry to KC Pet Project is not the same as opening a municipal enforcement case.",
+        "sources": [
+          "https://www.kcmo.gov/city-hall/departments/neighborhood-services/animal-services"
+        ]
+      },
+      {
+        "heading": "Check admissions for a missing pet",
+        "text": "KCMO directs owners of possibly impounded pets to the KC Campus for Animal Care’s admissions service on Elmwood Avenue. Its admission and adoption schedules are separate. Check the found-animal information and contact admissions rather than searching only pets already available for adoption or using Kansas City, Kansas’s different agency.",
+        "sources": [
+          "https://www.kcmo.gov/city-hall/departments/neighborhood-services/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does KC Pet Project handle KCMO animal enforcement reports?",
+        "answer": "The city identifies its own Animal Services Division for enforcement through 311 or myKCMO; KC Pet Project manages the municipal shelter.",
+        "sources": [
+          "https://www.kcmo.gov/city-hall/departments/neighborhood-services/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.kcmo.gov/city-hall/departments/neighborhood-services/animal-services",
+        "label": "Kansas City — Keep the report number"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Louis": {
+    "intro": "St. Louis city animal shelter operations are managed by CARE STL under the city’s Animal Care and Control system. Keep St. Louis City separate from St. Louis County when choosing a receiving shelter or filing a report. The shared regional name does not make the city and county animal-service agencies interchangeable.",
+    "sections": [
+      {
+        "heading": "Check the city shelter’s lost-pet route",
+        "text": "The city Animal Care Center page identifies CARE STL as its facility operator and points owners toward lost-pet reporting. Use the city shelter’s found-animal information as well as a report with identifying details. A pet currently held for its family may not appear among animals already available for adoption.",
+        "sources": [
+          "https://www.ci.st-louis.mo.us/government/departments/health/animal-care-control/shelter.cfm",
+          "https://www.icarestl.org/lostandfoundpets/lostpets"
+        ]
+      },
+      {
+        "heading": "Record the actual find location",
+        "text": "When contacting a shelter, identify whether the animal was found in St. Louis City or outside it. CARE STL describes its city open-admission role, while the city’s directory also lists other area agencies. Use those as different contacts in a wider search rather than treating every metropolitan shelter as the same intake system.",
+        "sources": [
+          "https://www.icarestl.org/",
+          "https://www.ci.st-louis.mo.us/government/departments/health/animal-care-control/shelter.cfm"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is St. Louis City’s shelter the same service as St. Louis County Animal Care and Control?",
+        "answer": "No. The city identifies its shelter operator as CARE STL and lists county and other area services separately. Choose the route for the actual incident location.",
+        "sources": [
+          "https://www.ci.st-louis.mo.us/government/departments/health/animal-care-control/shelter.cfm"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ci.st-louis.mo.us/government/departments/health/animal-care-control/shelter.cfm",
+        "label": "St. Louis — Check the city shelter’s lost-pet route"
+      },
+      {
+        "url": "https://www.icarestl.org/lostandfoundpets/lostpets",
+        "label": "St. Louis — Check the city shelter’s lost-pet route"
+      },
+      {
+        "url": "https://www.icarestl.org/",
+        "label": "St. Louis — Record the actual find location"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Springfield": {
+    "intro": "Springfield’s municipal shelter does not directly adopt animals to the public. It holds animals found inside city limits for reunion or transfer to rescue partners, which then arrange adoption or fostering. Use the shelter’s animal gallery and ID number for a missing-pet inquiry rather than treating it as a direct adoption catalog.",
+    "sections": [
+      {
+        "heading": "Keep the animal ID with a reclaim inquiry",
+        "text": "The Springfield-Greene County Animal Shelter asks owners to note the Animal ID from its gallery and use the linked lost-pet or reclaim process. Include photographs and distinctive features. A rescue’s later adoption post is not a replacement for checking an animal still in city custody.",
+        "sources": [
+          "https://www.springfieldmo.gov/5654/Animal-Shelter"
+        ]
+      },
+      {
+        "heading": "Use the correct reporting channel",
+        "text": "Springfield labels its online animal-issue form for non-emergency matters, including lost or found animals and non-urgent city violations. For a recurring problem, staff may need a witness statement or other evidence when an officer does not see the behavior. Explain the actual event rather than assuming a form guarantees immediate enforcement.",
+        "sources": [
+          "https://www.springfieldmo.gov/6167/Report-an-Animal-Issue"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I adopt directly from Springfield Animal Control?",
+        "answer": "The city says Animal Control does not directly adopt out animals. Adoptable animals transfer to community rescue partners, which handle public adoption or fostering.",
+        "sources": [
+          "https://www.springfieldmo.gov/5654/Animal-Shelter"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.springfieldmo.gov/5654/Animal-Shelter",
+        "label": "Springfield — Keep the animal ID with a reclaim inquiry"
+      },
+      {
+        "url": "https://www.springfieldmo.gov/6167/Report-an-Animal-Issue",
+        "label": "Springfield — Use the correct reporting channel"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Columbia": {
+    "intro": "Columbia’s Animal Control information includes both an impounded-pet search and an identification-based return-home service. Its park rules also contain a detail worth checking: designated leash-free areas do not make established trails leash-free. Keep a leash ready for trail encounters and use the public shelter record when searching for a missing pet.",
+    "sections": [
+      {
+        "heading": "Check the city-linked impound search",
+        "text": "Columbia publishes animals in Animal Control custody through a linked PetPoint service and identifies Central Missouri Humane Society as its housing partner. Ask staff about a possible match and provide usable identification records. The embedded service may display commercial offers; those are separate from the city’s animal-control information.",
+        "sources": [
+          "https://www.como.gov/health/animal-control/"
+        ]
+      },
+      {
+        "heading": "Read the established-trail exception",
+        "text": "Columbia’s leash-free-area page says established trails retain leash requirements even inside otherwise approved areas. It specifies drawing a leashed dog close when another trail user approaches. Plan for the entire route, including the trip outside a fenced section, rather than treating the area’s general name as permission everywhere.",
+        "sources": [
+          "https://www.como.gov/dog-parks-leash-free-areas/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are established trails inside Columbia leash-free areas also off leash?",
+        "answer": "The city’s page explicitly excepts established trails from the leash-free designation. Follow the trail leash and passing rules even within a larger approved area.",
+        "sources": [
+          "https://www.como.gov/dog-parks-leash-free-areas/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.como.gov/health/animal-control/",
+        "label": "Columbia — Check the city-linked impound search"
+      },
+      {
+        "url": "https://www.como.gov/dog-parks-leash-free-areas/",
+        "label": "Columbia — Read the established-trail exception"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Independence": {
+    "intro": "Independence manages the Jackson County Regional Animal Shelter for the city and unincorporated Jackson County. Its lost-pet page separates animals on stray hold from adoptable animals, and tells owners to check both if a pet has been missing beyond the hold stage. Owner surrender follows an application and waitlist process.",
+    "sections": [
+      {
+        "heading": "Search both stages of shelter records",
+        "text": "The city provides separate buttons for stray-hold and adoptable animals. If time has passed, a pet may no longer be shown in the first view. Check both and contact staff with a photograph, chip or tag information and the last-seen location rather than ruling out the shelter after a single search.",
+        "sources": [
+          "https://www.independencemo.gov/government/city-departments/animal-services/lost-found-pets"
+        ]
+      },
+      {
+        "heading": "Discuss support before surrender",
+        "text": "Independence accepts owner surrenders by application and asks people to speak with an admissions counselor about the waitlist. Its page also identifies an on-site pet-food pantry and other assistance resources. If cost is the immediate problem, ask what support is available before assuming shelter admission is the only route.",
+        "sources": [
+          "https://www.independencemo.gov/government/city-departments/animal-services/surrender-pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I search only Independence animals on stray hold?",
+        "answer": "No. The city says owners whose pet has been missing beyond the hold stage should also check animals available for adoption. Use both views and contact staff about a possible match.",
+        "sources": [
+          "https://www.independencemo.gov/government/city-departments/animal-services/lost-found-pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.independencemo.gov/government/city-departments/animal-services/lost-found-pets",
+        "label": "Independence — Search both stages of shelter records"
+      },
+      {
+        "url": "https://www.independencemo.gov/government/city-departments/animal-services/surrender-pet",
+        "label": "Independence — Discuss support before surrender"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lee's Summit": {
+    "intro": "Lee’s Summit Animal Control currently operates by appointment, so arrange a visit before traveling to the shelter. Its licensing choices also differ by pet: a qualifying microchipped, altered animal can use the city’s lifetime-license route, which is available at the shelter or City Hall rather than every ordinary purchase channel.",
+    "sections": [
+      {
+        "heading": "Arrange the service visit",
+        "text": "The city’s Animal Control page explicitly says service is by appointment. Explain whether you need a reclaim, adoption meeting, license or assistance with an animal problem so staff can prepare the right arrangement. An animal’s online listing does not reserve a visit or guarantee that it is still available.",
+        "sources": [
+          "https://cityofls.net/animal-control"
+        ]
+      },
+      {
+        "heading": "Check eligibility for a lifetime license",
+        "text": "Lee’s Summit describes a lifetime city license for pets meeting its microchip and sterilization conditions, and identifies the shelter and City Hall as purchase points. Keep the rabies certificate and altered-status evidence ready. Ask about the current requirement instead of assuming an online annual renewal automatically converts to lifetime registration.",
+        "sources": [
+          "https://cityofls.net/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can every Lee’s Summit pet-license seller issue the lifetime option?",
+        "answer": "The city says lifetime licenses are available only at the Animal Shelter and City Hall. Confirm eligibility and bring the required records.",
+        "sources": [
+          "https://cityofls.net/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cityofls.net/animal-control",
+        "label": "Lee's Summit — Arrange the service visit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "O'Fallon": {
+    "intro": "O’Fallon’s impound-release process has two stops: first obtain the official release from O’Fallon Police Records, then take it to St. Charles County’s Pet Adoption Center. The shelter cannot release the animal without that city form. Confirm the records-office and shelter arrangements before making a reclaim trip.",
+    "sections": [
+      {
+        "heading": "Obtain the police release first",
+        "text": "O’Fallon asks owners for identification and, where available, current rabies proof, along with applicable city payments, before issuing the release. Start with Police Records on Bryan Road. Recognizing your dog at the county shelter is not enough to bypass the city’s required paperwork.",
+        "sources": [
+          "https://www.ofallonmo.gov/departments/police/observant_professional_dedicated/support_division/animal_control_park_patrol.php"
+        ]
+      },
+      {
+        "heading": "Coordinate the receiving-shelter visit",
+        "text": "After obtaining the official release, the city directs owners to the St. Charles County Pet Adoption Center. Ask both offices what records and charges apply and check their current service windows. City records and county shelter tasks may have different hours, so plan the sequence before traveling.",
+        "sources": [
+          "https://www.ofallonmo.gov/departments/police/observant_professional_dedicated/support_division/animal_control_park_patrol.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can O’Fallon’s county receiving shelter release a pet without the city form?",
+        "answer": "The city says the owner must first obtain an impoundment release from O’Fallon Police Records; otherwise the shelter cannot release the animal.",
+        "sources": [
+          "https://www.ofallonmo.gov/departments/police/observant_professional_dedicated/support_division/animal_control_park_patrol.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.ofallonmo.gov/departments/police/observant_professional_dedicated/support_division/animal_control_park_patrol.php",
+        "label": "O'Fallon — Obtain the police release first"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Charles": {
+    "intro": "St. Charles city Animal Control distinguishes wildlife inside a home’s living area from wildlife outdoors in its natural setting. It does not loan wildlife traps or relocate wildlife residents have trapped themselves. Ask for advice before setting a trap; finding a captured wild animal does not create an automatic city pickup arrangement.",
+    "sections": [
+      {
+        "heading": "Clarify the wildlife situation",
+        "text": "The city says it may remove wildlife from a living area but cannot open walls or crawl under buildings, and outdoor injured-wildlife assistance is case-specific. Describe where the animal is and what you can observe. Do not treat an attic, wall cavity and open living room as the same response request.",
+        "sources": [
+          "https://stcharlescitymo.gov/1308/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Keep city pet rules separate from a wildlife request",
+        "text": "St. Charles’ animal-service guidance also describes public leash control and county rabies-registration requirements. Use the city contact for an incident within city limits and ask about the actual animal category. A wildlife-removal contractor and the public domestic-animal service handle different tasks.",
+        "sources": [
+          "https://stcharlescitymo.gov/138/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will St. Charles relocate wildlife I trap myself?",
+        "answer": "Its Animal Control page says it will not relocate wildlife residents have trapped and directs those questions to Missouri conservation authorities. Ask for guidance before trapping.",
+        "sources": [
+          "https://stcharlescitymo.gov/1308/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://stcharlescitymo.gov/1308/Animal-Control",
+        "label": "St. Charles — Clarify the wildlife situation"
+      },
+      {
+        "url": "https://stcharlescitymo.gov/138/Animal-Services",
+        "label": "St. Charles — Keep city pet rules separate from a wildlife request"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Joseph": {
+    "intro": "St. Joseph requires prospective adopters to come to the shelter to meet and adopt; its current policy does not place available animals on hold. That adoption process is separate from checking animals still on stray hold. For a field issue, use Animal Services’ reporting contact and describe the location and immediate risk.",
+    "sections": [
+      {
+        "heading": "Plan the in-person adoption step",
+        "text": "The city describes a conversation-based adoption process and says availability cannot be guaranteed. Contact staff about the animal, then plan to attend in person. A saved photograph or a message expressing interest does not reserve a pet; an animal still on stray hold also follows a different process until the owner-search period ends.",
+        "sources": [
+          "https://www.stjosephmo.gov/223/Adoption-Information"
+        ]
+      },
+      {
+        "heading": "Explain what kind of response is needed",
+        "text": "St. Joseph lists loose dogs, bites, neglect and certain wildlife exposures among Animal Services calls. For wildlife not inside a home, it points to conservation authorities. Give the actual circumstances rather than assuming every wild animal or general shelter inquiry belongs in the emergency response queue.",
+        "sources": [
+          "https://stjosephmo.gov/222/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I reserve a St. Joseph adoptable pet online?",
+        "answer": "The city’s adoption policy says animals are not held for adopters and prospective owners must physically come to the shelter to meet and adopt. Check current availability with staff.",
+        "sources": [
+          "https://www.stjosephmo.gov/223/Adoption-Information"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.stjosephmo.gov/223/Adoption-Information",
+        "label": "St. Joseph — Plan the in-person adoption step"
+      },
+      {
+        "url": "https://stjosephmo.gov/222/Animal-Services",
+        "label": "St. Joseph — Explain what kind of response is needed"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Blue Springs": {
+    "intro": "Blue Springs’ Animal Control Unit handles city domestic-animal ordinances and collects reclaim charges at its own offices when an animal is released. Owners need identification and rabies-vaccination proof. Confirm those local release steps rather than assuming payment at an unrelated rescue or a general adoption application will reclaim an impounded pet.",
+    "sections": [
+      {
+        "heading": "Prepare for release at the city office",
+        "text": "The Animal Control page says fees are collected when the pet is released and requires owner identification and rabies documentation. Ask staff which records and current charges apply to the individual animal. Keep a photograph and chip or tag details available when confirming the match before a trip.",
+        "sources": [
+          "https://bluespringsmo.gov/government/police/animal_control.php"
+        ]
+      },
+      {
+        "heading": "Ask about the city’s adoption or foster route",
+        "text": "Blue Springs describes animal-control staff working with rescue partners on adoption and fostering. Explain which kind of arrangement you want rather than treating a reclaim inquiry as an adoption application. Staff can identify the responsible organization and what approval or appointment is needed for the particular animal.",
+        "sources": [
+          "https://bluespringsmo.gov/government/police/animal_control.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What should a Blue Springs owner prepare for reclaiming a pet?",
+        "answer": "The city page asks for identification and proof of rabies vaccination and says release fees are collected at Animal Control offices. Confirm the current requirements with staff.",
+        "sources": [
+          "https://bluespringsmo.gov/government/police/animal_control.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bluespringsmo.gov/government/police/animal_control.php",
+        "label": "Blue Springs — Prepare for release at the city office"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. Peters": {
+    "intro": "St. Peters uses St. Charles County’s Pet Adoption Center to house recovered pets, but owners must complete a city redemption payment before claiming one there. The city provides an online payment route and an emailed receipt to show the county shelter. County charges may still apply separately.",
+    "sections": [
+      {
+        "heading": "Report and check the designated shelter",
+        "text": "St. Peters asks lost-or-found reporters for the subdivision, time, full description and tag or chip details, and identifies the county Pet Adoption Center for shelter checks. Keep that location information with your report. A nearby city’s officer or private rescue may use a different intake process.",
+        "sources": [
+          "https://www.stpetersmo.net/594/Lost-and-Found-Pets"
+        ]
+      },
+      {
+        "heading": "Keep the city receipt for county release",
+        "text": "The city’s lost-pet page describes paying its redemption fee through CitizenServe and presenting the resulting email receipt at the county center. Ask about any separate county requirements before pickup. A city payment alone is not confirmation that every shelter charge or ownership check is complete.",
+        "sources": [
+          "https://www.stpetersmo.net/594/Lost-and-Found-Pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does paying St. Peters’ redemption fee settle every possible reclaim charge?",
+        "answer": "The city says St. Charles County fees are also due when claiming the pet. Keep the city receipt and confirm the county’s current release requirements.",
+        "sources": [
+          "https://www.stpetersmo.net/594/Lost-and-Found-Pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.stpetersmo.net/594/Lost-and-Found-Pets",
+        "label": "St. Peters — Report and check the designated shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Joplin": {
+    "intro": "Joplin’s Parr Hill dog-park membership runs by calendar year rather than a rolling twelve months. It is separate from the city animal license, which the city directs owners to obtain through Finance at City Hall. Check both records before planning an off-leash outing or assuming one payment covers every local pet requirement.",
+    "sections": [
+      {
+        "heading": "Plan the park membership term",
+        "text": "Joplin’s dog-park page explicitly says annual membership is for the calendar year. Read the current entry requirements and rules before buying late in the year, including the park’s animal-eligibility conditions. A membership does not remove the need for supervision or apply automatically to every public park.",
+        "sources": [
+          "https://www.joplinmo.gov/parks-recreation/recreation-facilities/dog-park-parr-hill-park"
+        ]
+      },
+      {
+        "heading": "Use the right desk for the task",
+        "text": "The city Animal Control page identifies Finance for licenses, the Health Department for animal-control questions and Joplin Humane Society for missing-pet checks. After-hours response has a different police route. Choose the channel for the task rather than expecting the park-membership office to file a lost-pet or enforcement report.",
+        "sources": [
+          "https://www.joplinmo.gov/resident-services/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Joplin’s annual dog-park membership last twelve months from purchase?",
+        "answer": "The city says it runs by calendar year, not a rolling year. Check the current term before purchasing.",
+        "sources": [
+          "https://www.joplinmo.gov/parks-recreation/recreation-facilities/dog-park-parr-hill-park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.joplinmo.gov/parks-recreation/recreation-facilities/dog-park-parr-hill-park",
+        "label": "Joplin — Plan the park membership term"
+      },
+      {
+        "url": "https://www.joplinmo.gov/resident-services/animal-control",
+        "label": "Joplin — Use the right desk for the task"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Florissant": {
+    "intro": "Florissant’s current pet-tag page directs animal problems and bite reports through St. Louis County Animal Control, with an after-hours police contact. City pet tags still have their own application. Prepare the rabies paperwork itself: Florissant specifically says a photograph of the collar tag is not enough for registration.",
+    "sections": [
+      {
+        "heading": "Submit the vaccination paperwork",
+        "text": "Florissant’s registration instructions require current rabies proof as paperwork, alongside the animal’s description and altered status. The city offers an online pet-tag application and other document-submission options. Check any animal-specific requirement with staff rather than assuming a photograph of the tag completes the application.",
+        "sources": [
+          "https://www.florissantmo.com/280/Animal-Control-Pet-Tags"
+        ]
+      },
+      {
+        "heading": "Use the current response contacts",
+        "text": "The city’s current page identifies St. Louis County Animal Control for reports and provides a separate after-hours route. Use those published instructions rather than an old city-shelter directory or historical annual report. Give the actual incident location and whether the concern is happening now.",
+        "sources": [
+          "https://www.florissantmo.com/280/Animal-Control-Pet-Tags"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a photo of a rabies tag register my Florissant pet?",
+        "answer": "The city explicitly asks for current rabies paperwork rather than a picture of the tag. Have the certificate or requested vaccination record ready.",
+        "sources": [
+          "https://www.florissantmo.com/280/Animal-Control-Pet-Tags"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.florissantmo.com/280/Animal-Control-Pet-Tags",
+        "label": "Florissant — Submit the vaccination paperwork"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Jefferson City": {
+    "intro": "Jefferson City’s shelter adopts available animals on a first-come basis and says it cannot hold them for prospective owners. An online listing is therefore a starting point, not a reservation. Ask about availability before traveling and obtain the individual pet’s medical record and follow-up instructions at adoption.",
+    "sections": [
+      {
+        "heading": "Plan for current availability",
+        "text": "The city’s adoption information explains the no-hold policy and lists shelter closures separately from ordinary opening hours. Contact staff about the specific animal and your intended visit. A general city-office closure can affect the shelter, so check the current calendar rather than relying on a saved map listing.",
+        "sources": [
+          "https://www.jeffersoncitymo.gov/government/animal_control/pet_adoption_information.php"
+        ]
+      },
+      {
+        "heading": "Read the follow-up care record",
+        "text": "Jefferson City describes the veterinary services included with adoption but notes that additional vaccine boosters may remain the adopter’s responsibility. Ask for the actual animal’s records and arrange follow-up with a veterinarian. A standard shelter service list does not mean every pet has an identical history or future care schedule.",
+        "sources": [
+          "https://www.jeffersoncitymo.gov/government/animal_control/pet_adoption_information.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Jefferson City’s shelter hold an available animal after I express interest?",
+        "answer": "The city’s adoption page says adoptions are first come and the shelter cannot hold animals. Confirm availability and the visit process with staff.",
+        "sources": [
+          "https://www.jeffersoncitymo.gov/government/animal_control/pet_adoption_information.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.jeffersoncitymo.gov/government/animal_control/pet_adoption_information.php",
+        "label": "Jefferson City — Plan for current availability"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

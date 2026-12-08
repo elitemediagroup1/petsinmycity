@@ -14,14 +14,15 @@ Municipal domain identities: https://get.gov/about/data/ (CISA's municipal-domai
 
 State agencies: https://www.usa.gov/state-governments
 
-## Publication levels
+## Authored local content
 
-- `local-resource-guide`: 128 entries with reviewed direct animal-service/resource links; included in the sitemap and eligible for indexing.
-- `city-finder`: 722 entries with public-agency starting points and city-specific care searches; live and navigable, but `noindex,follow` and omitted from the sitemap until substantive local research is added.
+All 850 city records are local-resource guides with an original introduction, at least two locally specific sections, a sourced FAQ and primary-source references reviewed December 8, 2026. All 51 state/D.C. overviews compare actual local service distinctions. The city inventory follows the coverage definition above; it does not include every municipality.
 
-Only 27 entries currently contain a separately authored local planning note. Direct resource links alone do not constitute an in-depth local editorial guide. Most pages use a common directory interface. Do not describe this release as 850 fully researched, original local articles or claim guaranteed search/AI visibility.
+Author city copy in `editorial/<STATE>.json` or a supplementary `<STATE>.<suffix>.json`, keyed by exact registry city name. Supplementary files merge deterministically; duplicate city keys fail the build. Each record requires `intro`, `sections` with heading/text/source URLs, `faqs` with question/answer/source URLs, a labeled `sources` list and `reviewedAt`. The registry retains route, identity and resource provenance; article copy lives in editorial files. State introductions and focus-city references live in `state-editorial.json`.
 
-Before promoting a finder: add a current primary local animal-service source, confirm its identity/service area, add useful locally specific guidance rather than generic insurance copy, record provenance and a check date, and verify all material health/coverage claims separately. Review visible answers and any structured data together. Do not invent shelter endorsements, prices, best-provider rankings, opening hours, addresses or medical coverage rules.
+Run `node scripts/check-editorial.js --complete` before publishing. It compares authored local prose with city/state names masked, checks exact article and paragraph repetition, and measures five-word-shingle Jaccard similarity at 0.70. Shared navigation, disclosures, citations, map controls and directory previews are outside that original-prose comparison. This is an internal duplication check, not a web-wide plagiarism scan or a professional clinical review. Primary service boundaries can change; recheck dated contracts and intake notices before making a time-sensitive trip.
+
+Do not invent shelter endorsements, prices, best-provider rankings, opening hours, addresses or medical coverage rules. Review visible answers and structured data together. General topical and publisher pages are authored in `content/editorial/`; the functional tool interfaces remain in their existing HTML documents.
 
 ## Build and validation
 

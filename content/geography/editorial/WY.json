@@ -1,0 +1,76 @@
+{
+  "Cheyenne": {
+    "intro": "Cheyenne separates field response from shelter searches: the city Animal Control team covers Cheyenne and Laramie County, while the Cheyenne Animal Shelter maintains lost-pet information. A loose dog in traffic needs a different response from a routine waste complaint; the city publishes categories so callers can explain the situation clearly.",
+    "sections": [
+      {
+        "heading": "Choose the right response channel",
+        "text": "The Animal Control page distinguishes immediate hazards, including an aggressive animal at large or an unrestrained animal in heavy traffic, from lower-priority calls. Use its current daytime and after-hours contacts and describe the location, whether the animal is confined, and the risk you can see. Do not treat an online adoption inquiry as an urgent field-service request.",
+        "sources": [
+          "https://www.cheyennecity.org/Your-Government/Departments/Compliance-Department/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Check the shelter as well as the street",
+        "text": "For a missing pet, the city directs owners to Cheyenne Animal Shelter’s Lost & Found page. An animal may have arrived with an officer or a member of the public. Check that channel while reporting the disappearance; the shelter and the field team perform different parts of the reunion process.",
+        "sources": [
+          "https://www.cheyennecity.org/Your-Government/Departments/Compliance-Department/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Cheyenne Animal Control also cover Laramie County?",
+        "answer": "The city describes its officers as serving both Cheyenne and Laramie County. Give the actual location of the incident so the team can route the response appropriately.",
+        "sources": [
+          "https://www.cheyennecity.org/Your-Government/Departments/Compliance-Department/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cheyennecity.org/Your-Government/Departments/Compliance-Department/Animal-Control",
+        "label": "Cheyenne — Choose the right response channel"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Casper": {
+    "intro": "Metro Animal Services is Casper’s main public shelter and animal-protection starting point. Its coverage also includes Bar Nunn and Natrona County, while Mills receives shelter-only service. That distinction matters when you need an officer rather than an adoption appointment or a place to look for a missing pet.",
+    "sections": [
+      {
+        "heading": "Match the request to Metro’s service area",
+        "text": "Metro’s published coverage distinguishes comprehensive shelter and protection services from shelter-only arrangements. Tell staff where the animal was found or where the incident occurred, especially around Mills and the county boundary. A Casper mailing address by itself is less useful than the actual street or location when arranging a field response.",
+        "sources": [
+          "https://www.casperwy.gov/community/metro_animal_services/index.php"
+        ]
+      },
+      {
+        "heading": "Keep assistance programs separate from shelter intake",
+        "text": "Casper Humane Society’s resource directory identifies the Central Wyoming Spay and Neuter Foundation as a voucher program working with participating veterinarians, rather than a clinic operator. If surgery cost is the problem, ask about that assistance route and its application process before assuming that bringing a pet to a shelter is the next step.",
+        "sources": [
+          "https://www.casper-humane-society.org/resources"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Metro provide the same services in Mills as in Casper?",
+        "answer": "No. Metro lists Mills for shelter-only services; Casper, Bar Nunn and Natrona County are listed for shelter and protection services. Confirm the appropriate field-response agency for an incident in Mills.",
+        "sources": [
+          "https://www.casperwy.gov/community/metro_animal_services/index.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.casperwy.gov/community/metro_animal_services/index.php",
+        "label": "Casper — Match the request to Metro’s service area"
+      },
+      {
+        "url": "https://www.casper-humane-society.org/resources",
+        "label": "Casper — Keep assistance programs separate from shelter intake"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

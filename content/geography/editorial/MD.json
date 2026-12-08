@@ -1,0 +1,212 @@
+{
+  "Baltimore": {
+    "intro": "BARCS and Baltimore City Animal Control share a building but are separate organizations. Animal Control handles enforcement and investigations; BARCS operates the shelter and lost-and-found, adoption and family-support programs. Choose by the task rather than the address: a complaint needing an officer and an inquiry about a sheltered pet follow different paths.",
+    "sections": [
+      {
+        "heading": "Enforcement belongs to Animal Control",
+        "text": "BARCS explains that the city Health Department’s animal-control bureau handles code compliance, neglect, cruelty and bite investigations. Reporting an incident to a nonprofit adoption team is not the same as requesting that city response.",
+        "sources": [
+          "https://www.barcs.org/faqs"
+        ]
+      },
+      {
+        "heading": "BARCS handles the animal’s shelter record",
+        "text": "Once an animal reaches the shelter, BARCS provides its care and shelter programs. Its Keeping Pets With Families program also offers support intended to prevent surrender, giving owners a different conversation to start when resources are the problem.",
+        "sources": [
+          "https://www.barcs.org/faqs"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are BARCS and Baltimore City Animal Control the same organization?",
+        "answer": "No. BARCS explicitly distinguishes its nonprofit shelter operation from the city’s enforcement bureau, despite the shared building.",
+        "sources": [
+          "https://www.barcs.org/faqs"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.barcs.org/faqs",
+        "label": "FAQs — Baltimore Animal Rescue and Care Shelter (BARCS)"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Frederick": {
+    "intro": "Frederick County Animal Control asks missing-pet owners to visit the shelter as well as submitting a lost report. A photograph helps staff match the animal, and proof of ownership is needed for reclaim. The local humane society can receive lost reports but is not the county’s stray-sheltering facility.",
+    "sections": [
+      {
+        "heading": "An electronic report does not replace a search",
+        "text": "The county provides an emailed Lost Report but still asks owners to look for their pet at the shelter. Check the separate stray-intake page and bring a photograph rather than relying on a breed description alone.",
+        "sources": [
+          "https://frederickcountymd.gov/121/Lost-Found"
+        ]
+      },
+      {
+        "heading": "Prepare ownership evidence",
+        "text": "The county lists photographs, a bill of sale or veterinary records as ownership evidence. Ask staff which documents apply to your animal before reclaim; those records serve a different purpose from an adoption application.",
+        "sources": [
+          "https://frederickcountymd.gov/121/Lost-Found"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the local humane society shelter Frederick County strays?",
+        "answer": "The county’s lost-and-found page says the local humane society takes lost-report messages but does not shelter stray pets.",
+        "sources": [
+          "https://frederickcountymd.gov/121/Lost-Found"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://frederickcountymd.gov/121/Lost-Found",
+        "label": "Frederick County — lost pets, found pets and reclaim"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gaithersburg": {
+    "intro": "Gaithersburg’s city Animal Services page connects municipal animal concerns with Montgomery County’s shelter and licensed wildlife-rescue resources. The appropriate destination depends on the animal and the request. Use the city contact to clarify an enforcement issue, and confirm the receiving shelter or qualified wildlife service before transporting an animal.",
+    "sections": [
+      {
+        "heading": "A county shelter supports the city service",
+        "text": "Gaithersburg identifies Montgomery County Animal Shelter among the services it uses. When checking on a missing animal, ask whether that shelter received it rather than assuming the city police station houses animals.",
+        "sources": [
+          "https://www.gaithersburgmd.gov/services/animal-services"
+        ]
+      },
+      {
+        "heading": "Wildlife has a separate referral path",
+        "text": "The city points to wildlife-rescue organizations licensed by Maryland’s natural-resources department and licensed wildlife-damage cooperators. Describe the species and condition before choosing assistance; ordinary wildlife removal and domestic-animal sheltering are different tasks.",
+        "sources": [
+          "https://www.gaithersburgmd.gov/services/animal-services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Gaithersburg list a separate wildlife route?",
+        "answer": "Yes. Its Animal Services information refers residents to licensed wildlife-rescue and wildlife-damage services.",
+        "sources": [
+          "https://www.gaithersburgmd.gov/services/animal-services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gaithersburgmd.gov/services/animal-services",
+        "label": "Animal Services | Gaithersburg, MD"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rockville": {
+    "intro": "Rockville’s municipal dog-park directory names three different destinations: Mattie J.T. Stepanek Park, RedGate Park and Preserve Parkway Dog Park. Pick the actual park before planning an off-leash outing, then check its posted rules. A dog-park designation applies to the specified enclosure, not automatically to every trail or field around it.",
+    "sections": [
+      {
+        "heading": "Choose among the city’s three locations",
+        "text": "The city lists Mattie J.T. Stepanek Park on Piccard Drive, RedGate on Avery Road and Preserve Parkway Dog Park on Preserve Parkway. Check the city’s directory for the correct entrance rather than navigating only to a broad park name.",
+        "sources": [
+          "https://www.rockvillemd.gov/services/dog-parks/"
+        ]
+      },
+      {
+        "heading": "Follow the posted enclosure rules",
+        "text": "Rockville warns that park-rule violations can lead to removal or loss of dog-park privileges. Read the signs at the selected site and keep control of the dog when entering, leaving or moving through surrounding park space.",
+        "sources": [
+          "https://www.rockvillemd.gov/services/dog-parks/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Rockville have one municipal dog park?",
+        "answer": "The city’s directory lists three: Mattie J.T. Stepanek, RedGate and Preserve Parkway.",
+        "sources": [
+          "https://www.rockvillemd.gov/services/dog-parks/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.rockvillemd.gov/services/dog-parks/",
+        "label": "Rockville — municipal dog-park directory"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bowie": {
+    "intro": "Bowie’s dog park provides two fenced areas for off-leash exercise, with city Animal Control Officers and Park Rangers monitoring the site. The park’s identification rules distinguish Bowie resident dogs from visitors. Check the dog’s current rabies tag and the appropriate pet license before making this a routine stop.",
+    "sections": [
+      {
+        "heading": "Resident dogs need county identification",
+        "text": "Bowie says dogs living in the city must wear a current rabies tag and Prince George’s County pet license in the dog park. A park outing is a good time to check that both items are attached and readable.",
+        "sources": [
+          "https://www.cityofbowie.org/2964/Dog-Park"
+        ]
+      },
+      {
+        "heading": "Visitors have a different license reference",
+        "text": "The city asks visiting dogs to have a current rabies tag and a license from their home municipality. Read the park page before traveling, especially if your dog’s usual license comes from outside Prince George’s County.",
+        "sources": [
+          "https://www.cityofbowie.org/2964/Dog-Park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a visiting dog need a Bowie-issued license for the park?",
+        "answer": "The city’s visitor guidance refers to the pet license from the visitor’s home city or town, together with a current rabies tag.",
+        "sources": [
+          "https://www.cityofbowie.org/2964/Dog-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofbowie.org/2964/Dog-Park",
+        "label": "Bowie — dog-park identification and visitor rules"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Annapolis": {
+    "intro": "Annapolis shares animal-welfare responsibilities with Anne Arundel County and Maryland. Its city resource page separates county Animal Care & Control, the SPCA and wildlife guidance. Choose according to the problem: looking for a lost pet, arranging an adoption and asking about an injured wild animal are different tasks.",
+    "sections": [
+      {
+        "heading": "Use the county link for animal-control services",
+        "text": "The city identifies Anne Arundel County Animal Care & Control for services including reunification and adoption. Follow that agency’s current instructions for the individual animal rather than assuming every Annapolis shelter has the same intake role.",
+        "sources": [
+          "https://annapolis.gov/2607/Animal-Services"
+        ]
+      },
+      {
+        "heading": "The SPCA and wildlife referrals are distinct",
+        "text": "Annapolis also links the SPCA of Anne Arundel County and guidance about nuisance wildlife. Those links offer additional help, but they should not be read as evidence that every named organization dispatches officers or receives every species.",
+        "sources": [
+          "https://annapolis.gov/2607/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Annapolis provide a single contact for every animal issue?",
+        "answer": "Its city page explains shared responsibilities and links different county, nonprofit and wildlife services according to the task.",
+        "sources": [
+          "https://annapolis.gov/2607/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://annapolis.gov/2607/Animal-Services",
+        "label": "Animal Services | Annapolis, MD"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

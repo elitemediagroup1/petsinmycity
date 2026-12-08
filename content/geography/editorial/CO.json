@@ -1,0 +1,731 @@
+{
+  "Denver": {
+    "intro": "Denver’s pet-license process has an important exception: pit bulls need both a city license and a Breed-Restricted Permit, and cannot be licensed through the ordinary PetData route. For other dogs and cats, the city offers online licensing or service at Denver Animal Shelter. Check the applicable process before completing payment.",
+    "sections": [
+      {
+        "heading": "Choose the correct licensing route",
+        "text": "Denver requires dogs and cats six months and older to be licensed within thirty days in the city. Its licensing page directs pit-bull owners to the shelter for the breed-assessment and permit process. A standard online license purchase is not a substitute for that additional requirement.",
+        "sources": [
+          "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Licensing"
+        ]
+      },
+      {
+        "heading": "Ask about help during a disruption",
+        "text": "Denver’s Pet Assistance page lists food, veterinary and temporary pet-housing resources, including a program for domestic-violence victims or owners requiring hospitalization. Explain the actual need and ask about current eligibility before arranging care. These assistance paths are separate from adoption and can matter when a temporary crisis threatens an existing pet’s home.",
+        "sources": [
+          "https://www.denvergov.org/Community/Support/Housing-Homelessness-Guide/Pet-Assistance"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a Denver pit bull be licensed through ordinary PetData checkout?",
+        "answer": "The city says no. A pit-bull license is issued at Denver Animal Shelter and a Breed-Restricted Permit is also required. Follow the city’s assessment and permit instructions.",
+        "sources": [
+          "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Licensing"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.denvergov.org/Government/Agencies-Departments-Offices/Agencies-Departments-Offices-Directory/Animal-Shelter/Services/Pet-Licensing",
+        "label": "Denver — Choose the correct licensing route"
+      },
+      {
+        "url": "https://www.denvergov.org/Community/Support/Housing-Homelessness-Guide/Pet-Assistance",
+        "label": "Denver — Ask about help during a disruption"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Colorado Springs": {
+    "intro": "Colorado Springs distinguishes ordinary park and trail leash rules from designated off-leash areas, including some large unfenced spaces. A dog still needs to be under control in an off-leash area. For an animal-welfare or bite concern, Humane Society of the Pikes Peak Region publishes a separate Animal Law Enforcement dispatch route.",
+    "sections": [
+      {
+        "heading": "Read whether the off-leash area is fenced",
+        "text": "The city dog-park page identifies both enclosed parks and designated unfenced areas, including parts of Red Rock Canyon Open Space. Choose an outing that fits your dog’s control and recall rather than assuming every listed off-leash option has a fence. Keep the leash available for ordinary park and trail sections.",
+        "sources": [
+          "https://coloradosprings.gov/parks/page/dog-parks"
+        ]
+      },
+      {
+        "heading": "Report urgency through Animal Law Enforcement",
+        "text": "HSPPR directs emergencies such as an attack or animal in distress to dispatch and offers a form for suspected abuse or neglect. Use the urgent response channel when needed rather than waiting for a form submission to be reviewed. Give a precise location and what is happening now.",
+        "sources": [
+          "https://www.hsppr.org/law/contact-ale/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are all Colorado Springs off-leash areas fenced dog parks?",
+        "answer": "No. The city explicitly lists large unfenced off-leash areas as well. Read the specific location’s rules and choose a route suited to your dog’s control.",
+        "sources": [
+          "https://coloradosprings.gov/parks/page/dog-parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://coloradosprings.gov/parks/page/dog-parks",
+        "label": "Colorado Springs — Read whether the off-leash area is fenced"
+      },
+      {
+        "url": "https://www.hsppr.org/law/contact-ale/",
+        "label": "Colorado Springs — Report urgency through Animal Law Enforcement"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Aurora": {
+    "intro": "Aurora separates its animal shelter desk from Field Services: shelter staff handle lost pets, adoption and licenses, while Animal Protection Officers handle field enforcement. Its metal license tag can last for the pet’s lifetime, but the license still needs renewal. Replacing a lost tag does not itself renew an expired license.",
+    "sections": [
+      {
+        "heading": "Keep tag replacement and renewal separate",
+        "text": "Aurora’s license page explains that the original metal tag is retained and that a replacement carries the existing expiration date. Check the underlying license term when replacing a damaged or missing tag. Dogs and cats over six months must meet the city’s vaccination and licensing requirements.",
+        "sources": [
+          "https://www.auroragov.org/residents/animal_services/licenses"
+        ]
+      },
+      {
+        "heading": "Call the desk that fits the problem",
+        "text": "The city’s Animal Services hub lists different contacts for shelter services and field officers. Use the shelter route to check a missing pet already received; request Field Services for an animal-control concern in the community. A general adoption inquiry will not necessarily initiate an officer’s response.",
+        "sources": [
+          "https://www.auroragov.org/residents/animal_services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does buying an Aurora replacement tag renew the license?",
+        "answer": "No. The city says a replacement tag keeps the previous expiration date. Complete any needed renewal separately.",
+        "sources": [
+          "https://www.auroragov.org/residents/animal_services/licenses"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.auroragov.org/residents/animal_services/licenses",
+        "label": "Aurora — Keep tag replacement and renewal separate"
+      },
+      {
+        "url": "https://www.auroragov.org/residents/animal_services",
+        "label": "Aurora — Call the desk that fits the problem"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Fort Collins": {
+    "intro": "NOCO Humane publishes a Fort Collins-specific animal-control guide, including local licensing and welfare reporting. Requirements differ by animal: the city’s poultry and goat rules include an enclosure inspection before licensing. Start with the Fort Collins guidance rather than applying the dog-license process to every animal kept at home.",
+    "sections": [
+      {
+        "heading": "Arrange the inspection for backyard animals",
+        "text": "NOCO’s Fort Collins page says goat, chicken and duck enclosures must be inspected before licensing, and describes the coop-license arrangement. Contact Animal Protection & Control before finishing a setup or submitting an ordinary pet application. The enclosure and zoning questions can be as important as the animal itself.",
+        "sources": [
+          "https://www.nocohumane.org/animal-control/fort-collins/"
+        ]
+      },
+      {
+        "heading": "Request a welfare check with usable details",
+        "text": "The same local page offers an online welfare-check request and a phone contact. Describe the location and observable condition rather than only stating that an animal seems unhappy. Ask for the appropriate response when there is immediate danger; a routine licensing question and an urgent welfare concern need different handling.",
+        "sources": [
+          "https://www.nocohumane.org/animal-control/fort-collins/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do Fort Collins backyard-animal licenses involve more than a form?",
+        "answer": "For goats, chickens and ducks, NOCO’s local guidance says enclosures must be inspected by Animal Protection & Control before licensing. Arrange that step first.",
+        "sources": [
+          "https://www.nocohumane.org/animal-control/fort-collins/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nocohumane.org/animal-control/fort-collins/",
+        "label": "Fort Collins — Arrange the inspection for backyard animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lakewood": {
+    "intro": "Lakewood has its own animal-control contact, while Jefferson County Sheriff Animal Control primarily serves unincorporated county addresses and specified partner towns. Check the incident address before calling a county service simply because Lakewood is in Jefferson County. Wildlife deterrence and private removal can also follow different routes from domestic-animal response.",
+    "sections": [
+      {
+        "heading": "Confirm city or county responsibility",
+        "text": "Jefferson County’s current animal-control page offers an address lookup and says other cities operate their own programs. Use the location of the incident, particularly near the municipal edge. That helps avoid opening a county request for a Lakewood city matter or assuming a postal address settles the boundary.",
+        "sources": [
+          "https://www.jeffcosheriffco.gov/services/animal-control"
+        ]
+      },
+      {
+        "heading": "Distinguish wildlife advice from removal",
+        "text": "Lakewood’s wildlife information points to city Animal Control and Colorado Parks and Wildlife for deterrence information, while referring certain removal work to private contractors. Describe whether the animal is outdoors, inside a structure or causing an immediate hazard so staff can explain the appropriate service.",
+        "sources": [
+          "https://www.lakewoodco.gov/Local-Government/Departments/Police/Animal-Control-Information/Wildlife-in-Lakewood"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Jefferson County Animal Control automatically handle Lakewood incidents?",
+        "answer": "No. The county page distinguishes unincorporated service and partner towns from cities with their own programs. Use the address lookup or Lakewood’s city contact to confirm responsibility.",
+        "sources": [
+          "https://www.jeffcosheriffco.gov/services/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.jeffcosheriffco.gov/services/animal-control",
+        "label": "Lakewood — Confirm city or county responsibility"
+      },
+      {
+        "url": "https://www.lakewoodco.gov/Local-Government/Departments/Police/Animal-Control-Information/Wildlife-in-Lakewood",
+        "label": "Lakewood — Distinguish wildlife advice from removal"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Thornton": {
+    "intro": "Thornton’s Police Department directs loose or found-animal reports through its Communications Center. Owners searching for a missing pet should also check Riverdale Animal Shelter, which the city identifies in its lost-pet instructions. Make the city report and shelter inquiry separately rather than assuming an adoption search covers both.",
+    "sections": [
+      {
+        "heading": "Give Communications the found location",
+        "text": "Thornton’s current Animal Control page provides the reporting contact for a loose or found animal and says it does not handle nuisance wildlife. Identify the species and exact location before requesting help. A healthy wild animal in a yard is not the same service request as a loose domestic dog.",
+        "sources": [
+          "https://www.thorntonpd.org/about/animal-control"
+        ]
+      },
+      {
+        "heading": "Check Riverdale while filing the lost report",
+        "text": "The city’s lost-and-found guidance tells owners to give Animal Control a description and tag information and also contact Riverdale Animal Shelter. Follow both channels, especially if your animal may have been transported from the place it disappeared. A neighbor’s post can help but does not create the municipal report.",
+        "sources": [
+          "https://thorntonco.qscend.com/311/knowledgebase/article/748"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where else should I check after reporting a Thornton pet missing?",
+        "answer": "Thornton’s official guidance specifically identifies Riverdale Animal Shelter as an additional place to check. Keep both the city report and shelter inquiry active.",
+        "sources": [
+          "https://thorntonco.qscend.com/311/knowledgebase/article/748"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.thorntonpd.org/about/animal-control",
+        "label": "Thornton — Give Communications the found location"
+      },
+      {
+        "url": "https://thorntonco.qscend.com/311/knowledgebase/article/748",
+        "label": "Thornton — Check Riverdale while filing the lost report"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Arvada": {
+    "intro": "Arvada’s Animal Management Unit is the city’s local enforcement starting point. Its official page identifies several pet-license purchase channels, including Foothills Animal Shelter and Arvada police stations. Do not assume the Jefferson County Sheriff handles an Arvada city incident simply because the county name appears on a nearby shelter or map listing.",
+    "sections": [
+      {
+        "heading": "Use Arvada’s local management team",
+        "text": "The city publishes its Animal Management Unit separately from county Animal Control. Give officers the exact incident address and the kind of issue, such as a loose animal or recurring disturbance. Near a boundary, confirm responsibility before relying on a county mailing address or a neighboring city’s instructions.",
+        "sources": [
+          "https://www.arvadaco.gov/199/Animal-Management-Unit",
+          "https://www.jeffcosheriffco.gov/services/animal-control"
+        ]
+      },
+      {
+        "heading": "Choose a verified license purchase point",
+        "text": "Arvada’s page lists Foothills Animal Shelter, city police stations and participating veterinary offices as licensing options. Check the current documents and availability before visiting the particular location. Licensing is a local registration task, separate from an adoption application or a manufacturer’s microchip account.",
+        "sources": [
+          "https://www.arvadaco.gov/199/Animal-Management-Unit"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I obtain an Arvada pet license outside the shelter?",
+        "answer": "The city lists Arvada police stations and participating veterinary offices as well as Foothills Animal Shelter. Confirm current purchase arrangements and required records before a trip.",
+        "sources": [
+          "https://www.arvadaco.gov/199/Animal-Management-Unit"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.arvadaco.gov/199/Animal-Management-Unit",
+        "label": "Arvada — Use Arvada’s local management team"
+      },
+      {
+        "url": "https://www.jeffcosheriffco.gov/services/animal-control",
+        "label": "Arvada — Use Arvada’s local management team"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Westminster": {
+    "intro": "Westminster offers designated off-leash areas, but its ordinary animal-at-large rules still apply elsewhere. The city requires a leash when entering or leaving an off-leash area and asks owners to carry a visible leash while inside. Plan arrival and departure as carefully as the open-space portion of the outing.",
+    "sections": [
+      {
+        "heading": "Keep control through the transition",
+        "text": "The city’s dog-park guidance requires voice control in off-leash areas and leashing on entry and exit. That matters at parking lots and shared access paths, where dogs and people concentrate. Read the specific site instructions before releasing the leash, including at Westminster Hills or Big Dry Creek.",
+        "sources": [
+          "https://www.westminsterco.gov/382/Dog-Parks-Off-Leash-Areas"
+        ]
+      },
+      {
+        "heading": "Use Westminster’s own Animal Management service",
+        "text": "The city maintains an Animal Management Unit for city animal-law questions and response. Jefferson County’s service page distinguishes county coverage from municipal programs, so use the actual incident address when choosing an agency. A Westminster address or nearby county open space does not make every report a county matter.",
+        "sources": [
+          "https://www.westminsterco.gov/AnimalManagement",
+          "https://www.jeffcosheriffco.gov/services/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can my Westminster dog stay off leash when leaving a designated area?",
+        "answer": "The city’s off-leash guidance requires dogs to be leashed when entering and leaving, and owners must have a visible leash available.",
+        "sources": [
+          "https://www.westminsterco.gov/382/Dog-Parks-Off-Leash-Areas"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.westminsterco.gov/382/Dog-Parks-Off-Leash-Areas",
+        "label": "Westminster — Keep control through the transition"
+      },
+      {
+        "url": "https://www.westminsterco.gov/AnimalManagement",
+        "label": "Westminster — Use Westminster’s own Animal Management service"
+      },
+      {
+        "url": "https://www.jeffcosheriffco.gov/services/animal-control",
+        "label": "Westminster — Use Westminster’s own Animal Management service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Greeley": {
+    "intro": "Greeley city animal concerns and unincorporated Weld County concerns follow different routes. The Sheriff’s Animal Control page explicitly tells people inside a town or city to contact their local police department or town hall. Use the actual incident address before assuming that a Greeley mailing address belongs to county field service.",
+    "sections": [
+      {
+        "heading": "Resolve the city-versus-county boundary",
+        "text": "Weld Sheriff Animal Control describes its unincorporated role and directs city residents to local authorities. Give a street address or precise location when reporting, especially near Greeley’s edge. The county’s office being located in Greeley does not mean it handles every incident inside the city.",
+        "sources": [
+          "https://www.weldsheriff.com/Divisions/Patrol/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Do not import county licensing assumptions",
+        "text": "The Sheriff says unincorporated Weld County does not require animal licensing or registration and warns that each municipality has its own rules. That is not an exemption for a Greeley city household. Check the city’s current licensing instructions through local police or city government rather than using the county rule as a shortcut.",
+        "sources": [
+          "https://www.weldsheriff.com/Divisions/Patrol/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Weld County’s no-license statement apply automatically inside Greeley?",
+        "answer": "No. The Sheriff’s page limits that statement to unincorporated areas and explicitly says city and town rules differ. Check Greeley’s municipal requirements.",
+        "sources": [
+          "https://www.weldsheriff.com/Divisions/Patrol/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.weldsheriff.com/Divisions/Patrol/Animal-Control",
+        "label": "Greeley — Resolve the city-versus-county boundary"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pueblo": {
+    "intro": "Pueblo owners can use Humane Society of the Pikes Peak Region’s local service and licensing information, but should select the municipality carefully. HSPPR says licensing applies throughout Pueblo County while requirements and charges vary by jurisdiction. A city adoption inquiry and an Animal Law Enforcement request are separate services.",
+    "sections": [
+      {
+        "heading": "Select the correct licensing jurisdiction",
+        "text": "HSPPR’s licensing page distinguishes municipalities and asks owners to use the appropriate local requirements. Check the address attached to the pet rather than treating every Pueblo County address identically. Have vaccination documentation ready and ask staff about the record needed for your particular license.",
+        "sources": [
+          "https://www.hsppr.org/law/license-your-pet/"
+        ]
+      },
+      {
+        "heading": "Separate shelter availability from field response",
+        "text": "HSPPR’s contact page distinguishes Animal Law Enforcement from shelter and adoption help. It also cautions that an online adoption listing is not a guarantee of current availability. Contact the team for the task you need, and give the incident location if you are seeking an officer rather than planning an adoption visit.",
+        "sources": [
+          "https://www.hsppr.org/about-us/contact-us/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are every Pueblo County municipality’s license details identical?",
+        "answer": "HSPPR says licensing applies across Pueblo County but provides municipality-specific information. Select the actual jurisdiction and confirm the requirements for the pet’s address.",
+        "sources": [
+          "https://www.hsppr.org/law/license-your-pet/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hsppr.org/law/license-your-pet/",
+        "label": "Pueblo — Select the correct licensing jurisdiction"
+      },
+      {
+        "url": "https://www.hsppr.org/about-us/contact-us/",
+        "label": "Pueblo — Separate shelter availability from field response"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Centennial": {
+    "intro": "Centennial contracts with Humane Society of the Pikes Peak Region for animal-control service. This is a field-service arrangement, not a statement that every nearby shelter or rescue is the city’s intake desk. Start with Centennial’s official Animal Services contact and describe the incident address and type of animal involved.",
+    "sections": [
+      {
+        "heading": "Use the city’s contracted response route",
+        "text": "Centennial’s Animal Services page identifies HSPPR as its animal-control provider. Follow that city-linked contact for an enforcement or welfare concern, rather than borrowing Aurora’s or another neighboring municipality’s process. The exact location helps the service determine whether the request belongs within Centennial’s contract area.",
+        "sources": [
+          "https://www.centennialco.gov/Government/Departments/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Keep wildlife and neighboring agencies distinct",
+        "text": "The city’s resources page lists neighboring animal agencies and wildlife contacts separately. Use those as a directory, not as interchangeable responders. When asking about wildlife, explain whether the animal is simply present, injured or inside a home so the receiving agency can identify the appropriate next step.",
+        "sources": [
+          "https://www.centennialco.gov/Government/Departments/Animal-Services/Animal-Resources"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who provides Centennial animal-control service?",
+        "answer": "The city’s official page identifies Humane Society of the Pikes Peak Region as its contracted provider. Use the city-linked route for a Centennial incident.",
+        "sources": [
+          "https://www.centennialco.gov/Government/Departments/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.centennialco.gov/Government/Departments/Animal-Services",
+        "label": "Centennial — Use the city’s contracted response route"
+      },
+      {
+        "url": "https://www.centennialco.gov/Government/Departments/Animal-Services/Animal-Resources",
+        "label": "Centennial — Keep wildlife and neighboring agencies distinct"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Boulder": {
+    "intro": "Boulder’s Animal Protection team publishes separate contacts for reporting a problem and for non-urgent office questions. Its local animal-law information also distinguishes a dog license from a rabies tag: licensing requires the vaccination certificate. Prepare the record and use the right response channel before planning a shelter or city-office visit.",
+    "sections": [
+      {
+        "heading": "Use the reporting contact for a live problem",
+        "text": "Boulder’s official Animal Protection page identifies a report-or-complaint number and a different office line for non-emergency information. Describe the incident location and current concern so the request reaches the response channel. An adoption or license question can be handled differently from a loose or dangerous-animal report.",
+        "sources": [
+          "https://bouldercolorado.gov/services/animal-protection"
+        ]
+      },
+      {
+        "heading": "Bring the certificate for a dog license",
+        "text": "Humane Society of Boulder Valley’s local licensing guide says dogs over four months need a current city license and requires proof of rabies vaccination as a certificate rather than a tag alone. Check the current purchase route and keep that documentation ready. A microchip account does not replace the municipal license.",
+        "sources": [
+          "https://boulderhumane.org/animal-laws-licensing/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a rabies tag enough documentation to buy a Boulder dog license?",
+        "answer": "The local licensing guide calls for the rabies certificate, not just a tag. Confirm the current purchase requirements before visiting.",
+        "sources": [
+          "https://boulderhumane.org/animal-laws-licensing/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bouldercolorado.gov/services/animal-protection",
+        "label": "Boulder — Use the reporting contact for a live problem"
+      },
+      {
+        "url": "https://boulderhumane.org/animal-laws-licensing/",
+        "label": "Boulder — Bring the certificate for a dog license"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Longmont": {
+    "intro": "Longmont’s city Animal Control service handles domestic-animal calls, some wildlife concerns and local pet licensing. Its official Animals page is also a bridge to the Humane Society and public-health or wildlife agencies. Use it to identify the task you need before assuming one office provides every kind of animal care.",
+    "sections": [
+      {
+        "heading": "Report a city animal concern with its location",
+        "text": "Longmont publishes a non-emergency animal-service contact and explains that Animal Control enforces city ordinances and state animal rules. Include the incident address and whether the animal is loose, confined or injured. For a missing pet, ask which local shelter record should also be checked rather than assuming a city report searches all adoption listings.",
+        "sources": [
+          "https://longmontcolorado.gov/public-safety/public-safety-services/animals/"
+        ]
+      },
+      {
+        "heading": "Check the underlying city requirement",
+        "text": "The Animals page says its reference material is not an exhaustive account of city code and links the municipal rules. If your question involves licensing, keeping animals or a recurring nuisance, use that linked local source and ask Animal Control for clarification. Rules from Boulder or unincorporated county areas should not be imported just because they are nearby.",
+        "sources": [
+          "https://longmontcolorado.gov/public-safety/public-safety-services/animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Longmont’s Animals page contain every detail of city animal rules?",
+        "answer": "No. The city explicitly describes it as reference material rather than an exhaustive list and directs readers to the municipal code for complete requirements.",
+        "sources": [
+          "https://longmontcolorado.gov/public-safety/public-safety-services/animals/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://longmontcolorado.gov/public-safety/public-safety-services/animals/",
+        "label": "Longmont — Report a city animal concern with its location"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Castle Rock": {
+    "intro": "Castle Rock asks owners searching for a lost pet to contact Humane Colorado’s Buddy Center before the Police Department’s Animal Welfare Unit. Town officers scan found pets for identification and use the Buddy Center when an owner cannot be identified. Licensing runs through the town’s official DocuPet partnership.",
+    "sections": [
+      {
+        "heading": "Check the Buddy Center first",
+        "text": "The town’s Animal Welfare page explicitly puts the Buddy Center first in a lost-pet search. Keep a photo, chip number and tag details ready for the shelter inquiry. Then coordinate with the town unit about any field information; searching only pets advertised for adoption can miss an animal being held for an owner.",
+        "sources": [
+          "https://www.crgov.com/AnimalWelfare"
+        ]
+      },
+      {
+        "heading": "Use the town-linked license service",
+        "text": "Castle Rock identifies DocuPet as its licensing partner and requires a rabies certificate for a license. Use the link from the town page to select the correct community and update the pet profile. The licensing partner’s lost-pet service is useful support, but it does not replace checking the receiving shelter.",
+        "sources": [
+          "https://www.crgov.com/AnimalWelfare"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Castle Rock say to start a missing-pet search?",
+        "answer": "The town asks owners to contact Humane Colorado’s Buddy Center before its Police Department Animal Welfare Unit. Check the named shelter promptly.",
+        "sources": [
+          "https://www.crgov.com/AnimalWelfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.crgov.com/AnimalWelfare",
+        "label": "Castle Rock — Check the Buddy Center first"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Loveland": {
+    "intro": "NOCO Humane’s Loveland guide separates field Animal Protection & Control from shelter visits and lists local annual licensing requirements. Its service is prioritized by the nature of the call, so a welfare concern should be described with the location and condition observed. A general shelter opening time does not promise an immediate officer visit.",
+    "sections": [
+      {
+        "heading": "Check the Loveland-specific license categories",
+        "text": "The local guide includes cats, dogs, pot-bellied pigs and dwarf goats four months and older in annual licensing. Ask about the actual animal category and required records rather than assuming the dog process covers every household animal. Use the Loveland guidance rather than a neighboring NOCO community’s rules.",
+        "sources": [
+          "https://www.nocohumane.org/animal-control/loveland-2/"
+        ]
+      },
+      {
+        "heading": "Distinguish dispatch from shelter service",
+        "text": "NOCO’s Loveland page explains that field calls are handled by priority and provides a welfare-check request route. It separately describes shelter service for receiving animals, lost-pet searches and adoption. Contact the team for the task you need and include the precise incident location when asking for a response.",
+        "sources": [
+          "https://www.nocohumane.org/animal-control/loveland-2/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Loveland licensing limited to dogs?",
+        "answer": "NOCO’s Loveland guidance also lists cats, pot-bellied pigs and dwarf goats among animals requiring annual licensing at the stated age. Ask staff about your pet’s category.",
+        "sources": [
+          "https://www.nocohumane.org/animal-control/loveland-2/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nocohumane.org/animal-control/loveland-2/",
+        "label": "Loveland — Check the Loveland-specific license categories"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Broomfield": {
+    "intro": "Broomfield requires registration for dogs, cats and ferrets, and the city says that registration is free. Its guidance links the local tag and accurate microchip contact details to reunion efforts. Keep that city record current rather than treating a veterinary rabies tag or a private chip account as the complete local registration.",
+    "sections": [
+      {
+        "heading": "Use the city’s registration process",
+        "text": "Broomfield offers a dedicated Pet Registration page, including a contact-free route. Check the requested vaccination documentation and update the household’s contact information when moving. Free registration still requires completing the city process; an implanted chip does not automatically create that municipal record.",
+        "sources": [
+          "https://www.broomfield.org/3392/Pet-Registration",
+          "https://www.broomfield.org/1921/Animal-Ordinances"
+        ]
+      },
+      {
+        "heading": "Keep identification useful for a return home",
+        "text": "Broomfield’s animal-service FAQ says officers may attempt an immediate return when a dog has a city tag or a microchip with correct owner information. That depends on usable details, so check phone numbers and registration after a change of address. It is a possible reunion route, not a guarantee that a found animal will bypass impoundment.",
+        "sources": [
+          "https://www.broomfield.org/m/faq?cat=20"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Broomfield registration include indoor cats and ferrets?",
+        "answer": "The city’s animal-ordinance guidance says registration is required for dogs, cats and ferrets living in the City and County of Broomfield. It does not describe an indoor-pet exemption.",
+        "sources": [
+          "https://www.broomfield.org/1921/Animal-Ordinances"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.broomfield.org/3392/Pet-Registration",
+        "label": "Broomfield — Use the city’s registration process"
+      },
+      {
+        "url": "https://www.broomfield.org/1921/Animal-Ordinances",
+        "label": "Broomfield — Use the city’s registration process"
+      },
+      {
+        "url": "https://www.broomfield.org/m/faq?cat=20",
+        "label": "Broomfield — Keep identification useful for a return home"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Commerce City": {
+    "intro": "Commerce City Animal Control and the county shelter perform different parts of local pet service. The Police Department’s contact page directs questions about impounded pets to Adams County Animal Shelter. For a community animal issue, use the city’s response contact; for a possible shelter match, check the designated receiving shelter.",
+    "sections": [
+      {
+        "heading": "Check the named shelter for an impound",
+        "text": "Commerce City’s official police information identifies the county shelter as the contact for impounded pets. Ask about the animal’s identifying details and where it was found. A city report and a shelter inquiry are complementary steps, especially if a pet was transported from the place it disappeared.",
+        "sources": [
+          "https://www.c3gov.com/Public-Safety/Police-Department/Contact-CCPD-Report-a-Crime"
+        ]
+      },
+      {
+        "heading": "Keep local licensing separate",
+        "text": "Commerce City maintains a Pet License service page. Use that city starting point to confirm the process for the actual address rather than borrowing a neighboring municipality’s rules. Licensing or renewing a tag is not the same transaction as reclaiming a pet or requesting an Animal Control officer.",
+        "sources": [
+          "https://www.c3gov.com/Home/Service-Finder/Pet-License"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who answers questions about Commerce City impounded pets?",
+        "answer": "The city’s Police Department contact page directs those questions to Adams County Animal Shelter. Contact city Animal Control separately about the field incident.",
+        "sources": [
+          "https://www.c3gov.com/Public-Safety/Police-Department/Contact-CCPD-Report-a-Crime"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.c3gov.com/Public-Safety/Police-Department/Contact-CCPD-Report-a-Crime",
+        "label": "Commerce City — Check the named shelter for an impound"
+      },
+      {
+        "url": "https://www.c3gov.com/Home/Service-Finder/Pet-License",
+        "label": "Commerce City — Keep local licensing separate"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Grand Junction": {
+    "intro": "Grand Junction’s Police Department established its own Animal Control Unit in January 2025, while Mesa County Animal Services continues shelter services. That split matters for a missing pet or a live complaint: request city field response through police, and check Mesa County’s lost-and-found animals for a possible shelter match.",
+    "sections": [
+      {
+        "heading": "Route the response to city Animal Control",
+        "text": "The official city page distinguishes non-urgent unit questions from dispatch for matters requiring immediate attention, and offers online general-complaint and bite reporting. Use the appropriate contact and retain the location and report details. An adoption inquiry at a shelter will not necessarily create a police animal-control case.",
+        "sources": [
+          "https://gjparksandrec.org/1478/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Check Mesa County’s shelter records",
+        "text": "The city links Mesa County’s lost-and-found search because county Animal Services provides shelter functions. Roice-Hurst Humane Society also explains that it is not the local animal-law-enforcement agency and cannot accept lost dogs into its Grand Junction facility. Check the public shelter route rather than assuming every local humane society receives strays.",
+        "sources": [
+          "https://gjparksandrec.org/1478/Animal-Control",
+          "https://rhhumanesociety.org/resources/lost/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Grand Junction field enforcement still belong entirely to Mesa County?",
+        "answer": "The city says its Police Department Animal Control Unit began in January 2025. Mesa County continues shelter services, while city animal-control issues go through Grand Junction Police.",
+        "sources": [
+          "https://gjparksandrec.org/1478/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gjparksandrec.org/1478/Animal-Control",
+        "label": "Grand Junction — Route the response to city Animal Control"
+      },
+      {
+        "url": "https://rhhumanesociety.org/resources/lost/",
+        "label": "Grand Junction — Check Mesa County’s shelter records"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Parker": {
+    "intro": "Parker’s animal service operates through Police Community Services, and found dogs and cats are kenneled at the Buddy Center while owners are sought. Report a missing pet to Parker Police and check that shelter destination. A general Douglas County listing or a nearby adoption center is not a substitute for the town’s named route.",
+    "sections": [
+      {
+        "heading": "Use Community Services for an animal issue",
+        "text": "Parker Police directs animal questions and concerns through Community Services, where call-takers can dispatch an officer or connect a caller with one. It distinguishes non-urgent email inquiries from a field response. Explain whether you need advice, a live response or information about an already-found animal.",
+        "sources": [
+          "https://parkerpolice.org/447/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Follow the shelter destination",
+        "text": "The town says found dogs and cats are kenneled at the Buddy Center during the owner search. Give the police and shelter a photograph, identification details and the location where the pet disappeared. An adoptable-animal listing may concern a later stage, so ask directly about found pets as well.",
+        "sources": [
+          "https://parkerpolice.org/447/Animal-Services"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Parker kennel found dogs and cats?",
+        "answer": "Parker Police identifies the Buddy Center as its current kenneling location while searching for owners. Report the loss to Parker Police and check the shelter.",
+        "sources": [
+          "https://parkerpolice.org/447/Animal-Services"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://parkerpolice.org/447/Animal-Services",
+        "label": "Parker — Use Community Services for an animal issue"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

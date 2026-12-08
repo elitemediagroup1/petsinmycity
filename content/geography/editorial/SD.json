@@ -1,0 +1,111 @@
+{
+  "Sioux Falls": {
+    "intro": "Sioux Falls pet owners can license dogs and cats through the city’s DocuPet partnership or in person at the Law Enforcement Center’s Records Section. Animal Control is a separate response service for loose animals, bites and welfare concerns. Prepare the rabies record for licensing; describe the actual risk when requesting an officer.",
+    "sections": [
+      {
+        "heading": "Link the city tag to usable contact information",
+        "text": "The licensing page requires rabies information and explains how DocuPet’s tag identifier connects to a pet profile. Keep that profile current and use the lost or found reporting feature when needed. The tag is useful only if the details lead back to someone who can respond; check the contact information when renewing or moving.",
+        "sources": [
+          "https://www.siouxfalls.gov/health-safety/animal-control/pet-licenses-vaccinations"
+        ]
+      },
+      {
+        "heading": "Explain urgency to Animal Control",
+        "text": "Sioux Falls lists bites, dangerous animals and animals in immediate distress as priorities ahead of barking or nuisance-wildlife complaints. Use the city’s Animal Control contact and provide the location and what is happening now. A license renewal, a lost-tag request and an urgent animal-welfare report should not be treated as the same transaction.",
+        "sources": [
+          "https://www.siouxfalls.gov/health-safety/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I license a pet without going to the shelter?",
+        "answer": "Yes. Sioux Falls offers online licensing through its city-linked DocuPet service and in-person licensing through Police Records at the Law Enforcement Center. Have the rabies documentation ready.",
+        "sources": [
+          "https://www.siouxfalls.gov/health-safety/animal-control/pet-licenses-vaccinations"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.siouxfalls.gov/health-safety/animal-control/pet-licenses-vaccinations",
+        "label": "Sioux Falls — Link the city tag to usable contact information"
+      },
+      {
+        "url": "https://www.siouxfalls.gov/health-safety/animal-control",
+        "label": "Sioux Falls — Explain urgency to Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Rapid City": {
+    "intro": "Rapid City animal-control concerns can be directed to Humane Society of the Black Hills’ Animal Control Services. Its officers enforce local animal ordinances, while the organization’s shelter and adoption work is a different service. For a concern outside the officers’ published service hours, the agency directs callers to local police dispatch.",
+    "sections": [
+      {
+        "heading": "Use the enforcement contact for a live concern",
+        "text": "The Humane Society of the Black Hills publishes an Animal Control Services contact and a citizen complaint form. Describe whether the issue involves an animal currently at large, suspected mistreatment or a recurring complaint. A general adoption email may reach shelter staff but is not the direct field-response route identified by the agency.",
+        "sources": [
+          "https://www.hsbh.org/animal-control-services/"
+        ]
+      },
+      {
+        "heading": "Check who can respond after hours",
+        "text": "The animal-control page directs people to local police dispatch outside its operating hours. Check the current contact instructions before traveling to a shelter with an animal or waiting for an email reply. Also give the exact incident location so the receiving team can distinguish Rapid City from surrounding jurisdictions.",
+        "sources": [
+          "https://www.hsbh.org/animal-control-services/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who should I contact outside Humane Society animal-control hours?",
+        "answer": "The agency directs callers to their local police dispatch for assistance outside its Animal Control Services hours. Use the current instructions on its official page.",
+        "sources": [
+          "https://www.hsbh.org/animal-control-services/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hsbh.org/animal-control-services/",
+        "label": "Rapid City — Use the enforcement contact for a live concern"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pierre": {
+    "intro": "Pierre’s Animal Control Officer works within the Police Department and handles city concerns such as animals at large, neglect and noise. The city’s walking guidance is unusually explicit: keep the pet on an attached leash controlled by its handler, including near the sidewalk outside your own home.",
+    "sections": [
+      {
+        "heading": "Report through Pierre Police",
+        "text": "The Animal Control page provides routine and dispatch contacts and explains that the officer cannot be on duty at every hour. Describe the location and the problem rather than assuming a shelter can send an officer. For a recurring disturbance, note what happened and when so the responding team has something concrete to investigate.",
+        "sources": [
+          "https://www.cityofpierre.org/220/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Manage the sidewalk edge of your property",
+        "text": "Pierre specifically warns owners not to let pets make physical contact with a person using a public sidewalk, including the sidewalk beside the owner’s residence. Think about that boundary when opening a door, working in the front yard or using a long lead. A dog being close to home is not a substitute for handler control.",
+        "sources": [
+          "https://www.cityofpierre.org/220/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Pierre’s leash guidance also matter outside my house?",
+        "answer": "Yes. The city specifically includes the public sidewalk at a pet owner’s residence and calls for an attached leash controlled by the handler.",
+        "sources": [
+          "https://www.cityofpierre.org/220/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofpierre.org/220/Animal-Control",
+        "label": "Pierre — Report through Pierre Police"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

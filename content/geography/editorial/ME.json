@@ -1,0 +1,116 @@
+{
+  "Portland": {
+    "intro": "Portland’s animal-control and shelter contacts are connected but separate. Maine’s municipal directory names Animal Refuge League of Greater Portland as the shelter associated with Portland, and the League’s admissions page lists Portland’s animal-control contact. Establish the found location first, then ask which service should arrange the next step.",
+    "sections": [
+      {
+        "heading": "Use the Portland entry",
+        "text": "The state directory lists animal-control contacts by municipality. Choose Portland itself rather than South Portland or a neighboring town; regional shelter names do not erase town boundaries.",
+        "sources": [
+          "https://www1.maine.gov/DACF/ahw/animal_welfare/animal_control_officers.shtml"
+        ]
+      },
+      {
+        "heading": "Ask admissions before transporting",
+        "text": "The Animal Refuge League’s admissions guidance provides municipal animal-control contacts and points residents to their contracting shelter. Use that route to confirm arrangements instead of treating any Greater Portland shelter as an automatic drop-off.",
+        "sources": [
+          "https://arlgp.org/resources/admissions/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Animal Refuge League a Portland-city office?",
+        "answer": "It is the shelter named in Portland’s municipal listing; its admissions page separately identifies the city’s animal-control contact.",
+        "sources": [
+          "https://www1.maine.gov/DACF/ahw/animal_welfare/animal_control_officers.shtml",
+          "https://arlgp.org/resources/admissions/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www1.maine.gov/DACF/ahw/animal_welfare/animal_control_officers.shtml",
+        "label": "Maine — municipal animal-control directory"
+      },
+      {
+        "url": "https://arlgp.org/resources/admissions/",
+        "label": "Animal Refuge League — admissions and town contacts"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Augusta": {
+    "intro": "Augusta pet owners have a municipal animal-control contact through the police department and a separate dog-licensing task. Maine’s directory associates Augusta with Kennebec Valley Humane Society. Check the city of residence and the kind of help needed before treating a shelter visit, enforcement report and license application as the same process.",
+    "sections": [
+      {
+        "heading": "Keep Augusta and its shelter partner distinct",
+        "text": "Maine’s municipal directory lists Augusta Police Department alongside Kennebec Valley Humane Society. For a found animal, ask the municipal service about the receiving arrangement rather than assuming the humane society handles officer dispatch.",
+        "sources": [
+          "https://www1.maine.gov/DACF/ahw/animal_welfare/animal_control_officers.shtml"
+        ]
+      },
+      {
+        "heading": "Prepare the license documents",
+        "text": "Augusta’s animal-control information asks for a rabies certificate and, when applicable, proof of spay or neuter for annual dog licensing. Use the current city process and keep those records available when applying.",
+        "sources": [
+          "https://www.augustamaine.gov/departments/index.php?section=animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Augusta list a shelter partner?",
+        "answer": "Yes. Maine’s municipal animal-control directory associates Augusta with Kennebec Valley Humane Society.",
+        "sources": [
+          "https://www1.maine.gov/DACF/ahw/animal_welfare/animal_control_officers.shtml"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www1.maine.gov/DACF/ahw/animal_welfare/animal_control_officers.shtml",
+        "label": "Maine — Augusta animal-control listing"
+      },
+      {
+        "url": "https://www.augustamaine.gov/departments/index.php?section=animal-control",
+        "label": "Augusta — animal-control and licensing information"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bangor": {
+    "intro": "Bangor says dogs found running loose are impounded at the Humane Society, so a missing-dog search should include that receiving service. The city’s Animal Control Officer primarily deals with domestic animals. Wildlife concerns may require a referral rather than the same response used for a loose dog.",
+    "sections": [
+      {
+        "heading": "Call the receiving shelter for reclaim",
+        "text": "Bangor’s guidance directs owners of impounded dogs to the Humane Society. Ask which animal record matches your dog and what is needed for release before making the trip.",
+        "sources": [
+          "https://www.bangormaine.gov/364/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Do not overlook the city’s household rule",
+        "text": "The city’s Animal Control page states a limit of three dogs per household and links to local laws. Read that guidance before adding another dog; shelter adoption approval and compliance at home are different questions.",
+        "sources": [
+          "https://www.bangormaine.gov/364/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who does Bangor identify for an impounded dog?",
+        "answer": "The city says dogs running at large are taken to the Humane Society and directs reclaim inquiries there.",
+        "sources": [
+          "https://www.bangormaine.gov/364/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bangormaine.gov/364/Animal-Control",
+        "label": "Bangor — animal control and impoundment"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

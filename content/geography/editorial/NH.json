@@ -1,0 +1,113 @@
+{
+  "Manchester": {
+    "intro": "Manchester Animal Shelter offers separate lost-pet and found-pet reporting routes for animals connected to Manchester. Its guidance directs animals from outside the city back to the appropriate local service. For a found animal in Manchester, call the shelter or Animal Control; the shelter also provides an after-hours found report.",
+    "sections": [
+      {
+        "heading": "Use the matching report",
+        "text": "Choose the lost or found option on the shelter’s page rather than posting an adoption inquiry. For a missing dog, its guidance also recommends Granite State Dog Recovery to widen the search beyond a single shelter list.",
+        "sources": [
+          "https://www.manchesteranimalshelter.org/lost-found-pets-manchester-mh"
+        ]
+      },
+      {
+        "heading": "Keep the city boundary in the report",
+        "text": "The shelter explicitly distinguishes Manchester animals from those lost or found elsewhere. Give the actual found location, even if you live in Manchester; that location can change which local service should handle the animal.",
+        "sources": [
+          "https://www.manchesteranimalshelter.org/lost-found-pets-manchester-mh"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I submit a found-pet report after hours?",
+        "answer": "Manchester Animal Shelter links an after-hours found-pet report on its lost-and-found page.",
+        "sources": [
+          "https://www.manchesteranimalshelter.org/lost-found-pets-manchester-mh"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.manchesteranimalshelter.org/lost-found-pets-manchester-mh",
+        "label": "Lost & Found Pets Manchester NH | Report a Pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Nashua": {
+    "intro": "Nashua Police publishes animal-control questions separately from the Humane Society for Greater Nashua’s shelter information. Use the police route for an animal-control issue and the humane society for shelter visiting arrangements. Confirm the animal’s receiving location before assuming an enforcement report also schedules a shelter appointment.",
+    "sections": [
+      {
+        "heading": "Start an incident with Animal Control",
+        "text": "The police FAQ provides the local animal-control route. Describe whether the problem is a loose animal, an animal-related complaint or a question about a pet already in care so the request reaches the appropriate service.",
+        "sources": [
+          "https://www.nashuanhpd.gov/m/faq?cat=18"
+        ]
+      },
+      {
+        "heading": "Check the humane society’s own visit information",
+        "text": "Nashua Police directs shelter-hour inquiries to the Humane Society for Greater Nashua. Use the operator’s current contact page for visiting arrangements instead of a third-party listing that may show an old schedule.",
+        "sources": [
+          "https://www.nashuanhpd.gov/m/faq?cat=18",
+          "https://www.hsfn.org/about-us/shelter-hours/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where should I confirm shelter visiting arrangements?",
+        "answer": "Nashua Police points to the Humane Society for Greater Nashua; the society publishes its own current contact and shelter-hour information.",
+        "sources": [
+          "https://www.nashuanhpd.gov/m/faq?cat=18",
+          "https://www.hsfn.org/about-us/shelter-hours/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.nashuanhpd.gov/m/faq?cat=18",
+        "label": "Nashua Police — animal-control FAQs"
+      },
+      {
+        "url": "https://www.hsfn.org/about-us/shelter-hours/",
+        "label": "Humane Society for Greater Nashua — contact and visits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Concord": {
+    "intro": "Pope Memorial SPCA in Concord separates pet surrender, adoption visits, lost-and-found reports and emergency assistance. Surrender requires an appointment, while a missing or found pet can be reported through its form. For an emergency, the SPCA directs residents to local police or animal control rather than waiting for a routine shelter reply.",
+    "sections": [
+      {
+        "heading": "Book surrender before bringing a pet",
+        "text": "The SPCA identifies surrender as appointment-only. Its walk-in visiting arrangements do not mean an animal can be left without an intake conversation. Contact staff about the pet and the circumstances before traveling.",
+        "sources": [
+          "https://www.pmspca.org/"
+        ]
+      },
+      {
+        "heading": "Use the lost-and-found form",
+        "text": "The operator links a reporting form specifically for lost and found animals. It also publishes pet-food-pantry information, a different service for owners seeking help keeping an animal at home.",
+        "sources": [
+          "https://www.pmspca.org/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a food-pantry visit replace a surrender appointment?",
+        "answer": "No. Pope Memorial lists pantry access and appointment-only surrender as distinct services.",
+        "sources": [
+          "https://www.pmspca.org/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pmspca.org/",
+        "label": "Pope Memorial SPCA — services and appointments"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

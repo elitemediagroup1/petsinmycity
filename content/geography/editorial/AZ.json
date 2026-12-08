@@ -1,0 +1,787 @@
+{
+  "Phoenix": {
+    "intro": "Phoenix animal questions split across city police, Maricopa County Animal Care and Control and the Arizona Humane Society. Choose the route for the animal's situation, rather than the first shelter name in a search result. For recreation, Phoenix's gated dog areas also have a different leash boundary from the parks and trails around them.",
+    "sections": [
+      {
+        "heading": "Choose the agency for the problem",
+        "text": "Phoenix Police's animal-crimes page identifies Maricopa County Animal Care and Control for stray or aggressive dogs, bites and dog-licensing questions. It describes the Arizona Humane Society's role in cruelty investigations and care for seized or injured animals. When asking for help, explain the location and what has happened so the report reaches the appropriate team; a license question is not a request for a police investigation.",
+        "sources": [
+          "https://web-prod.phoenix.gov/administration/departments/police/about-us/units-divisions/animal-crimes-detail.html"
+        ]
+      },
+      {
+        "heading": "Check the dog-park gate and maintenance notices",
+        "text": "Phoenix requires a dog to stay leashed until it is inside the dog park and the entrance gate is fully closed. Owners must remain with their dogs and keep them in sight. The city schedules turf recovery and maintenance during summer, so check the park's current information before traveling. A familiar off-leash enclosure may be unavailable while nearby park space remains open.",
+        "sources": [
+          "https://www.phoenix.gov/administration/departments/parks/activities-facilities/dog-parks.html"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I take the leash off before entering a Phoenix dog park?",
+        "answer": "The city requires dogs to remain leashed until inside the enclosure with the entrance gates fully closed. The surrounding park is not covered by the enclosure’s off-leash permission.",
+        "sources": [
+          "https://web-prod.phoenix.gov/administration/departments/police/about-us/units-divisions/animal-crimes-detail.html",
+          "https://www.phoenix.gov/administration/departments/parks/activities-facilities/dog-parks.html"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://web-prod.phoenix.gov/administration/departments/police/about-us/units-divisions/animal-crimes-detail.html",
+        "label": "Choose the agency for the problem"
+      },
+      {
+        "url": "https://www.phoenix.gov/administration/departments/parks/activities-facilities/dog-parks.html",
+        "label": "Check the dog-park gate and maintenance notices"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tucson": {
+    "intro": "Pima Animal Care Center is a practical starting point for Tucson pet owners who need lost-and-found help, owner assistance or animal-protection services. Its department directory separates those requests from noise complaints and dog licensing. Check which service you need before heading to the Silverbell Road shelter or an adoption location.",
+    "sections": [
+      {
+        "heading": "Use the service-specific PACC contact",
+        "text": "Pima County's animal-care directory lists lost-and-found and owner-assistance contacts separately from noise and waste complaints and enforcement inquiries. Describe the task when you call rather than asking only for 'the shelter.' If you need to find your missing animal, follow the lost-pet route; if a neighbor's animal is creating a recurring nuisance, use the listed complaint service.",
+        "sources": [
+          "https://www.pima.gov/animal-care-department-directory"
+        ]
+      },
+      {
+        "heading": "Distinguish Silverbell services from eastside adoption",
+        "text": "The directory identifies the main center on North Silverbell Road and a separate Eastside PACC Adoptions Center on East Broadway. Do not assume every PACC location provides the same admissions or reclaim services. It also specifies an earlier check-in cutoff for adoption and admission, so arriving shortly before the building closes may be too late to begin the process.",
+        "sources": [
+          "https://www.pima.gov/animal-care-department-directory"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are the Silverbell shelter and Eastside PACC the same location?",
+        "answer": "No. Pima County lists the main Silverbell Road center separately from the Eastside PACC Adoptions Center on East Broadway. Confirm the location and service before leaving.",
+        "sources": [
+          "https://www.pima.gov/animal-care-department-directory"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pima.gov/animal-care-department-directory",
+        "label": "Use the service-specific PACC contact"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mesa": {
+    "intro": "Mesa has a city Animal Control service for local reports, while dog licensing runs through Maricopa County. The city does not accept owner surrenders. If your task involves community cats, use Mesa's cat and trap-neuter-return resources rather than assuming that a dog-intake or licensing service can handle the same request.",
+    "sections": [
+      {
+        "heading": "Report the issue through Mesa Animal Control",
+        "text": "Mesa's animal-control page provides separate routes for noise disturbances, animal bites, lost pets and deceased animals on public streets. It asks voicemail callers to leave their name, number, incident type and location. Personal deceased pets are not collected through that public-street service. The page also refers owners who need to surrender an animal to other organizations and advises checking their fees and appointment arrangements.",
+        "sources": [
+          "https://www.mesaaz.gov/Resident-Resources/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Use Mesa’s community-cat program for outdoor colonies",
+        "text": "Mesa publishes a trap-neuter-return program for residents managing community cats within city limits. Its cat-resources page explains the distinction between free-roaming cats and the rules for dogs. Contact the city about the program and registration before borrowing equipment or planning a trapping day; a cat-related neighborhood concern is not automatically a request for routine stray-dog pickup.",
+        "sources": [
+          "https://www.mesaaz.gov/Resident-Resources/Animal-Control/Cat-Resources?lang_update=639313734172447774"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I surrender my own pet to Mesa Animal Control?",
+        "answer": "Mesa says it does not pick up or accept owned animals for surrender. Its page names alternative organizations and tells owners to confirm fees and appointments with them.",
+        "sources": [
+          "https://www.mesaaz.gov/Resident-Resources/Animal-Control",
+          "https://www.mesaaz.gov/Resident-Resources/Animal-Control/Cat-Resources?lang_update=639313734172447774"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.mesaaz.gov/Resident-Resources/Animal-Control",
+        "label": "Report the issue through Mesa Animal Control"
+      },
+      {
+        "url": "https://www.mesaaz.gov/Resident-Resources/Animal-Control/Cat-Resources?lang_update=639313734172447774",
+        "label": "Use Mesa’s community-cat program for outdoor colonies"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Gilbert": {
+    "intro": "Gilbert's pet-and-wildlife information distinguishes dog control, injured animals, community cats and wildlife. Maricopa County handles dog licensing and several dog-related reports, but that does not create a routine pickup service for outdoor cats. Choose the species-specific referral before arranging transport or expecting an officer to collect an animal.",
+    "sections": [
+      {
+        "heading": "Dogs and injured animals follow different referrals",
+        "text": "The town lists Maricopa County Animal Care and Control for dogs at large, licensing, bites and vicious dogs. It separately points residents toward the Arizona Humane Society for sick or injured animals and animal-cruelty concerns. Give the exact Gilbert location and explain whether the animal appears healthy, injured or threatening someone so the receiving service can route the request appropriately.",
+        "sources": [
+          "https://www.gilbertaz.gov/departments/parks-and-recreation/feral-cats/"
+        ]
+      },
+      {
+        "heading": "Ask about community-cat help rather than routine pickup",
+        "text": "Gilbert's page says there is no agency pickup service for stray or feral cats under the rules it follows. It links the Animal Defense League of Arizona and spay/neuter resources instead. The same page names different wildlife specialists for raptors, other birds, mammals and reptiles. Use those referrals to identify the right kind of assistance rather than treating all animals outdoors as shelter-intake cases.",
+        "sources": [
+          "https://www.gilbertaz.gov/departments/parks-and-recreation/feral-cats/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Gilbert’s ordinary stray-dog service collect a feral cat?",
+        "answer": "The town says no agency pickup service is available for stray or feral cats and directs residents to community-cat and spay/neuter resources instead.",
+        "sources": [
+          "https://www.gilbertaz.gov/departments/parks-and-recreation/feral-cats/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.gilbertaz.gov/departments/parks-and-recreation/feral-cats/",
+        "label": "Dogs and injured animals follow different referrals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Chandler": {
+    "intro": "Chandler's dog parks offer fenced exercise areas, but each park has its own maintenance schedule and posted conditions. Before an outing, check the individual park rather than assuming all enclosures are available together. Around home and on walks, the city's stormwater guidance also explains why bagged waste belongs in the trash, not the gutter.",
+    "sections": [
+      {
+        "heading": "Check the individual dog-park enclosure",
+        "text": "The city lists dog areas at Paseo Vista, Shawnee, Snedigar and Nozomi parks and publishes maintenance closures for each. Dogs must remain leashed until inside the fenced dog-park space, and owners must keep them in sight and under voice control. Read any current repair notice and the rules at the gate before entering; an open park does not establish that every dog section is available.",
+        "sources": [
+          "https://www.chandleraz.gov/explore/chandler-parks/guide/dog-parks"
+        ]
+      },
+      {
+        "heading": "Keep pet waste out of Chandler’s storm drains",
+        "text": "Chandler explains that rain and irrigation runoff can carry waste from yards, streets and sidewalks into storm drains. Unlike sewage, that stormwater is not treated before it reaches local waterways. Carry bags for ordinary neighborhood walks as well as dog-park visits, pick up promptly and put the waste in the trash. A dry wash or curb is not an alternative disposal site.",
+        "sources": [
+          "https://www.chandleraz.gov/residents/water/stormwater/pet-waste"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an open Chandler park mean its dog park is open too?",
+        "answer": "Not necessarily. The city publishes separate dog-park maintenance schedules and current repair notices. Check the named enclosure before making the trip.",
+        "sources": [
+          "https://www.chandleraz.gov/explore/chandler-parks/guide/dog-parks",
+          "https://www.chandleraz.gov/residents/water/stormwater/pet-waste"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.chandleraz.gov/explore/chandler-parks/guide/dog-parks",
+        "label": "Check the individual dog-park enclosure"
+      },
+      {
+        "url": "https://www.chandleraz.gov/residents/water/stormwater/pet-waste",
+        "label": "Keep pet waste out of Chandler’s storm drains"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Glendale": {
+    "intro": "Glendale routes barking-dog nuisance reports through city Code Compliance, while its animal-information page sends healthy stray-dog, bite and licensing questions to Maricopa County. Those different routes matter when you need a response: a recurring noise case calls for documentation, not simply a request for a shelter to remove a neighbor's pet.",
+    "sections": [
+      {
+        "heading": "Prepare for the barking-dog complaint process",
+        "text": "Glendale's Code Compliance instructions describe owner contact followed, if needed, by a petition involving another affected neighbor and a sound recording. Follow the current packet instructions and describe when the disturbance occurs. The city is asking for evidence of a recurring nuisance; a single general complaint does not complete the published documentation process.",
+        "sources": [
+          "https://www.glendaleaz.gov/Community/City-Services/Code-Compliance/Resources-Weblinks/Animal-Information"
+        ]
+      },
+      {
+        "heading": "Use the city’s referral list for other animal concerns",
+        "text": "The same page distinguishes county dog services, injured-animal help, police dispatch and outdoor-cat resources. It says routine pickup is not available for stray or feral cats and points to trap-neuter-return assistance. Read the entry matching your situation before calling, and explain the animal's condition and location. Do not assume the barking-dog contact also operates a shelter or handles every wildlife encounter.",
+        "sources": [
+          "https://www.glendaleaz.gov/Community/City-Services/Code-Compliance/Resources-Weblinks/Animal-Information"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who handles a repeated barking-dog nuisance in Glendale?",
+        "answer": "Glendale identifies city Code Compliance and publishes a petition-and-recording process for unresolved barking complaints. It lists county animal services separately for other dog-related matters.",
+        "sources": [
+          "https://www.glendaleaz.gov/Community/City-Services/Code-Compliance/Resources-Weblinks/Animal-Information"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.glendaleaz.gov/Community/City-Services/Code-Compliance/Resources-Weblinks/Animal-Information",
+        "label": "Prepare for the barking-dog complaint process"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Scottsdale": {
+    "intro": "Scottsdale's dog areas use different layouts, including active and passive play spaces and a dog park in Horizon Park's retention basin. Match the enclosure to your dog's play style and check conditions after a storm. The city's dog-park page is a better trip-planning source than assuming every advertised grass area is available on arrival.",
+    "sections": [
+      {
+        "heading": "Read the active, passive and maintenance signs",
+        "text": "The city describes active-dog and passive-dog sections at some parks, with another section rotating out of use for turf repair. Choose the currently open area that suits your dog rather than following whichever gate other visitors use. Owners remain responsible for supervision and must remove dogs showing aggressive or antisocial behavior; the enclosure is not staffed group care.",
+        "sources": [
+          "https://www.scottsdaleaz.gov/parks/dog-parks"
+        ]
+      },
+      {
+        "heading": "Allow for stormwater at Horizon Park",
+        "text": "Scottsdale specifically notes that Horizon's dog park sits in a retention basin and can flood after a storm. Check the current condition and use another location if the enclosure is unavailable. The city also requires a leash outside designated exercise areas. Keep it attached while moving through the surrounding park, even when the dog-park gate is close by.",
+        "sources": [
+          "https://www.scottsdaleaz.gov/parks/dog-parks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why might Horizon’s dog park be unavailable after rain?",
+        "answer": "The city identifies it as a retention-basin location prone to flooding after a storm. Check current conditions before planning an off-leash visit.",
+        "sources": [
+          "https://www.scottsdaleaz.gov/parks/dog-parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.scottsdaleaz.gov/parks/dog-parks",
+        "label": "Read the active, passive and maintenance signs"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Peoria": {
+    "intro": "Peoria has a local animal-response contact in Maricopa County's found-pet table. Do not automatically use the county's general pickup number simply because your address is in the county. For exercise, Peoria's park code distinguishes designated enclosed dog-friendly areas from the rest of a park, where leash rules continue to apply.",
+    "sections": [
+      {
+        "heading": "Use the Peoria row when reporting a found dog",
+        "text": "Maricopa County's official lost-and-found page lists a Peoria-specific contact for both healthy and sick or injured animals. Use the row for the city where the animal was found and describe its condition. A county dog license and a city field-response service can coexist, so the agency printed on a tag is not by itself the answer to who should attend the scene.",
+        "sources": [
+          "https://listos.maricopa.gov/162/Lost-Found-Pet"
+        ]
+      },
+      {
+        "heading": "Keep off-leash play inside the designated area",
+        "text": "Peoria's park rules require dogs outside a designated dog-friendly area to be on a leash no longer than six feet. Owners must remain present, follow posted rules and immediately remove an aggressive dog from the dog-friendly space. Treat the enclosed area as a specific exception within the park, not permission to let a dog run loose between the parking lot and the entrance.",
+        "sources": [
+          "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-48868"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is every part of a Peoria park off leash?",
+        "answer": "No. The park code distinguishes designated dog-friendly areas from surrounding park space, where a leash of no more than six feet is required.",
+        "sources": [
+          "https://listos.maricopa.gov/162/Lost-Found-Pet",
+          "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-48868"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://listos.maricopa.gov/162/Lost-Found-Pet",
+        "label": "Use the Peoria row when reporting a found dog"
+      },
+      {
+        "url": "https://codelibrary.amlegal.com/codes/peoriaaz/latest/peoria_az/0-0-0-48868",
+        "label": "Keep off-leash play inside the designated area"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tempe": {
+    "intro": "Tempe's Office of Animal Welfare is a source of community-cat guidance and assistance, not a shelter or veterinary clinic. Its Mill Avenue office does not accept animal surrenders. Contact the office when you need help organizing trap-neuter-return or addressing cat-colony concerns, and use the appropriate field service for a different kind of animal emergency.",
+    "sections": [
+      {
+        "heading": "Arrange TNR help before planning the trapping day",
+        "text": "Tempe's community-cat program offers information, appointment coordination and short-term trap loans. Staff can discuss deterrents and work with local colony caregivers. The city says it does not remove or relocate established colonies and does not provide TNR trapping or transportation. Explain what you can manage yourself and ask about the remaining arrangements before assuming staff will collect the cats.",
+        "sources": [
+          "https://www.tempe.gov/government/community-health-and-human-services/animal-welfare"
+        ]
+      },
+      {
+        "heading": "Do not bring a surrender to the Mill Avenue office",
+        "text": "The welfare office expressly provides no on-site animal care or veterinary service and accepts no surrenders. Its page also separates deceased-animal pickup in city rights-of-way from animals on private property, directing the former to Tempe 311. Describe both the location and the requested service before traveling or filing a request; the office is a coordination resource rather than an animal drop-off point.",
+        "sources": [
+          "https://www.tempe.gov/government/community-health-and-human-services/animal-welfare"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Tempe’s Animal Welfare office trap and transport my colony cats?",
+        "answer": "The city says it can help with TNR information, appointments and trap loans but does not provide trapping or transportation and does not relocate established colonies.",
+        "sources": [
+          "https://www.tempe.gov/government/community-health-and-human-services/animal-welfare"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.tempe.gov/government/community-health-and-human-services/animal-welfare",
+        "label": "Arrange TNR help before planning the trapping day"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Surprise": {
+    "intro": "Surprise's Animal Care and Control Unit sits within the city police department. Maricopa County's found-pet directory lists a Surprise-specific contact for both healthy and injured animals, rather than the county's general pickup route. Start there for a local field concern, while treating dog-license registration as a separate county licensing task.",
+    "sections": [
+      {
+        "heading": "Follow the Surprise field-service route",
+        "text": "The city's department-services page identifies its Police Department Animal Care and Control Unit. The county's found-pet table groups Surprise and El Mirage under a distinct local response contact. When reporting an animal, give the actual location and condition so the receiving team can identify the appropriate response. A countywide shelter search remains a different task from requesting an officer to attend a particular street.",
+        "sources": [
+          "https://listos.maricopa.gov/162/Lost-Found-Pet",
+          "https://surpriseaz.gov/department-services"
+        ]
+      },
+      {
+        "heading": "Keep licensing separate from incident reporting",
+        "text": "Maricopa County's linked DocuPet service lists Surprise among its licensing areas. Use the licensing provider for registration or owner-detail questions, and the city's animal-control information for field-service concerns. If you are new to Surprise, check both records: the service used to buy a tag does not replace the local reporting contact when a dog is loose, injured or involved in an incident.",
+        "sources": [
+          "https://maricopacounty.docupet.com/en_US/licensing"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Surprise animal control a city police service?",
+        "answer": "Yes. Surprise identifies an Animal Care and Control Unit within its police department, and the county found-pet directory provides a separate Surprise response contact.",
+        "sources": [
+          "https://listos.maricopa.gov/162/Lost-Found-Pet",
+          "https://maricopacounty.docupet.com/en_US/licensing"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://listos.maricopa.gov/162/Lost-Found-Pet",
+        "label": "Follow the Surprise field-service route"
+      },
+      {
+        "url": "https://maricopacounty.docupet.com/en_US/licensing",
+        "label": "Keep licensing separate from incident reporting"
+      },
+      {
+        "url": "https://surpriseaz.gov/department-services",
+        "label": "Surprise Police Department services"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Buckeye": {
+    "intro": "Buckeye pet owners can use Sundance Dog Park for designated off-leash play and Maricopa County's city-by-city found-pet directory for animal reporting. Check the dog park's current maintenance information before heading out. For a found dog, explain whether it is healthy or injured: the county publishes different referrals for those situations in Buckeye.",
+    "sections": [
+      {
+        "heading": "Check Sundance’s designated dog areas",
+        "text": "Buckeye's parks directory lists Sundance Dog Park on West Lower Buckeye Road, with separate large- and small-dog areas. Use the appropriate enclosure and check the city's maintenance information before your visit. Keep your dog leashed in surrounding park space; the designated dog-park exception does not extend to the route from your vehicle or to every open field nearby.",
+        "sources": [
+          "https://www.buckeyeaz.gov/community/residents/parks-recreation/parks-and-facilities"
+        ]
+      },
+      {
+        "heading": "Report the animal’s condition before arranging pickup",
+        "text": "Maricopa County's found-pet table directs healthy dogs found in Buckeye to county animal care and control, while listing an Arizona Humane Society referral for sick or injured animals. Use the contact matched to the situation and give the actual found location. If you are looking for your own missing animal, follow the county's lost-and-found resources as well as reporting to nearby neighbors.",
+        "sources": [
+          "https://listos.maricopa.gov/162/Lost-Found-Pet"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Buckeye have a named off-leash park?",
+        "answer": "The city parks directory lists Sundance Dog Park, with separate areas for large and small dogs. Check the current maintenance information and posted rules before visiting.",
+        "sources": [
+          "https://www.buckeyeaz.gov/community/residents/parks-recreation/parks-and-facilities",
+          "https://listos.maricopa.gov/162/Lost-Found-Pet"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.buckeyeaz.gov/community/residents/parks-recreation/parks-and-facilities",
+        "label": "Check Sundance’s designated dog areas"
+      },
+      {
+        "url": "https://listos.maricopa.gov/162/Lost-Found-Pet",
+        "label": "Report the animal’s condition before arranging pickup"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Goodyear": {
+    "intro": "Goodyear's Roscoe Dog Park separates passive and active play, so owners can choose more than just a convenient gate. For a roaming-animal problem, use the city police guidance and county found-pet table to identify the right response. An ordinary healthy stray and a dog creating immediate danger are different requests.",
+    "sections": [
+      {
+        "heading": "Choose a Roscoe play area that fits your dog",
+        "text": "The city's Roscoe Dog Park page identifies the park on West Roeser Road and describes passive and active areas, double-gated entry and dog drinking fountains. Choose the space that suits your dog's behavior on that visit. Stay with the dog and read posted conditions before entering; park amenities do not make the enclosure a supervised daycare or establish that every dog will be comfortable there.",
+        "sources": [
+          "https://www.goodyearaz.gov/government/departments/parks-recreation/parks/specialty-parks/roscoe-dog-park"
+        ]
+      },
+      {
+        "heading": "Separate a stray report from a dangerous-dog call",
+        "text": "Goodyear's police FAQ refers ordinary stray-dog concerns to Maricopa County Animal Care and Control and distinguishes aggressive or dangerous-animal situations for police attention. The county table also separates healthy animals from sick or injured ones. Describe the behavior, condition and exact location rather than asking only for 'animal control'; those details help identify which published route applies.",
+        "sources": [
+          "https://www.goodyearaz.gov/government/departments/police/traffic-safety/police-faqs"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is different about Roscoe Dog Park’s play spaces?",
+        "answer": "Goodyear describes passive and active areas rather than one undivided exercise space. Choose the area appropriate to your dog and follow the current entrance rules.",
+        "sources": [
+          "https://www.goodyearaz.gov/government/departments/parks-recreation/parks/specialty-parks/roscoe-dog-park",
+          "https://www.goodyearaz.gov/government/departments/police/traffic-safety/police-faqs"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.goodyearaz.gov/government/departments/parks-recreation/parks/specialty-parks/roscoe-dog-park",
+        "label": "Choose a Roscoe play area that fits your dog"
+      },
+      {
+        "url": "https://www.goodyearaz.gov/government/departments/police/traffic-safety/police-faqs",
+        "label": "Separate a stray report from a dangerous-dog call"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Yuma": {
+    "intro": "Yuma's Animal Control Services Unit publishes distinct reporting guidance for lost pets, bites, roaming dogs and neighborhood noise. The city's barking-dog process may involve owner contact and a noise log rather than immediate removal. For wildlife concerns, its reporting page gives an Arizona Game and Fish referral instead of treating wildlife as a domestic shelter intake.",
+    "sections": [
+      {
+        "heading": "Use the staged process for recurring noise",
+        "text": "Yuma describes a barking-complaint process that begins by alerting the owner, then can move to officer contact, a complainant's noise log and prosecutor review. Follow the unit's directions for recording repeat disturbances. A report should describe when and where the noise occurs, not simply request that a dog be taken away. This is different from reporting a bite or an animal currently in danger.",
+        "sources": [
+          "https://www.yumaaz.gov/government/yuma-police-department/animal-control-services/reporting"
+        ]
+      },
+      {
+        "heading": "Give identifying details on a lost-or-found report",
+        "text": "The city asks people reporting a lost or found animal to describe the pet and any identification it wears. Its public-property pickup guidance is separate from the owner's responsibility for a deceased pet whose owner is known. Tell the unit exactly where the animal is and whether an owner can be identified, and use a veterinarian for health questions about your own animal.",
+        "sources": [
+          "https://www.yumaaz.gov/government/yuma-police-department/animal-control-services/reporting"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will a first barking-dog report in Yuma necessarily lead to removal?",
+        "answer": "The city describes a staged response beginning with notifying the owner and potentially using a noise log and further review. Follow the Animal Control Services Unit’s complaint instructions.",
+        "sources": [
+          "https://www.yumaaz.gov/government/yuma-police-department/animal-control-services/reporting"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.yumaaz.gov/government/yuma-police-department/animal-control-services/reporting",
+        "label": "Use the staged process for recurring noise"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Avondale": {
+    "intro": "Avondale is one of the Valley cities with its own animal-response contacts. Maricopa County's table lists different Avondale numbers for healthy animals and those that are sick or injured. Do not assume a referral that works elsewhere in the county applies here; the Arizona Humane Society also identifies Avondale as outside its ordinary field pickup coverage.",
+    "sections": [
+      {
+        "heading": "Use the Avondale-specific found-animal contacts",
+        "text": "The official county lost-and-found page has a separate Avondale row. Check the healthy-animal and sick-or-injured columns before calling, then provide the street location and what you can observe safely. The county also describes using a county tag to locate an owner. A tag lookup and an incident report are complementary steps, not proof that the same team will provide every service.",
+        "sources": [
+          "https://www.esd.maricopa.gov/162/Lost-Found-Pet"
+        ]
+      },
+      {
+        "heading": "Check coverage before requesting an AHS pickup",
+        "text": "Arizona Humane Society's field guidance names Avondale among the communities with their own animal-control departments, where AHS does not provide its usual field pickup service. Contact the local response route rather than waiting on an agency outside its stated coverage. Explain if the animal's condition changes while you are arranging help, particularly if an initially healthy-looking stray is injured or creates a safety concern.",
+        "sources": [
+          "https://www.azhumane.org/report-cruelty/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Avondale covered by Arizona Humane Society’s usual field pickup service?",
+        "answer": "AHS lists Avondale among the cities with their own animal-control departments that it does not ordinarily service. Use the Avondale-specific contacts in the county found-pet directory.",
+        "sources": [
+          "https://www.esd.maricopa.gov/162/Lost-Found-Pet",
+          "https://www.azhumane.org/report-cruelty/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.esd.maricopa.gov/162/Lost-Found-Pet",
+        "label": "Use the Avondale-specific found-animal contacts"
+      },
+      {
+        "url": "https://www.azhumane.org/report-cruelty/",
+        "label": "Check coverage before requesting an AHS pickup"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Queen Creek": {
+    "intro": "Queen Creek's pet-information page lists both Maricopa County and Pinal County animal-care contacts. Start with your actual address or the place an animal was found rather than selecting an agency by the town name alone. For dog identification, use the licensing information linked by the town and confirm which provider serves your location.",
+    "sections": [
+      {
+        "heading": "Resolve the county question before requesting service",
+        "text": "The town publishes contacts for both county animal-control agencies on the same pet-information page. Give the receiving office the full address and describe whether you need licensing, a found-pet report or field help. Do not assume that the first county number displayed covers every Queen Creek address or every nearby unincorporated property; ask the agency to confirm the service boundary attached to the location.",
+        "sources": [
+          "https://www.queencreekaz.gov/government/police-department/pet-information"
+        ]
+      },
+      {
+        "heading": "Keep vaccination documentation with the license record",
+        "text": "Queen Creek's page describes dog licensing together with rabies vaccination documentation. Before applying or renewing, check the current local provider's requirements and keep the certificate available. A vaccination record and a license are related records, not the same document. After a move, confirm the proper licensing jurisdiction rather than carrying forward a previous county's registration without checking.",
+        "sources": [
+          "https://www.queencreekaz.gov/government/police-department/pet-information"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why does Queen Creek list two county animal-care contacts?",
+        "answer": "The town’s pet-information page supplies both Maricopa and Pinal County contacts. Use your full address or found-animal location to confirm the appropriate service instead of choosing only by the town name.",
+        "sources": [
+          "https://www.queencreekaz.gov/government/police-department/pet-information"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.queencreekaz.gov/government/police-department/pet-information",
+        "label": "Resolve the county question before requesting service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Maricopa": {
+    "intro": "The City of Maricopa has a municipal Animal Care and Control service that works with Pinal County. This is different from Maricopa County's animal agency in the Phoenix area. Use the city's police-department animal page for local reports, and check its separate weekday and after-hours instructions before expecting a response from a particular office.",
+    "sections": [
+      {
+        "heading": "Do not confuse the city with the county of the same name",
+        "text": "The municipal page identifies a partnership with Pinal County Animal Care and Control and lists the Pinal County shelter near Casa Grande. For a roaming dog, barking complaint or welfare concern inside the City of Maricopa, start with the city's animal-control route. Searching simply for 'Maricopa animal shelter' can surface the separate Maricopa County system, which is not the partnership described on this city page.",
+        "sources": [
+          "https://www.maricopa-az.gov/Departments/Police-Department/Animal-Care-Control"
+        ]
+      },
+      {
+        "heading": "Use the current route for the day and situation",
+        "text": "Maricopa provides an animal-control line and a separate police non-emergency route for after-hours, Friday-through-Sunday and holiday needs. Its page also links animal resources and a feral-cat TNR request through the Animal Defense League of Arizona. Choose the relevant service instead of assuming the same contact schedules a cat program, handles a loose dog and provides an adoption visit.",
+        "sources": [
+          "https://www.maricopa-az.gov/Departments/Police-Department/Animal-Care-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is City of Maricopa Animal Care and Control the same as Maricopa County’s agency?",
+        "answer": "No. The City of Maricopa describes a partnership with Pinal County and publishes its own municipal animal-control contacts. Maricopa County is a separate system.",
+        "sources": [
+          "https://www.maricopa-az.gov/Departments/Police-Department/Animal-Care-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.maricopa-az.gov/Departments/Police-Department/Animal-Care-Control",
+        "label": "Do not confuse the city with the county of the same name"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Flagstaff": {
+    "intro": "Flagstaff identifies High Country Humane as its first contact for animal management and intake. An owner surrender requires preparation and an appointment, not simply a drive to the shelter. The city's animal-control page also explains that officer availability and call priority affect the response to a field concern.",
+    "sections": [
+      {
+        "heading": "Plan a surrender with High Country Humane",
+        "text": "Flagstaff asks residents considering surrender to complete the appropriate paperwork and arrange an appointment with High Country Humane. Its page says the shelter accepts pets from City of Flagstaff or Coconino County residents. Ask about support that could keep the animal at home as well as intake options; the city's process is designed around a discussion of the individual pet rather than an unscheduled handoff.",
+        "sources": [
+          "https://flagstaff.az.gov/4664/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Give dispatch the location and urgency",
+        "text": "The city has dedicated animal-control officers and says patrol officers may respond when an animal-control officer is unavailable, depending on call load and priority. Describe the animal's condition and any immediate danger so the report can be assessed correctly. The shelter-intake appointment route is a different request from a call about an animal currently loose or at risk in the community.",
+        "sources": [
+          "https://flagstaff.az.gov/4664/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I surrender a pet to High Country Humane without an appointment?",
+        "answer": "Flagstaff’s published instructions require surrender paperwork and an appointment with High Country Humane. Contact the shelter to discuss the pet and current options first.",
+        "sources": [
+          "https://flagstaff.az.gov/4664/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://flagstaff.az.gov/4664/Animal-Control",
+        "label": "Plan a surrender with High Country Humane"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Casa Grande": {
+    "intro": "Casa Grande has its own Animal Care and Adoption Center on East First Avenue. Use this municipal service instead of assuming the City of Maricopa's animal-control page covers Casa Grande because it mentions a nearby road or county shelter. The city's center links local lost-pet, adoption and licensing services, including its own DocuPet route.",
+    "sections": [
+      {
+        "heading": "Choose the municipal center on East First Avenue",
+        "text": "Casa Grande's animal-care page explicitly confirms that the city has its own animal-control service at 202 East First Avenue. Staff ask callers to leave a message for a callback. Tell them whether you are looking for your missing pet, reporting an animal or asking about adoption so they can return the call with the right service information. The general city-hall address is not the animal center's location.",
+        "sources": [
+          "https://www.casagrandeaz.gov/292/Animal-Care-Adoption"
+        ]
+      },
+      {
+        "heading": "Check local licensing and clinic options",
+        "text": "The center's page links Casa Grande pet licensing through DocuPet and lists upcoming clinic information. It also invites residents to contact animal control about low-cost spay/neuter options. Check the current clinic calendar and arrangements directly rather than relying on a past event date. A local licensing application, an animal-care appointment and an adoption visit each have a different purpose.",
+        "sources": [
+          "https://www.casagrandeaz.gov/292/Animal-Care-Adoption"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Casa Grande operate its own animal-control center?",
+        "answer": "Yes. The city identifies its Animal Care and Adoption Center at 202 East First Avenue and links its own lost-pet, adoption and licensing services.",
+        "sources": [
+          "https://www.casagrandeaz.gov/292/Animal-Care-Adoption"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.casagrandeaz.gov/292/Animal-Care-Adoption",
+        "label": "Choose the municipal center on East First Avenue"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Marana": {
+    "intro": "Marana Animal Services publishes its own lost-and-found, sheltering and licensing routes. The town also maintains practical desert-wildlife guidance because an outdoor pet concern may involve a wild animal rather than a stray dog. Describe the species and any contact with your pet before choosing a report or arranging transport.",
+    "sections": [
+      {
+        "heading": "Start with the town’s animal-service categories",
+        "text": "Marana's Animal Services page separates animal lost-and-found, animal control, sheltering and licensing information. Use the category that matches your task and supply the exact address when contacting staff. If you are looking for a missing pet, check the town's found-animal information as well as seeking field help; a report about an animal on a street is not the same as arranging a shelter visit.",
+        "sources": [
+          "https://www.maranaaz.gov/Departments/Animal-Services"
+        ]
+      },
+      {
+        "heading": "Treat wildlife contact as a separate report",
+        "text": "The town advises residents to avoid approaching or feeding wildlife, supervise pets outdoors and contact Marana Animal Control after a pet has contact with a wild animal. Its page directs relocation questions to licensed wildlife-service professionals and warns against bare-handed bat handling. Use a veterinarian promptly for your pet's medical needs while following the town's reporting instructions about the wildlife encounter.",
+        "sources": [
+          "https://www.maranaaz.gov/Departments/Animal-Services/Living-with-desert-wildlife"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where does Marana direct questions after a pet has contact with wildlife?",
+        "answer": "The town’s desert-wildlife page directs residents to Marana Animal Control for handling and reporting guidance. Medical questions about an injured pet should also go to a veterinarian.",
+        "sources": [
+          "https://www.maranaaz.gov/Departments/Animal-Services",
+          "https://www.maranaaz.gov/Departments/Animal-Services/Living-with-desert-wildlife"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.maranaaz.gov/Departments/Animal-Services",
+        "label": "Start with the town’s animal-service categories"
+      },
+      {
+        "url": "https://www.maranaaz.gov/Departments/Animal-Services/Living-with-desert-wildlife",
+        "label": "Treat wildlife contact as a separate report"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lake Havasu City": {
+    "intro": "Lake Havasu City's Animal Control Unit is part of the police department and handles loose-animal, welfare and nuisance concerns. Its Animals and Pets page also links local dog-license purchases and renewals. For a lost pet, contact the unit with identifying details; for recurring barking, expect a process aimed at documenting and resolving the disturbance.",
+    "sections": [
+      {
+        "heading": "Report a missing animal through the local unit",
+        "text": "The city asks people with lost-or-found information to contact Lake Havasu City Police. Its animal-control page covers loose animals, injured domestic animals and welfare concerns, alongside licensing links. Give the last-seen or found location rather than only your home address. If another agency or shelter already has the pet, ask where it was taken before arranging a reclaim trip.",
+        "sources": [
+          "https://www.lhcaz.gov/284/Animals-Pets"
+        ]
+      },
+      {
+        "heading": "Document repeated barking concerns",
+        "text": "Lake Havasu City's guidance says animal-control officers work with owners on neighborhood noise problems and may need to observe excessive barking. When a first visit does not capture the disturbance, the page describes continuing response to later complaints. Keep a factual account of times and locations and follow the unit's directions rather than assuming a single call will produce an immediate citation or removal.",
+        "sources": [
+          "https://www.lhcaz.gov/284/Animals-Pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where can I find Lake Havasu City’s dog-license renewal route?",
+        "answer": "The city’s Animals and Pets page links dog-license purchase and renewal, alongside its local animal-control and lost-or-found information.",
+        "sources": [
+          "https://www.lhcaz.gov/284/Animals-Pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lhcaz.gov/284/Animals-Pets",
+        "label": "Report a missing animal through the local unit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Prescott Valley": {
+    "intro": "Prescott Valley Animal Services publishes local lost-pet reporting and dog licensing through DocuPet. A license application needs vaccination documentation, and an issued tag also connects to a lost-pet service. If your animal disappears, use those reporting tools as well as the town and shelter contacts; a tag helps only when its owner record is current.",
+    "sections": [
+      {
+        "heading": "Finish the documentation before expecting a license",
+        "text": "The town says dogs are the pets requiring local licenses and asks for current rabies certification. Its online process allows document uploads, and the license is issued after the required records are received. Check the certificate and owner details before applying. Paying or beginning an application is not the same as completing a license when a supporting record is still missing.",
+        "sources": [
+          "https://www.prescottvalley-az.gov/departments/neighborhood_services/animal_services.php"
+        ]
+      },
+      {
+        "heading": "Use more than one lost-pet reporting route",
+        "text": "Prescott Valley's page advises contacting the town and Yavapai Humane Society when a pet is lost. It also describes the HomeSafe lost-pet service attached to its DocuPet license tags. File the relevant reports and keep the contact information consistent across them. When someone else is helping search, share a recent photograph and the correct town service page so everyone is using the same identifying details.",
+        "sources": [
+          "https://www.prescottvalley-az.gov/departments/neighborhood_services/animal_services.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Prescott Valley issue a license before receiving the required documents?",
+        "answer": "The town says the license is issued after all required documentation is received. Use the online instructions to upload or otherwise submit the vaccination record.",
+        "sources": [
+          "https://www.prescottvalley-az.gov/departments/neighborhood_services/animal_services.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.prescottvalley-az.gov/departments/neighborhood_services/animal_services.php",
+        "label": "Finish the documentation before expecting a license"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

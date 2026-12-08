@@ -1,0 +1,457 @@
+{
+  "Milwaukee": {
+    "intro": "Milwaukee directs dog and cat licensing through MADACC, the Milwaukee Area Domestic Animal Control Commission. The city also explains that reclaim charges depend on where an animal was found, its stay and any licensing needed before release. Contact the receiving agency about the individual pet rather than relying on a single advertised fee.",
+    "sections": [
+      {
+        "heading": "Use MADACC for the license",
+        "text": "The city’s licensing guidance points directly to MADACC’s services page and contact. Keep the vaccination certificate and the correct owner address available. A rabies tag and a current municipal animal license are separate records, so check both when renewing or preparing to reclaim a pet.",
+        "sources": [
+          "https://city.milwaukee.gov/dns/directory/residential/animals/dogandcatfees",
+          "https://madacc.org/services/"
+        ]
+      },
+      {
+        "heading": "Ask for the specific reclaim requirements",
+        "text": "Milwaukee says the cost of returning a dog or cat varies with the find location, stay and registration status. Ask MADACC what identification, ownership records and current charges apply to your animal before pickup. Do not assume a rescue adoption fee describes the municipal impound-release process.",
+        "sources": [
+          "https://city.milwaukee.gov/dns/directory/residential/animals/dogandcatfees"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who handles Milwaukee pet-license purchases?",
+        "answer": "The city directs owners to MADACC for dog and cat licensing. Use the official city link to reach the current service.",
+        "sources": [
+          "https://city.milwaukee.gov/dns/directory/residential/animals/dogandcatfees"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://city.milwaukee.gov/dns/directory/residential/animals/dogandcatfees",
+        "label": "Milwaukee — Use MADACC for the license"
+      },
+      {
+        "url": "https://madacc.org/services/",
+        "label": "Milwaukee — Use MADACC for the license"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Madison": {
+    "intro": "Madison dog outings require two different pieces of paperwork: the municipal dog license and a park dog permit. The park permit matters in ordinary dog-allowed parks as well as off-leash areas. Visitors also need the appropriate permit; bringing a valid license from home does not by itself cover Madison park use.",
+    "sections": [
+      {
+        "heading": "License the pet through the city",
+        "text": "Madison’s Finance page requires city licenses for resident dogs and cats five months and older. Keep the vaccination documentation ready and use the current Treasury process. The license belongs to the local registration system and should not be confused with the separate pass used for dog access to parks.",
+        "sources": [
+          "https://www.madison.gov/finance/treasury/dog-cat-licenses"
+        ]
+      },
+      {
+        "heading": "Check the park permit and exclusions",
+        "text": "Madison Parks requires a daily or annual dog permit in most dog-allowed parks and identifies dog-free park types and areas. A permit is not permission to enter every park space or remove the leash anywhere. Read the specific park rules, including near playgrounds, conservation areas and other restricted sections.",
+        "sources": [
+          "https://www.cityofmadison.com/parks/about/park-rules",
+          "https://www.madison.gov/parks/find-a-park/specialty-facilities/dog-parks"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a Madison dog license the same as the parks dog permit?",
+        "answer": "No. They are separate requirements. Obtain the local license and check the daily or annual park permit needed for the outing.",
+        "sources": [
+          "https://www.madison.gov/finance/treasury/dog-cat-licenses",
+          "https://www.cityofmadison.com/parks/about/park-rules"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.madison.gov/finance/treasury/dog-cat-licenses",
+        "label": "Madison — License the pet through the city"
+      },
+      {
+        "url": "https://www.cityofmadison.com/parks/about/park-rules",
+        "label": "Madison — Check the park permit and exclusions"
+      },
+      {
+        "url": "https://www.madison.gov/parks/find-a-park/specialty-facilities/dog-parks",
+        "label": "Madison — Check the park permit and exclusions"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Green Bay": {
+    "intro": "Green Bay offers fenced off-leash exercise at Whitney and Meyer parks, but the amenities differ. Whitney’s water fountain is seasonal and its page asks visitors to bring cleanup bags. The city separately requires annual dog and cat licensing, so pack the practical supplies and check your pet’s local registration before a park visit.",
+    "sections": [
+      {
+        "heading": "Prepare for the specific dog park",
+        "text": "The city identifies Whitney’s seasonal fountain and asks visitors to bring bags; Meyer has its own listed features. Bring water when the fountain is shut down and keep a leash for entering and leaving. A fenced area does not remove the owner’s supervision and cleanup responsibilities.",
+        "sources": [
+          "https://www.greenbaywi.gov/898/Dog-Parks"
+        ]
+      },
+      {
+        "heading": "Route urgent domestic-animal concerns correctly",
+        "text": "Green Bay’s Animal Control page directs same-day or immediate-danger domestic-animal concerns through the Brown County Public Safety Communications Center’s non-emergency route. It distinguishes wildlife-removal or pest-control questions. Describe the species and urgency rather than expecting the same response for a nuisance raccoon and a dog-bite report.",
+        "sources": [
+          "https://www.greenbaywi.gov/1061/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I count on water at Whitney Dog Exercise Area in winter?",
+        "answer": "No. The city says the fountain is seasonal and shut off during winter. Bring water for the visit.",
+        "sources": [
+          "https://www.greenbaywi.gov/898/Dog-Parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.greenbaywi.gov/898/Dog-Parks",
+        "label": "Green Bay — Prepare for the specific dog park"
+      },
+      {
+        "url": "https://www.greenbaywi.gov/1061/Animal-Control",
+        "label": "Green Bay — Route urgent domestic-animal concerns correctly"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Kenosha": {
+    "intro": "Wisconsin Humane Society’s Kenosha Campus is a local shelter starting point, with separate adoption and surrender-or-arrival arrangements. Do not apply Village of Somers animal-control instructions to a Kenosha city incident just because both routes mention the same campus. Identify where the animal was found before arranging intake or requesting an officer.",
+    "sections": [
+      {
+        "heading": "Check arrival arrangements before transport",
+        "text": "The Kenosha Campus page distinguishes adoption hours from surrender and arrival service. Call the campus about the animal, its condition and the found location before traveling. An open adoption appointment does not establish that every stray or owner surrender can be received on the same schedule.",
+        "sources": [
+          "https://www.wihumane.org/location/kenosha-campus/"
+        ]
+      },
+      {
+        "heading": "Ask about help that fits the need",
+        "text": "The campus lists support services including a Pet Food Pantry and animal-surrender resources. If the problem is keeping an existing pet fed or housed, ask about available help and eligibility before deciding on surrender. A program listing is an invitation to contact staff, not confirmation that every household qualifies or that supplies are always available.",
+        "sources": [
+          "https://www.wihumane.org/location/kenosha-campus/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are Kenosha Campus adoption and animal-arrival schedules identical?",
+        "answer": "The campus publishes those services separately. Check the current arrival or surrender instructions for the specific animal before making a trip.",
+        "sources": [
+          "https://www.wihumane.org/location/kenosha-campus/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wihumane.org/location/kenosha-campus/",
+        "label": "Kenosha — Check arrival arrangements before transport"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Racine": {
+    "intro": "Racine’s licensing rules cover more than dogs and cats: the city also lists ferrets and pot-bellied pigs. Licenses run by calendar year, while rabies and altered-status documents support the application where required. Confirm the correct animal category instead of using a dog-only county summary for every pet in a Racine household.",
+    "sections": [
+      {
+        "heading": "Prepare the city application",
+        "text": "Racine’s Pet Licenses page lists online and in-person options and asks applicants to include the relevant rabies and spay-or-neuter records. Keep the actual documents available rather than only a tag number. Ask the city about an unfamiliar animal category or changed household record before paying for the wrong license.",
+        "sources": [
+          "https://cityofracinewi.gov/clerk/apply-for-permit/pet-licenses/"
+        ]
+      },
+      {
+        "heading": "Distinguish shelter arrivals from adoption visits",
+        "text": "Wisconsin Humane Society’s Racine Campus notes that emergency surrenders and strays can be accommodated on closed days. Contact staff for the situation and current arrival instructions rather than assuming an adoption closure means no animal-service help exists. City registration and shelter intake remain different tasks.",
+        "sources": [
+          "https://www.wihumane.org/location/racine-campus/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Racine require licenses only for cats and dogs?",
+        "answer": "No. The city’s licensing page also lists pot-bellied pigs and ferrets. Use the correct category and ask about the relevant documentation.",
+        "sources": [
+          "https://cityofracinewi.gov/clerk/apply-for-permit/pet-licenses/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cityofracinewi.gov/clerk/apply-for-permit/pet-licenses/",
+        "label": "Racine — Prepare the city application"
+      },
+      {
+        "url": "https://www.wihumane.org/location/racine-campus/",
+        "label": "Racine — Distinguish shelter arrivals from adoption visits"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Appleton": {
+    "intro": "Fox Valley Humane Association lists Appleton among its contracted municipalities and provides separate lost, found and reclaim instructions. A missing-pet search should include local law enforcement and an FVHA report. The shelter’s adoptable-animal list is a different stage from checking strays still being held for an owner.",
+    "sections": [
+      {
+        "heading": "File the matching local report",
+        "text": "FVHA asks people who lose or find a pet to contact local animal control or law enforcement and also file a report with the shelter. Include a photograph and the actual find or last-seen location. Appleton-area postal addresses can belong to neighboring municipalities, so identify the governing community rather than relying on the mailing name alone.",
+        "sources": [
+          "https://www.foxvalleypets.org/lost-found-pets/"
+        ]
+      },
+      {
+        "heading": "Prepare for a reclaim visit",
+        "text": "FVHA’s reclaim instructions include proof of ownership, identification, rabies documentation and the applicable municipal license. Ask staff what applies to the individual animal before pickup. A photograph can help demonstrate a match, but the release process may require more than recognizing a pet in an online post.",
+        "sources": [
+          "https://www.foxvalleypets.org/lost-found-pets/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does an FVHA adoption search replace an Appleton lost-pet report?",
+        "answer": "No. The shelter provides a separate lost-pet report and asks owners to contact local law enforcement or animal control as well. Check its stray information, not only adoptable pets.",
+        "sources": [
+          "https://www.foxvalleypets.org/lost-found-pets/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.foxvalleypets.org/lost-found-pets/",
+        "label": "Appleton — File the matching local report"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Eau Claire": {
+    "intro": "Eau Claire dog parks require a park license or daily use pass in addition to the dog’s ordinary license. The city sells daily passes at the parks and offers city dog licensing through Treasury or online. Prepare both requirements before assuming a vaccination tag or a dog license alone grants off-leash park access.",
+    "sections": [
+      {
+        "heading": "Separate the dog license from the park pass",
+        "text": "The city’s dog-park page requires licensed dogs and either an annual dog-park license or a daily pass. Check the current pass route for the chosen visit and keep the pet’s registration current. A park pass does not replace the underlying dog license or the posted rules of the enclosure.",
+        "sources": [
+          "https://www.eauclairewi.gov/533/Dog-Parks"
+        ]
+      },
+      {
+        "heading": "Use the Humane Association reporting route",
+        "text": "Eau Claire’s Animal Control page directs people to the Eau Claire County Humane Association by phone or online form. For a missing-pet inquiry, provide identifying details and ask which shelter records to check. A general park-access purchase does not file an animal-control or lost-pet report.",
+        "sources": [
+          "https://www.eauclairewi.gov/467/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is an Eau Claire dog license enough for off-leash park entry?",
+        "answer": "No. The city also requires an annual dog-park license or a daily use pass. Review both requirements before visiting.",
+        "sources": [
+          "https://www.eauclairewi.gov/533/Dog-Parks"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.eauclairewi.gov/533/Dog-Parks",
+        "label": "Eau Claire — Separate the dog license from the park pass"
+      },
+      {
+        "url": "https://www.eauclairewi.gov/467/Animal-Control",
+        "label": "Eau Claire — Use the Humane Association reporting route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Waukesha": {
+    "intro": "Use the City of Waukesha Clerk-Treasurer for city pet-licensing questions, and distinguish it from the separate Village of Waukesha. The county’s municipal-clerk list identifies different offices for those communities. That distinction is useful near the city edge, where an address can look local without belonging to the same licensing authority.",
+    "sections": [
+      {
+        "heading": "Identify the correct municipal office",
+        "text": "Waukesha County lists City and Village clerk contacts separately. Check the municipality tied to your property before choosing a license application or using a rule found under the shared Waukesha name. A county location or postal address does not settle the city-versus-village registration question.",
+        "sources": [
+          "https://www.waukeshacounty.gov/county-clerks-office/municipal-clerks-list/"
+        ]
+      },
+      {
+        "heading": "Prepare the city’s animal-license records",
+        "text": "The city’s Animal License application identifies dog and cat transactions and the Clerk-Treasurer contact. Obtain the current form through the city before submitting, and keep vaccination and altered-status evidence ready for any requested documentation. Do not reuse an old fee or annual form without checking the current instructions.",
+        "sources": [
+          "https://www.waukesha-wi.gov/Document_Center/Government/Clerk-Treasurer/Pet%20Licenses/Animal%20License%20Application%202024.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are City and Village of Waukesha pet-license contacts interchangeable?",
+        "answer": "No. Waukesha County’s municipal-clerk directory lists separate offices. Confirm the governing municipality for the home before applying.",
+        "sources": [
+          "https://www.waukeshacounty.gov/county-clerks-office/municipal-clerks-list/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.waukeshacounty.gov/county-clerks-office/municipal-clerks-list/",
+        "label": "Waukesha — Identify the correct municipal office"
+      },
+      {
+        "url": "https://www.waukesha-wi.gov/Document_Center/Government/Clerk-Treasurer/Pet%20Licenses/Animal%20License%20Application%202024.pdf",
+        "label": "Waukesha — Prepare the city’s animal-license records"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Oshkosh": {
+    "intro": "Oshkosh’s current Finance page says animal-license applications and renewals are completed online. Its separate dog-and-cat information page still describes earlier mail and counter options, so start with Finance’s current instructions rather than an older brochure. Have the actual rabies certificate and altered-status proof ready for the application.",
+    "sections": [
+      {
+        "heading": "Follow the current Finance update",
+        "text": "When city pages show different submission methods, use the newer operational instruction or ask Collections to confirm it. Oshkosh Finance explicitly announces online animal-license applications and renewals. Keep the application confirmation and check whether any supporting records remain outstanding before assuming the registration is complete.",
+        "sources": [
+          "https://www.oshkoshwi.gov/Finance/Default.aspx"
+        ]
+      },
+      {
+        "heading": "Use the certificate rather than only the tag",
+        "text": "The city dog-and-cat page specifies a veterinarian-certified rabies certificate showing the next due date and written spay-or-neuter proof where applicable. Keep those documents accessible when starting the online process. A remembered vaccination date or collar tag may not supply all the required application information.",
+        "sources": [
+          "https://www.oshkoshwi.gov/DogCatLicense/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I mail an Oshkosh application just because an older brochure says I can?",
+        "answer": "Start with the current Finance page, which says applications and renewals are now online, or ask Collections to confirm the current method before mailing.",
+        "sources": [
+          "https://www.oshkoshwi.gov/Finance/Default.aspx"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.oshkoshwi.gov/Finance/Default.aspx",
+        "label": "Oshkosh — Follow the current Finance update"
+      },
+      {
+        "url": "https://www.oshkoshwi.gov/DogCatLicense/",
+        "label": "Oshkosh — Use the certificate rather than only the tag"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Janesville": {
+    "intro": "Janesville’s Paw Print Park permit is separate from the ordinary dog license, and the city says it cannot issue the park permit without a current dog license. Prepare the license first, then the park tag. The Clerk-Treasurer handles pet licensing, while the park permit also has a Parks & Recreation purchase option.",
+    "sections": [
+      {
+        "heading": "Complete the license before the park permit",
+        "text": "The city pet-licensing page requires dog and cat licenses from five months and asks for a current rabies certificate. It separately describes Paw Print Park access at Prairie Knoll Park. Check both records before a visit; buying or renewing one does not automatically establish the other.",
+        "sources": [
+          "https://www.janesvillewi.gov/departments-services/clerk-treasurer-s-office/pet-licensing"
+        ]
+      },
+      {
+        "heading": "Keep the city record after adoption or reclaim",
+        "text": "Janesville says people adopting or reclaiming through Humane Society of Southern Wisconsin receive notice to obtain the city license within thirty days. Do not assume the shelter transaction has already finished that municipal registration. Keep the shelter paperwork and vaccination record available for the city application.",
+        "sources": [
+          "https://www.janesvillewi.gov/departments-services/clerk-treasurer-s-office/pet-licensing"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I buy a Janesville Paw Print Park permit before licensing my dog?",
+        "answer": "The city says the park permit cannot be purchased without a current dog license. Complete that registration first.",
+        "sources": [
+          "https://www.janesvillewi.gov/departments-services/clerk-treasurer-s-office/pet-licensing"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.janesvillewi.gov/departments-services/clerk-treasurer-s-office/pet-licensing",
+        "label": "Janesville — Complete the license before the park permit"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "West Allis": {
+    "intro": "West Allis Dog Park requires a separate pass, supported by proof of spay or neuter and current rabies vaccination. The park is on West Hayes Avenue, with access described from Hayes or Cleveland. Prepare the documents before visiting a purchase point; arriving at the gate is not the same as completing pass registration.",
+    "sections": [
+      {
+        "heading": "Bring the pass documents",
+        "text": "The city’s current dog-park page requires altered-status and rabies proof for a pass. Residents can buy passes through the online service, including alongside a dog-license purchase. Keep the underlying license and park-pass records distinct even when the checkout offers both in one visit.",
+        "sources": [
+          "https://www.westalliswi.gov/o/cwa/page/west-allis-dog-park"
+        ]
+      },
+      {
+        "heading": "Use a listed purchase location",
+        "text": "West Allis identifies City Hall’s Customer Service Center and the Police Department as in-person pass purchase points, with their own service windows. Check current hours before traveling and review the park’s control rules. Owners still need a leash available and must keep dogs within view and voice control inside the off-leash area.",
+        "sources": [
+          "https://www.westalliswi.gov/o/cwa/page/west-allis-dog-park"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What proof is needed for a West Allis Dog Park pass?",
+        "answer": "The city asks for proof of spay or neuter and current rabies vaccination. Check the current purchase route and any additional license requirements before visiting.",
+        "sources": [
+          "https://www.westalliswi.gov/o/cwa/page/west-allis-dog-park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.westalliswi.gov/o/cwa/page/west-allis-dog-park",
+        "label": "West Allis — Bring the pass documents"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "La Crosse": {
+    "intro": "La Crosse Police oversees city animal control and takes animals found at large to Coulee Region Humane Society. City pet licensing is handled through PetData, and the city’s cat tag and county dog tag use different labels. Use the city’s lookup instructions when a found animal has a readable tag.",
+    "sections": [
+      {
+        "heading": "Check the named receiving shelter",
+        "text": "The city identifies Coulee Region Humane Society as the destination for animals officers transport. Report a missing pet to the local service and ask the shelter about possible matches. An adoption list may show a different stage from a pet currently held for its owner.",
+        "sources": [
+          "https://www.cityoflacrosse.org/Your-Government/Departments/Police/Police-Services/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Use the tag lookup and local registration",
+        "text": "La Crosse’s page explains that a City of La Crosse cat tag or La Crosse County dog tag can be looked up through PetData. It also states that city licenses renew by calendar year. Keep the pet’s contact record current and distinguish the city process from the county treasurer’s instructions for another municipality.",
+        "sources": [
+          "https://www.cityoflacrosse.org/Your-Government/Departments/Police/Police-Services/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where are animals collected by La Crosse officers taken?",
+        "answer": "The city says animals found at large are transported to Coulee Region Humane Society. Check there while reporting the pet missing locally.",
+        "sources": [
+          "https://www.cityoflacrosse.org/Your-Government/Departments/Police/Police-Services/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoflacrosse.org/Your-Government/Departments/Police/Police-Services/Animal-Control",
+        "label": "La Crosse — Check the named receiving shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

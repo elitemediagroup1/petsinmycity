@@ -1,0 +1,150 @@
+{
+  "Providence": {
+    "intro": "Providence Animal Care & Control publishes separate guidance for animal bites, lost pets and wildlife questions. Its lost-and-found page asks owners to contact the center about a missing pet; staff can explain an animal’s impound and reclaim steps. A wildlife concern may need a different service from routine shelter intake.",
+    "sections": [
+      {
+        "heading": "Ask about the actual impound record",
+        "text": "Providence says its Animal Services Representative can explain how an animal arrived, the general area where it was found and the required reclaim steps. Use that conversation to confirm a possible match instead of relying only on a photograph.",
+        "sources": [
+          "https://www.providenceri.gov/animal-control/lost-found/"
+        ]
+      },
+      {
+        "heading": "Know the limits of wildlife assistance",
+        "text": "The city FAQ says staff cannot climb trees, enter attics or dismantle structures to retrieve animals. Explain where the animal is located so the service can identify a suitable response or referral.",
+        "sources": [
+          "https://www.providenceri.gov/animal-control/faqs/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can Animal Control retrieve wildlife from inside a structure?",
+        "answer": "Providence lists entering attics, going beneath structures and dismantling structures among services it cannot provide.",
+        "sources": [
+          "https://www.providenceri.gov/animal-control/faqs/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.providenceri.gov/animal-control/faqs/",
+        "label": "City of Providence FAQs - City of Providence"
+      },
+      {
+        "url": "https://www.providenceri.gov/animal-control/lost-found/",
+        "label": "City of Providence Lost and Found Cats and Dogs + TNR - City of Providence"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cranston": {
+    "intro": "Cranston Police’s Animal Shelter page separates public visiting from animal-control duty. A day closed to visitors does not necessarily mean nobody is answering animal-control calls. Adoption applications are completed at the shelter with its coordinator, while dog licensing is a separate city requirement identified on the same page.",
+    "sections": [
+      {
+        "heading": "Confirm the kind of visit",
+        "text": "The police page distinguishes adoption appointments and shelter visiting from officer duties. Ask about the individual animal and the purpose of your visit rather than assuming the public schedule covers every service.",
+        "sources": [
+          "https://cranstonpoliceri.gov/animalshelter/"
+        ]
+      },
+      {
+        "heading": "Prepare adoption and identification questions",
+        "text": "Cranston lists adoption paperwork and microchip information with its shelter instructions. Confirm the current application and payment arrangements directly; the page’s operational details should take priority over a copied third-party listing.",
+        "sources": [
+          "https://cranstonpoliceri.gov/animalshelter/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a public-closed day mean no animal-control work takes place?",
+        "answer": "Not necessarily. Cranston’s published schedule identifies officer duties on some days when the shelter is closed to visitors.",
+        "sources": [
+          "https://cranstonpoliceri.gov/animalshelter/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cranstonpoliceri.gov/animalshelter/",
+        "label": "Animal Shelter | Cranston Police Department Services RI"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Warwick": {
+    "intro": "Warwick’s City Clerk publishes the dog-license process, while Warwick Police provides animal-control and shelter information. The clerk’s current instructions call for mailed new licenses and renewals with rabies documentation. Follow that page for registration rather than assuming a shelter visit or an older police summary is the current application route.",
+    "sections": [
+      {
+        "heading": "Include the vaccination certificate",
+        "text": "The clerk says a dog license cannot be issued without a rabies certificate. Its mailing instructions also specify the return-envelope and payment requirements, so check the current list before sending an application.",
+        "sources": [
+          "https://www.warwickri.gov/201/Dog-License-Information"
+        ]
+      },
+      {
+        "heading": "Keep the city’s records current",
+        "text": "Warwick asks owners to notify the Dog License Division when a licensed dog has been rehomed or has died. That lets the clerk update the registration record rather than continuing to treat it as an active household dog.",
+        "sources": [
+          "https://www.warwickri.gov/201/Dog-License-Information"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Where should I check the current license application method?",
+        "answer": "Use Warwick City Clerk’s Dog License Information page, which publishes the new-license and renewal mailing instructions.",
+        "sources": [
+          "https://www.warwickri.gov/201/Dog-License-Information"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.warwickri.gov/201/Dog-License-Information",
+        "label": "Warwick City Clerk — dog licenses"
+      },
+      {
+        "url": "https://www.warwickpd.org/index.php/police-divisions/animal-control",
+        "label": "Warwick Police — animal control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pawtucket": {
+    "intro": "Pawtucket’s City Clerk handles annual dog licensing, with an application process for owners and keepers of dogs six months or older. The city distinguishes standard registration from a spay/neuter discount requiring documentation. Keep the rabies and alteration records available rather than expecting shelter adoption paperwork alone to settle the license application.",
+    "sections": [
+      {
+        "heading": "Use the clerk’s license instructions",
+        "text": "The city’s dog-license page identifies the annual registration task and the evidence needed. Check the current application and payment information instead of copying a fee from an old shelter directory.",
+        "sources": [
+          "https://pawtucketri.gov/city-clerks-office/dog-licenses/"
+        ]
+      },
+      {
+        "heading": "Document an alteration discount",
+        "text": "Pawtucket asks for proof of spay or neuter when claiming the reduced license fee. The city says that can be shown on the rabies certificate or a separate alteration certificate.",
+        "sources": [
+          "https://pawtucketri.gov/city-clerks-office/dog-licenses/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What evidence supports the spay/neuter license discount?",
+        "answer": "Pawtucket accepts a rabies certificate stating the alteration or a separate spay/neuter certificate.",
+        "sources": [
+          "https://pawtucketri.gov/city-clerks-office/dog-licenses/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://pawtucketri.gov/city-clerks-office/dog-licenses/",
+        "label": "Dog Licenses - City of Pawtucket"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

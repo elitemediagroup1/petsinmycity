@@ -1,0 +1,346 @@
+{
+  "Philadelphia": {
+    "intro": "Philadelphia\u2019s dog-licensing route goes through ACCT Philly, which also has a city-specific found-animal process. The service boundary matters: ACCT says it cannot generally accept animals found outside Philadelphia. Keep a licensing task separate from reporting a found animal, and use the actual found location when asking about intake.",
+    "sections": [
+      {
+        "heading": "Use the city\u2019s licensing route",
+        "text": "Philadelphia directs dog-license applications and questions to ACCT Philly and gives a deadline after acquiring a dog or moving to the city. Read the current instructions and prepare the requested records. A veterinary vaccination record or a lost-pet report should not be assumed to complete a municipal license.",
+        "sources": [
+          "https://www.phila.gov/services/permits-violations-licenses/get-a-license/get-a-license-for-your-dog/"
+        ]
+      },
+      {
+        "heading": "File the found report even when the animal stays with a finder",
+        "text": "ACCT\u2019s found-pet guidance encourages a report through its linked Petco Love Lost process and explains its limited space. It distinguishes Philadelphia-found animals from animals outside the city. Contact the appropriate receiving organization before transporting a pet across that boundary.",
+        "sources": [
+          "https://acctphilly.org/found-a-pet/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can ACCT Philly automatically accept an animal found in another municipality?",
+        "answer": "Its published found-pet page says it cannot generally accept animals from outside Philadelphia, with an exception for animals adopted from ACCT. Check the appropriate local receiving service.",
+        "sources": [
+          "https://acctphilly.org/found-a-pet/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.phila.gov/services/permits-violations-licenses/get-a-license/get-a-license-for-your-dog/",
+        "label": "phila.gov \u2014 get a license for your dog"
+      },
+      {
+        "url": "https://acctphilly.org/found-a-pet/",
+        "label": "acctphilly.org \u2014 found a pet"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Pittsburgh": {
+    "intro": "Pittsburgh maintains its own city dog-license process and publishes a separate rule for cats: cats do not need that license, but outdoor cats need identification under the city guidance. Use the city\u2019s pet-owner information rather than assuming the county licensing route or the same paperwork applies to every species.",
+    "sections": [
+      {
+        "heading": "Send the license to the city process",
+        "text": "Pittsburgh\u2019s Dog Licenses page directs the signed application and payment to the City Treasurer\u2019s Pet License Department. It requests proof for the sterilized-animal category and provides help for lost tags. Use the current city form and keep the registration number with the pet\u2019s records.",
+        "sources": [
+          "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Dog-Licenses"
+        ]
+      },
+      {
+        "heading": "Check the cat identification distinction",
+        "text": "The city\u2019s pet-owner guidance says cats do not have to be licensed but describes owner identification for cats allowed outside. Its dog guidance also distinguishes a leash from merely accompanying an animal. Read the species-specific instructions before assuming a dog license settles every identification or walking question.",
+        "sources": [
+          "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/For-Pet-Owners"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Pittsburgh publish the same license requirement for cats as for dogs?",
+        "answer": "No. Its pet-owner page says cats do not have to be licensed and describes a separate identification expectation for outdoor cats.",
+        "sources": [
+          "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/For-Pet-Owners"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/Dog-Licenses",
+        "label": "pittsburghpa.gov \u2014 Dog Licenses"
+      },
+      {
+        "url": "https://www.pittsburghpa.gov/Safety/Animal-Care-Control/For-Pet-Owners",
+        "label": "pittsburghpa.gov \u2014 For Pet Owners"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Allentown": {
+    "intro": "Allentown splits animal questions between its municipal office and Lehigh Valley Humane Society. The city handles matters such as barking, dog licenses and roadkill; it directs lost pets, held strays, injuries, cruelty and adoption questions to the humane society. Match the task before choosing a contact or shelter visit.",
+    "sections": [
+      {
+        "heading": "Use the city office for the listed municipal concerns",
+        "text": "Allentown\u2019s Animal Control page groups barking, waste accumulation, dog licensing and roadkill with the city office. Give the location and describe the concern clearly. A call about one of those administrative or neighborhood matters is different from asking where a particular animal is housed.",
+        "sources": [
+          "https://www.allentownpa.gov/en-us/Government/Departments/Public-Works/Recycling-Solid-Waste/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Keep the humane-society route with the found-pet record",
+        "text": "The same municipal page names Lehigh Valley Humane Society for lost animals, strays being held, injuries, cruelty and adoptions. It also provides a separate wildlife instruction and specifically excludes pets from Old Allentown Cemetery. Do not generalize one service or park rule across the whole city.",
+        "sources": [
+          "https://www.allentownpa.gov/en-us/Government/Departments/Public-Works/Recycling-Solid-Waste/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Allentown send every animal question to one office?",
+        "answer": "No. Its published contact list separates municipal concerns from the lost-pet, injury, cruelty and adoption matters directed to Lehigh Valley Humane Society.",
+        "sources": [
+          "https://www.allentownpa.gov/en-us/Government/Departments/Public-Works/Recycling-Solid-Waste/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.allentownpa.gov/en-us/Government/Departments/Public-Works/Recycling-Solid-Waste/Animal-Control",
+        "label": "allentownpa.gov \u2014 Animal Control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Reading": {
+    "intro": "Reading is listed in Animal Rescue League of Berks County\u2019s 2026 full-service animal-control agreements. The operator has a different off-business-hours route and says it no longer provides overnight on-call service. Keep that current distinction with your contacts rather than assuming a familiar shelter name means an officer is always available through its main desk.",
+    "sections": [
+      {
+        "heading": "Check the current service year and municipality",
+        "text": "ARL\u2019s service-area page expressly lists the City of Reading in its 2026 full-service group. Other Berks municipalities have different agreement types. Use the actual incident address and the current service list instead of treating every county location as the same intake or response arrangement.",
+        "sources": [
+          "https://berksarl.org/animal-control-service-areas/"
+        ]
+      },
+      {
+        "heading": "Save the city\u2019s off-hours route",
+        "text": "ARL\u2019s overnight page identifies a City of Reading contact and explains the end of its overnight on-call service. It also says the shelter cannot provide emergency veterinary care after hours. Use a veterinary service for an urgent medical concern and the published municipality contact for animal-control response.",
+        "sources": [
+          "https://berksarl.org/overnight/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does ARL\u2019s main service relationship mean it supplies overnight on-call care in Reading?",
+        "answer": "The operator\u2019s current overnight page says it stopped overnight on-call services and provides a Reading off-hours contact instead.",
+        "sources": [
+          "https://berksarl.org/overnight/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://berksarl.org/animal-control-service-areas/",
+        "label": "berksarl.org \u2014 animal control service areas"
+      },
+      {
+        "url": "https://berksarl.org/overnight/",
+        "label": "berksarl.org \u2014 overnight"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Erie": {
+    "intro": "The City of Erie is an explicit exception on Erie County\u2019s dog-license page: city residents must obtain the license from the City Treasurer. A county-named website can therefore be informative without being the place to complete this city transaction. Check the residence jurisdiction before starting an application.",
+    "sections": [
+      {
+        "heading": "Follow the City Treasurer instruction",
+        "text": "Erie County directs City of Erie residents to the City Treasurer at City Hall rather than its county application route. Use the current city contact and confirm the documents and payment arrangements before visiting. A county address in the region does not establish that the county issues every resident\u2019s license.",
+        "sources": [
+          "https://eriecountypa.gov/departments/licenses/dog/"
+        ]
+      },
+      {
+        "heading": "Check the deadline when acquiring a dog",
+        "text": "The county guidance explains that Pennsylvania dog licensing can become due at purchase or by the specified age, whichever is earlier. Do not wait for the animal\u2019s next routine veterinary visit to investigate registration. Read the current state and city instructions for the animal\u2019s circumstances.",
+        "sources": [
+          "https://eriecountypa.gov/departments/licenses/dog/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should an Erie city resident simply complete the county\u2019s dog-license transaction?",
+        "answer": "The county page explicitly directs City of Erie residents to the City Treasurer for their dog license.",
+        "sources": [
+          "https://eriecountypa.gov/departments/licenses/dog/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://eriecountypa.gov/departments/licenses/dog/",
+        "label": "eriecountypa.gov \u2014 dog"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bethlehem": {
+    "intro": "Bethlehem\u2019s Police Department and Health Bureau work together on bites, nuisance concerns and stray dogs. Owner surrender is a different task: the city says an owner must locate and contact a shelter directly. Use the public-response route for an incident rather than assuming an officer report arranges a voluntary relinquishment.",
+    "sections": [
+      {
+        "heading": "Describe an exposure or stray-animal incident",
+        "text": "The municipal Animal Control page describes investigation of animal-to-human exposures, nuisance animals and stray dogs. Give the location and what occurred, and follow the responsible office\u2019s reporting instructions. The animal-control role includes enforcement; it is not only an adoption or shelter-information desk.",
+        "sources": [
+          "https://www.bethlehem-pa.gov/police/animal-control/"
+        ]
+      },
+      {
+        "heading": "Arrange owner surrender with a receiving shelter",
+        "text": "Bethlehem expressly places responsibility for arranging voluntary surrender with the owner. Contact the proposed shelter to confirm that it can accept the animal and what process it requires before traveling. A general city animal-control contact does not establish available intake space.",
+        "sources": [
+          "https://www.bethlehem-pa.gov/police/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will a Bethlehem animal-control report automatically arrange an owner surrender?",
+        "answer": "No. The city\u2019s guidance tells owners relinquishing a dog or cat to locate and contact a local shelter themselves.",
+        "sources": [
+          "https://www.bethlehem-pa.gov/police/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.bethlehem-pa.gov/police/animal-control/",
+        "label": "bethlehem-pa.gov \u2014 animal control"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Scranton": {
+    "intro": "Scranton no longer requires a city-issued dog license as of January 2023. Its current Code Enforcement FAQ directs owners to the state or county process instead. That is a change in who issues the license, not a statement that dogs no longer need registration or a tag.",
+    "sections": [
+      {
+        "heading": "Use the updated licensing explanation",
+        "text": "The city FAQ is the practical starting point for the change and links the Pennsylvania licensing resource. Check the animal\u2019s current record and follow the state or county application rather than trying to renew an old Scranton city form.",
+        "sources": [
+          "https://scrantonpa.gov/code/"
+        ]
+      },
+      {
+        "heading": "Keep the tag with the licensed dog",
+        "text": "Scranton\u2019s animal code describes a collar tag carrying the license number and coordination of license records with the county or state. Keep the record linked to the correct animal and contact the current issuing authority about a missing tag or changed owner details.",
+        "sources": [
+          "https://ecode360.com/11604516"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Did ending the Scranton city-issued license remove the need to license a dog?",
+        "answer": "No. The city FAQ directs owners to license through the state or county after the city-issued requirement ended.",
+        "sources": [
+          "https://scrantonpa.gov/code/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://scrantonpa.gov/code/",
+        "label": "scrantonpa.gov \u2014 code"
+      },
+      {
+        "url": "https://ecode360.com/11604516",
+        "label": "ecode360.com \u2014 11604516"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lancaster": {
+    "intro": "Lancaster City\u2019s municipal shelter provider is the Pennsylvania SPCA\u2019s Lancaster Center. The operator says it receives stray dogs picked up by Lancaster City Police and also partners with surrounding municipalities. Give the actual found location before arranging intake; a county-wide shelter reference does not establish one uniform response service.",
+    "sections": [
+      {
+        "heading": "Use the city-confirmed PSPCA connection",
+        "text": "Lancaster\u2019s municipal animal-control page links the Pennsylvania SPCA resource, and the operator identifies its Lancaster Center as the city\u2019s municipal provider. For a dog already collected, ask about the receiving record and current location rather than searching only animals cleared for adoption.",
+        "sources": [
+          "https://www.cityoflancasterpa.gov/services/pests-animal-control/",
+          "https://pspca.org/locations/lancaster/"
+        ]
+      },
+      {
+        "heading": "A cruelty tip is not a general shelter complaint",
+        "text": "Lancaster County\u2019s animal-abuse page describes a dedicated reporting resource and explicitly says general complaints about a shelter or rescue should not go to that tipline. Choose the report matching what you observed; a housing or adoption inquiry needs the relevant organization\u2019s operational contact.",
+        "sources": [
+          "https://www.co.lancaster.pa.us/789/Animal-Abuse"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who identifies itself as Lancaster City\u2019s municipal animal-control provider?",
+        "answer": "The Pennsylvania SPCA\u2019s Lancaster Center identifies that municipal role and describes receiving stray dogs collected by city police.",
+        "sources": [
+          "https://pspca.org/locations/lancaster/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoflancasterpa.gov/services/pests-animal-control/",
+        "label": "cityoflancasterpa.gov \u2014 pests animal control"
+      },
+      {
+        "url": "https://pspca.org/locations/lancaster/",
+        "label": "pspca.org \u2014 lancaster"
+      },
+      {
+        "url": "https://www.co.lancaster.pa.us/789/Animal-Abuse",
+        "label": "co.lancaster.pa.us \u2014 Animal Abuse"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Harrisburg": {
+    "intro": "Humane Society of Harrisburg Area distinguishes humane law enforcement from municipal animal control. Its officer investigates cruelty, neglect and abandonment across Dauphin, Perry and Cumberland Counties, but the organization says this is not a roaming-pet pickup or roadside deceased-animal service. Describe the actual concern before using the cruelty hotline.",
+    "sections": [
+      {
+        "heading": "Use humane law enforcement for the concern it investigates",
+        "text": "HSHA\u2019s service description explains the officer\u2019s cruelty-investigation role and the counties covered. Report the observations and location relevant to that concern. A request to collect an ordinary roaming pet is not automatically a cruelty case and may need the municipality\u2019s response channel.",
+        "sources": [
+          "https://humanesocietyhbg.org/get-assistance/cruelty-investigation/"
+        ]
+      },
+      {
+        "heading": "Choose a shelter visit separately",
+        "text": "The Harrisburg shelter\u2019s operator maintains its own location and visitor information. Confirm the animal\u2019s status, where it is housed and the purpose of the visit before traveling. Humane-investigation authority and a public adoption appointment are different functions even when the organizations are connected.",
+        "sources": [
+          "https://bvspca.org/locations/harrisburg"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does HSHA\u2019s humane law-enforcement officer provide ordinary loose-pet pickup?",
+        "answer": "The organization\u2019s published explanation says it is not animal control and does not pick up roaming pets or roadside deceased animals.",
+        "sources": [
+          "https://humanesocietyhbg.org/get-assistance/cruelty-investigation/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://humanesocietyhbg.org/get-assistance/cruelty-investigation/",
+        "label": "humanesocietyhbg.org \u2014 cruelty investigation"
+      },
+      {
+        "url": "https://bvspca.org/locations/harrisburg",
+        "label": "bvspca.org \u2014 harrisburg"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

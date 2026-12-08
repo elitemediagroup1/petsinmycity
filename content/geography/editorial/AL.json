@@ -1,0 +1,379 @@
+{
+  "Huntsville": {
+    "intro": "Huntsville Animal Services handles city pet registration as well as animal concerns. A rabies tag and a city license serve different purposes here. For a neighborhood complaint, Huntsville Connect is the online starting point; include an exact address so staff can locate the problem.",
+    "sections": [
+      {
+        "heading": "Two tags, two jobs",
+        "text": "The city FAQ distinguishes the vaccination tag issued by a veterinarian from registration issued by Huntsville Animal Services. Bring current rabies documentation when arranging a city license; do not assume a vaccination receipt alone completes registration.",
+        "sources": [
+          "https://www.huntsvilleal.gov/pet-services-faq/"
+        ]
+      },
+      {
+        "heading": "Report a location staff can find",
+        "text": "Huntsville Connect accepts animal and animal-noise concerns. Describe the animal, the problem and its precise location. The animal-complaints page gives a separate wildlife referral, so a wildlife question should not automatically become a shelter drop-off.",
+        "sources": [
+          "https://www.huntsvilleal.gov/environment/animal-services/pet-services/animal-complaints/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I report a barking dog online?",
+        "answer": "Yes. Huntsville identifies Huntsville Connect as an option for animal-related noise complaints and asks for an exact address.",
+        "sources": [
+          "https://www.huntsvilleal.gov/environment/animal-services/pet-services/animal-complaints/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.huntsvilleal.gov/environment/animal-services/pet-services/animal-complaints/",
+        "label": "Animal Complaints - City of Huntsville"
+      },
+      {
+        "url": "https://www.huntsvilleal.gov/pet-services-faq/",
+        "label": "Pet Services - FAQs - City of Huntsville"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Mobile": {
+    "intro": "Start with the City of Mobile Animal Shelter for a city shelter inquiry. Mobile also has a county animal-control operation, whose published enforcement remit centers on unincorporated communities. Giving the location where an animal was found helps the two services identify the appropriate response.",
+    "sections": [
+      {
+        "heading": "Use the city shelter contact",
+        "text": "Mobile’s own Animal Services page identifies its shelter at 855 Owens Street and provides the city shelter email. Use that municipal contact for a city shelter question rather than relying on a search result labeled only “Mobile County.”",
+        "sources": [
+          "https://www.cityofmobile.gov/city-of-mobile-animal-services/"
+        ]
+      },
+      {
+        "heading": "City and county are separate starting points",
+        "text": "The county describes enforcement in unincorporated Mobile County. Its online animal listings include stray-hold animals as well as adoption animals. Ask which agency received the pet before making a trip to reclaim it.",
+        "sources": [
+          "https://www.mobilecountyal.gov/government/departments/animal-control/animal-services/",
+          "https://www.mobilecountyal.gov/government/departments/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a Mobile County shelter listing mean the pet was found in the city?",
+        "answer": "Not necessarily. The city and county publish separate services; ask about the animal’s intake location and the address covered by the request.",
+        "sources": [
+          "https://www.cityofmobile.gov/city-of-mobile-animal-services/",
+          "https://www.mobilecountyal.gov/government/departments/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofmobile.gov/city-of-mobile-animal-services/",
+        "label": "City Of Mobile Animal Shelter : City of Mobile, Alabama"
+      },
+      {
+        "url": "https://www.mobilecountyal.gov/government/departments/animal-control/animal-services/",
+        "label": "Animal Services : Mobile County"
+      },
+      {
+        "url": "https://www.mobilecountyal.gov/government/departments/animal-control/",
+        "label": "Animal Shelter : Mobile County"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Birmingham": {
+    "intro": "Greater Birmingham Humane Society’s Animal Care & Control division is an important first contact for stray-animal questions in the Birmingham area. Its intake and adoption functions are distinct. Tell staff the exact municipality involved before arranging transport, because an officer’s response depends on the jurisdiction covered.",
+    "sections": [
+      {
+        "heading": "Find the intake destination first",
+        "text": "GBHS describes a stray-hold process followed by transfer of unreclaimed animals to its adoption facility. A pet ready for adoption and a newly received stray may therefore be at different stages of the system. Ask for the receiving location when checking a missing pet.",
+        "sources": [
+          "https://gbhs.org/animal-control"
+        ]
+      },
+      {
+        "heading": "Match the request to Animal Care & Control",
+        "text": "The division lists loose and confined strays, cruelty concerns and lost/found records among its work. Those functions differ from choosing an adoptable pet. Describe whether you need an officer, want to report a found animal or are looking for your own pet.",
+        "sources": [
+          "https://gbhs.org/animal-control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I visit the adoption center first for a newly found stray?",
+        "answer": "Contact GBHS Animal Care & Control first to confirm jurisdiction and intake arrangements; its source describes intake and adoption as separate steps.",
+        "sources": [
+          "https://gbhs.org/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://gbhs.org/animal-control",
+        "label": "GBHS"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Montgomery": {
+    "intro": "Montgomery Humane Society separates adoption visits from animal intake. Adoption visitors may walk in, while dropping off a stray or surrendering a pet requires an appointment. The shelter’s intake service is for Montgomery City and County; residents needing help keeping a pet can ask about its intervention program.",
+    "sections": [
+      {
+        "heading": "Book the right kind of visit",
+        "text": "The intake page provides separate requests for stray drop-off and owner surrender. Do not treat adoption-center visiting arrangements as permission to leave an animal. The shelter states that it does not accept stray or surrendered animals from outside Montgomery County.",
+        "sources": [
+          "https://www.montgomeryhumane.com/animal-intake/",
+          "https://www.montgomeryhumane.com/contact-us/"
+        ]
+      },
+      {
+        "heading": "Search the stray list, then contact staff",
+        "text": "The shelter publishes a list specifically for animals found in Montgomery City or County. Newly received animals may not yet be photographed, so absence from the website does not settle a missing-pet search. Contact the lost-and-found team and ask about an in-person check.",
+        "sources": [
+          "https://www.montgomeryhumane.com/lost-found/stray-animals/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is pet surrender the only way to get help?",
+        "answer": "No. Montgomery residents who want to keep their pets can ask about the Pet Resources/Intervention Program before making a surrender appointment.",
+        "sources": [
+          "https://www.montgomeryhumane.com/animal-intake/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.montgomeryhumane.com/animal-intake/",
+        "label": "Montgomery Humane Society — animal intake"
+      },
+      {
+        "url": "https://www.montgomeryhumane.com/contact-us/",
+        "label": "Montgomery Humane Society — departments and visits"
+      },
+      {
+        "url": "https://www.montgomeryhumane.com/lost-found/stray-animals/",
+        "label": "Montgomery Humane Society — stray animals"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Tuscaloosa": {
+    "intro": "Tuscaloosa Metro Animal Shelter receives stray animals for Tuscaloosa County, Tuscaloosa City and Northport. The shelter itself does not collect strays. That distinction matters: contact the appropriate animal-control agency for pickup, and use Metro’s lost-pet process when checking whether your animal has reached the shelter.",
+    "sections": [
+      {
+        "heading": "Pickup and shelter intake are different jobs",
+        "text": "Metro explains that animals collected by the county, Tuscaloosa and Northport animal-control agencies come to its receiving facility. If the animal is still at the location where it was found, ask the relevant agency about collection rather than expecting a shelter van.",
+        "sources": [
+          "https://www.metroanimalshelter.org/services/lost-and-found/lost-pets"
+        ]
+      },
+      {
+        "heading": "Leave a report even without a match",
+        "text": "Metro recommends checking its current animals and completing a lost-pet report with a photograph if the pet is not located. Keep the found location and identifying details handy when speaking with intake staff; an online search is only one part of the local process.",
+        "sources": [
+          "https://www.metroanimalshelter.org/services/lost-and-found/lost-pets"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will Metro Animal Shelter pick up a stray?",
+        "answer": "No. Its lost-pet guidance directs pickup requests to the appropriate animal-control agency.",
+        "sources": [
+          "https://www.metroanimalshelter.org/services/lost-and-found/lost-pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.metroanimalshelter.org/services/lost-and-found/lost-pets",
+        "label": "Lost Pets | Tuscaloosa Metro Animal Shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Hoover": {
+    "intro": "Hoover has its own Animal Control office for uncontrolled animals and excessive animal noise. The city also explains how a complaint can move into Municipal Court. Start by reporting the situation to Animal Control; a formal court complaint involves documentation and further steps rather than a single online allegation.",
+    "sections": [
+      {
+        "heading": "Let trained officers handle capture",
+        "text": "Hoover asks residents not to restrain or capture uncontrolled animals themselves. Describe the animal and location to Animal Control. The city lists assistance to police and fire among the department’s responsibilities, alongside work involving lost, injured and abandoned animals.",
+        "sources": [
+          "https://www.hooveralabama.gov/1298/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Understand the noise-complaint route",
+        "text": "The city describes an initial report followed, where appropriate, by review at the Court Magistrate’s office. Its barking-dog process calls for sworn statements from the complainant and another affected neighbor. Read the current city instructions before assuming a complaint has become a court case.",
+        "sources": [
+          "https://www.hooveralabama.gov/1298/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a barking complaint automatically go to court?",
+        "answer": "No. Hoover describes a separate formalization process after the initial animal-control report, including magistrate review and supporting documentation.",
+        "sources": [
+          "https://www.hooveralabama.gov/1298/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.hooveralabama.gov/1298/Animal-Control",
+        "label": "Animal Control | Hoover, AL - Official Website"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Auburn": {
+    "intro": "Auburn’s Animal Control service handles dog-related enforcement within the city, while CARE Humane Society is another contact in the city’s missing-pet guidance. Auburn FixIt can also take a missing-pet report. Identify whether you are reporting a loose dog, looking for your pet or arranging an owner surrender before choosing the next step.",
+    "sections": [
+      {
+        "heading": "Use Auburn FixIt for a missing-pet report",
+        "text": "The city’s animal-control FAQ names Animal Control, CARE Humane Society and the Auburn FixIt app as ways to report or inquire about a missing pet. Include a current photograph and the last-seen location so those reports describe the same animal.",
+        "sources": [
+          "https://www.auburnal.gov/environmental-services/animal-control/"
+        ]
+      },
+      {
+        "heading": "Owner surrender is not routine officer pickup",
+        "text": "Auburn says its officers do not normally remove an owned animal from the owner’s property. Its FAQ points owners toward CARE Humane Society. Arrange that conversation directly rather than assuming an animal-control report schedules surrender transportation.",
+        "sources": [
+          "https://www.auburnal.gov/environmental-services/animal-control/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who handles an after-hours animal-control emergency?",
+        "answer": "Auburn’s FAQ directs emergency after-hours needs through Public Safety’s non-emergency contact. Use the current city page for that route.",
+        "sources": [
+          "https://www.auburnal.gov/environmental-services/animal-control/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.auburnal.gov/environmental-services/animal-control/",
+        "label": "Animal Control - City of Auburn"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dothan": {
+    "intro": "Dothan places stray-animal reports with the Police Animal Services Division and offers an online citizen-service reporting route. Its police shelter page distinguishes shelter questions from animal complaints. Choose the report channel for an animal still loose in the community, and the shelter contact for an adoption or intake inquiry.",
+    "sections": [
+      {
+        "heading": "Report a stray through the city system",
+        "text": "The city FAQ names Animal Services and the citizen-service portal as options for stray reports. The location and a clear description are more useful than a general neighborhood reference when staff need to identify the animal involved.",
+        "sources": [
+          "https://www.dothan.org/m/faq?cat=24"
+        ]
+      },
+      {
+        "heading": "Separate a complaint from a shelter visit",
+        "text": "The police department’s shelter page routes animal complaints through its Communications Center, while shelter staff answer adoption and other shelter questions. Follow the current police contact instructions rather than expecting a shelter inquiry to dispatch an officer.",
+        "sources": [
+          "https://www.dothanpd.org/about/shelter/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I report a stray online in Dothan?",
+        "answer": "Yes. Dothan’s police FAQ links to its citizen-service reporting portal for stray-animal reports.",
+        "sources": [
+          "https://www.dothan.org/m/faq?cat=24"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dothan.org/m/faq?cat=24",
+        "label": "Dothan — police animal-services FAQs"
+      },
+      {
+        "url": "https://www.dothanpd.org/about/shelter/",
+        "label": "Dothan Police Department — animal shelter"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Madison": {
+    "intro": "Madison city residents should distinguish the City of Madison’s animal-control service from Madison County’s arrangements. Huntsville’s reclaim page explicitly notes that Madison has its own service through the Police Department. Confirm where the animal was found before assuming a Huntsville shelter listing or county contact is the right destination.",
+    "sections": [
+      {
+        "heading": "The city name changes the route",
+        "text": "Huntsville Animal Services says it houses strays for Huntsville and Madison County, but separately identifies Madison city’s Police Department animal-control service. A Madison mailing address alone is not enough to establish which arrangement applies to the incident.",
+        "sources": [
+          "https://www.huntsvilleal.gov/environment/animal-services/lost-and-found/reclaiming-your-pet/"
+        ]
+      },
+      {
+        "heading": "Ask where the animal was received",
+        "text": "When looking for a missing pet, give the found or last-seen address and ask which service handled the report. This avoids treating the county’s receiving arrangement as a promise that every Madison city animal will be at Huntsville Animal Services.",
+        "sources": [
+          "https://www.huntsvilleal.gov/environment/animal-services/lost-and-found/reclaiming-your-pet/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Madison city animal control the same as Madison County animal control?",
+        "answer": "No. Huntsville’s published reclaim guidance explicitly distinguishes Madison city’s police-based service from the county arrangement.",
+        "sources": [
+          "https://www.huntsvilleal.gov/environment/animal-services/lost-and-found/reclaiming-your-pet/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.huntsvilleal.gov/environment/animal-services/lost-and-found/reclaiming-your-pet/",
+        "label": "Reclaiming Your Pet - City of Huntsville"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Decatur": {
+    "intro": "Decatur Animal Services is a municipal shelter serving Decatur residents. Owner surrender requires an approved appointment, and the city directs animal issues outside its limits to Morgan or Lawrence County. Nonemergency concerns can go through Decatur Direct; urgent after-hours situations follow a separate police contact route.",
+    "sections": [
+      {
+        "heading": "Check eligibility before arranging surrender",
+        "text": "The city limits owner-surrender intake to Decatur city residents and asks for an approved appointment. Bring the pet’s history and medical records to help staff understand its needs. The shelter is not an after-hours drop-off location.",
+        "sources": [
+          "https://www.decatur-al.gov/government/departments/animal_services/index.php"
+        ]
+      },
+      {
+        "heading": "Choose Decatur Direct or the urgent route",
+        "text": "Decatur Direct accepts nonemergency animal reports with a location, details and photographs. The city gives separate instructions for urgent bites, potentially dangerous or rabid animals and injured strays. Read those instructions instead of marking every loose-animal report as an emergency.",
+        "sources": [
+          "https://www.decatur-al.gov/government/departments/animal_services/index.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Who helps outside Decatur city limits?",
+        "answer": "The municipal page directs out-of-city animal issues to Morgan County or Lawrence County Animal Control, depending on the address.",
+        "sources": [
+          "https://www.decatur-al.gov/government/departments/animal_services/index.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.decatur-al.gov/government/departments/animal_services/index.php",
+        "label": "Decatur — Animal Services and reporting routes"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

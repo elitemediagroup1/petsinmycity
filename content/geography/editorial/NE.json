@@ -1,0 +1,155 @@
+{
+  "Lincoln": {
+    "intro": "Lincoln divides animal response and shelter care between city Animal Control and Capital Humane Society. When a pet disappears, check both: the city holds lost-and-found records, while the Humane Society may receive an animal brought in by a member of the public. Licensing is handled through the city’s Animal Control service.",
+    "sections": [
+      {
+        "heading": "Make two checks for a missing pet",
+        "text": "The city FAQ tells owners to contact Animal Control and Capital Humane Society. Its explanation matters: a found animal may arrive at the shelter without being picked up by an officer. Share a current photograph and identifying details with both channels rather than assuming one report searches every possible intake record.",
+        "sources": [
+          "https://www.lincoln.ne.gov/City/Departments/Health-Department/Animal-Control/FAQs"
+        ]
+      },
+      {
+        "heading": "Use the city licensing route",
+        "text": "Lincoln Animal Control offers online licensing, in-person service and a separate phone contact for licensing questions. Its office is within the Lincoln-Lancaster County Health Department at O Street; that is different from the Humane Society’s shelter location. Check which task you need before traveling so a license renewal does not become an unnecessary shelter visit.",
+        "sources": [
+          "https://www.lincoln.ne.gov/City/Departments/Health-Department/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why contact both Lincoln Animal Control and Capital Humane Society?",
+        "answer": "They can have different records: a citizen may bring an animal directly to the shelter, while Animal Control also maintains information on animals reported or picked up. The city FAQ recommends checking both.",
+        "sources": [
+          "https://www.lincoln.ne.gov/City/Departments/Health-Department/Animal-Control/FAQs"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.lincoln.ne.gov/City/Departments/Health-Department/Animal-Control/FAQs",
+        "label": "Lincoln — Make two checks for a missing pet"
+      },
+      {
+        "url": "https://www.lincoln.ne.gov/City/Departments/Health-Department/Animal-Control",
+        "label": "Lincoln — Use the city licensing route"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Grand Island": {
+    "intro": "Grand Island’s animal-service roles changed in August 2025: Central Nebraska Humane Society stopped providing field enforcement and directed animal issues to local law enforcement. Its shelter work continued separately. For a loose animal or ordinance complaint, start with Grand Island Police; for a possible shelter match, contact CNHS.",
+    "sections": [
+      {
+        "heading": "Separate officer response from shelter care",
+        "text": "CNHS’s current Animal Control page says local municipalities and law enforcement now handle animal-code enforcement. It lists Grand Island Police as the contact for dispatching an officer. Explain where the animal is and the concern you can observe rather than sending an urgent field request to an adoption inbox.",
+        "sources": [
+          "https://cnhs-gi.com/About/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Check the current city license instructions",
+        "text": "Grand Island Police publishes the city’s pet-license reminder, including purchase through participating veterinary clinics, CNHS and the Utility Customer Service Center. Follow the current year’s instructions and have the requested vaccination information ready. A city license is separate from a shelter adoption application or private microchip registration.",
+        "sources": [
+          "https://www.gipolice.org/o/gipd/article/2559212"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does CNHS still send Grand Island animal-control officers?",
+        "answer": "Its published notice says it ended animal-control services effective August 1, 2025 and directs field issues to local law enforcement. Contact Grand Island Police for the current response route.",
+        "sources": [
+          "https://cnhs-gi.com/About/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cnhs-gi.com/About/Animal-Control",
+        "label": "Grand Island — Separate officer response from shelter care"
+      },
+      {
+        "url": "https://www.gipolice.org/o/gipd/article/2559212",
+        "label": "Grand Island — Check the current city license instructions"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Omaha": {
+    "intro": "Omaha pet licensing is administered through Nebraska Humane Society’s licensing service. Its published coverage includes Omaha and specified nearby areas in Douglas County, but it also lists other jurisdictions. Choose the correct jurisdiction in the licensing process rather than treating every Omaha-area address as the same registration.",
+    "sections": [
+      {
+        "heading": "Use the correct licensing coverage",
+        "text": "The Humane Society’s registration portal identifies its covered jurisdictions and notes Omaha’s reach into areas up to three miles outside city limits. Verify the actual address with the licensing service if you are near that boundary. The postal city on a bill is not always enough to identify the applicable registration.",
+        "sources": [
+          "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS"
+        ]
+      },
+      {
+        "heading": "Know when the online route does not apply",
+        "text": "The portal excludes certain special registrations from ordinary online purchase, including service-animal and dangerous or potentially dangerous-animal licenses. It also says an existing permanent tag is not automatically replaced each year. Contact the licensing service when your pet’s category or tag history does not fit a standard renewal.",
+        "sources": [
+          "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Will an Omaha renewal always produce a new tag?",
+        "answer": "The licensing portal says pets already issued a permanent license tag will not receive another one. Ask the licensing service about a replacement if the existing tag is missing.",
+        "sources": [
+          "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS",
+        "label": "Omaha — Use the correct licensing coverage"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Bellevue": {
+    "intro": "Bellevue pet owners should use the Nebraska licensing service and local veterinary records, not the similarly named Bellevue services in Washington. Nebraska Humane Society’s portal covers Sarpy County, and Bellevue Animal Hospital identifies NHS annual licensing as the local route requiring a current rabies certificate. Confirm the city selection and address before paying.",
+    "sections": [
+      {
+        "heading": "Prepare the Bellevue licensing record",
+        "text": "The Bellevue veterinary practice’s vaccination guidance directs owners to Nebraska Humane Society for annual licensing and explains that a current rabies certificate is needed. Keep the certificate available rather than relying on the rabies tag alone. Confirm the actual city and jurisdiction with the licensing service, particularly when an address lies near a municipal boundary.",
+        "sources": [
+          "https://bellevueanimalhospital.com/veterinary-services/vaccinations/",
+          "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS"
+        ]
+      },
+      {
+        "heading": "Separate renewal from special permits",
+        "text": "NHS’s portal distinguishes ordinary online licenses from categories it cannot sell online, and notes that an existing permanent tag is not automatically reissued. Ask staff about an unusual animal category, special designation or missing permanent tag before starting another ordinary renewal. Avoid using a Washington-state Bellevue license page simply because the city name matches.",
+        "sources": [
+          "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What record should I have ready for Bellevue, Nebraska licensing?",
+        "answer": "Bellevue Animal Hospital’s local guidance says a copy of the current rabies vaccination certificate is needed for licensing through Nebraska Humane Society. Verify any additional requirements with the licensing service.",
+        "sources": [
+          "https://bellevueanimalhospital.com/veterinary-services/vaccinations/"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://bellevueanimalhospital.com/veterinary-services/vaccinations/",
+        "label": "Bellevue — Prepare the Bellevue licensing record"
+      },
+      {
+        "url": "https://licensepet.com/wl3/reg/nehs?ClientId=NEHS",
+        "label": "Bellevue — Prepare the Bellevue licensing record"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

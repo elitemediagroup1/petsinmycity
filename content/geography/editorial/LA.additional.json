@@ -1,0 +1,126 @@
+{
+  "Kenner": {
+    "intro": "Kenner Dog Park is a distinct destination at the city\u2019s Loyola Drive park complex, not a general permission to let a dog run throughout every public park. The parish tourism board describes separate small-dog, large-dog and shared sections. Choose the enclosure that fits the animal and check the posted rules on arrival.",
+    "sections": [
+      {
+        "heading": "Use the city\u2019s named park location",
+        "text": "Kenner\u2019s own facility directory places the dog park at 3800 Loyola Drive. Confirm current access with the park contact before traveling rather than relying on a broad Jefferson Parish park list. Parks with similar names elsewhere in the parish have different locations and arrangements.",
+        "sources": [
+          "https://kenner.la.us/m/directory/department?did=49"
+        ]
+      },
+      {
+        "heading": "Check the section before entering",
+        "text": "The official parish tourism information describes three sections and water and wash facilities at Kenner Dog Park. Judge the actual dogs and conditions present, and use the intended section. An amenities description cannot guarantee a suitable play group or that every feature is working during the visit.",
+        "sources": [
+          "https://www.visitjeffersonparish.com/blog/dog-parks-in-jefferson-parish/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Kenner Dog Park the same place as every dog park in the parish directory?",
+        "answer": "No. The city lists its own Loyola Drive location; the parish guide separately lists parks in other communities.",
+        "sources": [
+          "https://kenner.la.us/m/directory/department?did=49"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://kenner.la.us/m/directory/department?did=49",
+        "label": "kenner.la.us \u2014 department?did=49"
+      },
+      {
+        "url": "https://www.visitjeffersonparish.com/blog/dog-parks-in-jefferson-parish/",
+        "label": "visitjeffersonparish.com \u2014 dog parks in jefferson parish"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Lake Charles": {
+    "intro": "Lake Charles provides animal services and an adoption center through an agreement with the Calcasieu Parish Police Jury. The city\u2019s FAQ is the source for that relationship. Start with the parish animal-service operation for a city request and distinguish an officer response from an adoption or shelter visit.",
+    "sections": [
+      {
+        "heading": "Use the city-confirmed parish service",
+        "text": "The municipal FAQ explicitly identifies the cooperative agreement for animal services and the adoption center. Give the actual Lake Charles incident location when requesting help so the matter can be connected to the correct record and service function. A private rescue listing is not the same municipal arrangement.",
+        "sources": [
+          "https://www.cityoflakecharles.com/m/faq"
+        ]
+      },
+      {
+        "heading": "Choose the animal-service or adoption contact",
+        "text": "Calcasieu\u2019s department directory separately identifies animal-service and animal-adoption functions and gives the official department email. Ask which team handles the particular visit or request. Confirm the receiving location and current arrangements directly before transporting an animal or traveling to meet one.",
+        "sources": [
+          "https://www.calcasieu.gov/services/departments-services",
+          "https://www.calcasieu.gov/services/animal-services-and-adoption/contact-us"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Lake Charles describe a separate city-only animal-service operation on its FAQ?",
+        "answer": "The city says its animal services and adoption center are provided through a cooperative agreement with the Calcasieu Parish Police Jury.",
+        "sources": [
+          "https://www.cityoflakecharles.com/m/faq"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityoflakecharles.com/m/faq",
+        "label": "cityoflakecharles.com \u2014 faq"
+      },
+      {
+        "url": "https://www.calcasieu.gov/services/departments-services",
+        "label": "calcasieu.gov \u2014 departments services"
+      },
+      {
+        "url": "https://www.calcasieu.gov/services/animal-services-and-adoption/contact-us",
+        "label": "calcasieu.gov \u2014 contact us"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "St. George": {
+    "intro": "St. George, Louisiana publishes its own animal-control ordinance, including registration provisions for dogs and cats. The registration cycle and the duration of a rabies vaccination are separate questions. Use the city\u2019s adopted ordinance listing and ask the administering veterinarian or responsible office about the current record rather than assuming a longer vaccine certificate renews registration.",
+    "sections": [
+      {
+        "heading": "Check the adopted city ordinance",
+        "text": "The city\u2019s ordinance index lists 2024-003 for Animal Control and Enforcement. Its registration section describes annual renewal even where the vaccination option lasts longer. Keep the certificate and owner information with the pet\u2019s records and check the current administering process.",
+        "sources": [
+          "https://stgeorgela.gov/ordinances/",
+          "https://stgeorgela.gov/media/i5ilfefa/ordinance-2024-003-animal-searchable.pdf"
+        ]
+      },
+      {
+        "heading": "New residents have a registration task",
+        "text": "The ordinance\u2019s registration section specifically addresses people establishing residence in St. George and calls for an application within 30 days. Ask about the current process and any applicable exception when moving with a dog or cat. Do not treat a proposed intergovernmental agreement as evidence of where every animal-service transaction is now handled.",
+        "sources": [
+          "https://stgeorgela.gov/media/i5ilfefa/ordinance-2024-003-animal-searchable.pdf"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a multi-year rabies vaccination automatically make St. George registration multi-year?",
+        "answer": "The city ordinance describes annual registration renewal separately from the one-year or longer vaccination option. Confirm the current record with the administering professional or office.",
+        "sources": [
+          "https://stgeorgela.gov/ordinances/",
+          "https://stgeorgela.gov/media/i5ilfefa/ordinance-2024-003-animal-searchable.pdf"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://stgeorgela.gov/ordinances/",
+        "label": "stgeorgela.gov \u2014 ordinances"
+      },
+      {
+        "url": "https://stgeorgela.gov/media/i5ilfefa/ordinance-2024-003-animal-searchable.pdf",
+        "label": "stgeorgela.gov \u2014 ordinance 2024 003 animal searchable.pdf"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

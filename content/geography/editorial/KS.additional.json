@@ -1,0 +1,43 @@
+{
+  "Overland Park": {
+    "intro": "Overland Park separates its municipal animal-control response from the place where an impounded animal is reclaimed. The city\u2019s pet-owner guide names Great Plains SPCA for reclaim, while Johnson County\u2019s current contact list directs Overland Park reports to police dispatch. Licensing is another city process, covering both dogs and cats.",
+    "sections": [
+      {
+        "heading": "Keep the response and reclaim routes distinct",
+        "text": "The city guide identifies Great Plains SPCA as the place to claim an impounded animal. Ask about the animal\u2019s record and required reclaim steps before traveling. For an incident needing a response, use Overland Park Police Dispatch as identified by Johnson County\u2019s animal-bite and exposure directory.",
+        "sources": [
+          "https://content.civicplus.com/api/assets/ks-overlandpark/9d82d51e-3fb1-49a1-afac-cdf3543e2191?cache=1800",
+          "https://www.jocogov.org/department/health/disease-containment-program/rabies-exposures-and-animal-bites"
+        ]
+      },
+      {
+        "heading": "Match the license to the vaccination record",
+        "text": "Overland Park\u2019s guide covers licenses for dogs and cats and says a current rabies certificate is needed. It describes multi-year licenses in relation to the vaccination\u2019s validity. Use the current city application and check the record\u2019s dates rather than assuming the physical tag alone proves the license remains current.",
+        "sources": [
+          "https://content.civicplus.com/api/assets/ks-overlandpark/9d82d51e-3fb1-49a1-afac-cdf3543e2191?cache=1800"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the city identify one place for an officer report and another for reclaim?",
+        "answer": "Yes. The official contact directory identifies Overland Park police dispatch for response; the city\u2019s pet-owner guide names Great Plains SPCA for impounded-animal reclaim.",
+        "sources": [
+          "https://content.civicplus.com/api/assets/ks-overlandpark/9d82d51e-3fb1-49a1-afac-cdf3543e2191?cache=1800",
+          "https://www.jocogov.org/department/health/disease-containment-program/rabies-exposures-and-animal-bites"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://content.civicplus.com/api/assets/ks-overlandpark/9d82d51e-3fb1-49a1-afac-cdf3543e2191?cache=1800",
+        "label": "content.civicplus.com \u2014 9d82d51e 3fb1 49a1 afac cdf3543e2191?cache=1800"
+      },
+      {
+        "url": "https://www.jocogov.org/department/health/disease-containment-program/rabies-exposures-and-animal-bites",
+        "label": "jocogov.org \u2014 rabies exposures and animal bites"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}

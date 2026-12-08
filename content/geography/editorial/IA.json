@@ -1,0 +1,437 @@
+{
+  "Des Moines": {
+    "intro": "Des Moines owners moving an existing pet-license record online should contact the City Clerk first: the city links the existing record to the new self-service account before registration. Dog-park access is a separate permit. Complete the record-linking step rather than accidentally creating a second application for a pet already in the city system.",
+    "sections": [
+      {
+        "heading": "Link an existing pet record first",
+        "text": "The city licensing page tells first-time online users who received a mailed notice to contact the Clerk with their name, address and email. Staff link the existing pet information to the account. Keep the notice available and check the dashboard for renewals rather than assuming every first login needs a new pet record.",
+        "sources": [
+          "https://www.dsm.city/departments/city_clerk/animal_licensing.php"
+        ]
+      },
+      {
+        "heading": "Keep the park permit visible",
+        "text": "Des Moines requires a dog-park permit and says the annual permit must be worn visibly by the owner or handler inside the facility. Check that separate requirement and the park’s age and small-dog-area restrictions before visiting. A pet license alone is not the whole park-access process.",
+        "sources": [
+          "https://www.dsm.city/departments/parks_recreation/parks/dogs.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I create a new Des Moines pet record when first registering online?",
+        "answer": "If the city already sent a license notice, its instructions say to contact the Clerk so the existing pet record can be linked to the online account first.",
+        "sources": [
+          "https://www.dsm.city/departments/city_clerk/animal_licensing.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.dsm.city/departments/city_clerk/animal_licensing.php",
+        "label": "Des Moines — Link an existing pet record first"
+      },
+      {
+        "url": "https://www.dsm.city/departments/parks_recreation/parks/dogs.php",
+        "label": "Des Moines — Keep the park permit visible"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Cedar Rapids": {
+    "intro": "Cedar Rapids Animal Care & Control is the city’s municipal shelter and animal-control agency on Washington View Parkway Southwest. It publishes an after-hours animal-emergency route through Police Dispatch, separate from ordinary shelter hours. Use that distinction when a live problem cannot wait for the adoption desk to open.",
+    "sections": [
+      {
+        "heading": "Match the contact to the urgency",
+        "text": "The city’s Animal Care & Control page lists regular shelter service and an after-hours emergency contact. Describe the exact location, animal and current risk when requesting response. A general adoption or volunteer inquiry should not be used as the only channel for an animal emergency.",
+        "sources": [
+          "https://cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php"
+        ]
+      },
+      {
+        "heading": "Check the municipal shelter for a missing pet",
+        "text": "CRACC identifies itself as the city shelter for lost, stray, abandoned and other animals needing care. Contact staff about animals recently received and provide distinguishing details or a photograph. An adoption listing can concern a later stage, so ask directly about a missing pet rather than assuming every shelter animal appears as adoptable.",
+        "sources": [
+          "https://cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is Cedar Rapids’ after-hours animal-emergency route?",
+        "answer": "The official Animal Care & Control page directs those calls to Cedar Rapids Police Dispatch. Check the current published contact instead of waiting for routine shelter hours.",
+        "sources": [
+          "https://cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://cedar-rapids.org/local_government/departments_a_-_f/animal_control/index.php",
+        "label": "Cedar Rapids — Match the contact to the urgency"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Davenport": {
+    "intro": "Davenport’s animal-service arrangements need a current check: the city announced in February 2026 that its Humane Society of Scott County agreement would end at year’s end. Before transporting a found pet or requesting response, use the city’s current Animal Control instructions. Do not treat an older regional shelter directory as a permanent contract record.",
+    "sections": [
+      {
+        "heading": "Check the city’s current routing",
+        "text": "Davenport’s Animal Control page identifies the local service contact, while the dated city announcement explains the planned contract change. Confirm the present arrangement before a shelter trip, especially around the transition. Keep the actual find location with the inquiry so staff can distinguish Davenport from another Scott County municipality.",
+        "sources": [
+          "https://www.citidbus.com/services/animal_control",
+          "https://www.davenportiowa.com/news/what_s_new/city_ending_animal_services_agreement"
+        ]
+      },
+      {
+        "heading": "Use the city-linked licensing service",
+        "text": "Humane Society of Scott County’s current site provides a Davenport city-license route through DocuPet. Verify the municipality before applying, and keep the supporting pet records ready. Buying a license and opening a lost-pet or officer-response report are different tasks even when one organization helps with several services.",
+        "sources": [
+          "https://hssc.us/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Why verify Davenport animal-service instructions before a trip?",
+        "answer": "The city published a 2026 notice announcing a year-end service-agreement change. Use the current city contact to confirm the responsible receiving or response agency rather than relying on an older directory.",
+        "sources": [
+          "https://www.davenportiowa.com/news/what_s_new/city_ending_animal_services_agreement"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.citidbus.com/services/animal_control",
+        "label": "Davenport — Check the city’s current routing"
+      },
+      {
+        "url": "https://www.davenportiowa.com/news/what_s_new/city_ending_animal_services_agreement",
+        "label": "Davenport — Check the city’s current routing"
+      },
+      {
+        "url": "https://hssc.us/",
+        "label": "Davenport — Use the city-linked licensing service"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Sioux City": {
+    "intro": "Sioux City identifies Hannah Inc. as the contracted operator for Animal Control and Adoption and Rescue services. Siouxland Humane Society and foster-based rescues are separate organizations, so ask which service actually has a found animal. A broad Siouxland adoption search is not the same as checking the city’s contracted animal-control intake.",
+    "sections": [
+      {
+        "heading": "Start with the city-designated operator",
+        "text": "Sioux City’s Animal Adoption page identifies the contractor for city animal control and rescue adoption work. Use that city-linked route when asking about an animal collected in Sioux City. Give a photograph and the incident location rather than assuming a familiar nonprofit name identifies the municipal receiving service.",
+        "sources": [
+          "https://www.sioux-city.org/786/Animal-Adoption"
+        ]
+      },
+      {
+        "heading": "Plan visits to separate organizations",
+        "text": "Siouxland Humane Society publishes its own adoption and surrender arrangements, while Noah’s Hope explains that its animals live in foster homes. If a pet interests you at either organization, coordinate through that organization rather than turning up at the city contractor’s shelter. The listing’s actual custodian determines the meeting process.",
+        "sources": [
+          "https://www.siouxlandhumanesociety.org/about-us/locationhours/",
+          "https://www.noahshopeanimalrescue.com/contact/"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are all Sioux City rescue listings housed at the city animal-control shelter?",
+        "answer": "No. For example, Noah’s Hope describes itself as foster-based, while the city identifies a separate contracted Animal Control and Adoption operator. Contact the organization actually holding the animal.",
+        "sources": [
+          "https://www.noahshopeanimalrescue.com/contact/",
+          "https://www.sioux-city.org/786/Animal-Adoption"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.sioux-city.org/786/Animal-Adoption",
+        "label": "Sioux City — Start with the city-designated operator"
+      },
+      {
+        "url": "https://www.siouxlandhumanesociety.org/about-us/locationhours/",
+        "label": "Sioux City — Plan visits to separate organizations"
+      },
+      {
+        "url": "https://www.noahshopeanimalrescue.com/contact/",
+        "label": "Sioux City — Plan visits to separate organizations"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Ankeny": {
+    "intro": "Ankeny Dog Park uses locked gates and a digital key provided after pass purchase. A current dog-park pass is separate from the city’s annual dog or cat license. Set up access before arriving, and read the city’s warning that the park pond is untreated natural water rather than a maintained swimming pool.",
+    "sections": [
+      {
+        "heading": "Prepare the digital gate key",
+        "text": "The park page says annual pass purchasers receive instructions by email for the entry app, and the key is non-transferable. Finish that setup before an outing so you are not waiting at a locked gate. Check the current household and dog eligibility rules and keep proof of the appropriate registration.",
+        "sources": [
+          "https://ankenyiowa.gov/427/Dog-Park"
+        ]
+      },
+      {
+        "heading": "Use the right reporting department",
+        "text": "Ankeny directs barking, loose-animal, bite and cruelty reports to Police Animal Control, but roadway dead-animal requests go to Public Works. Wildlife questions are directed to Iowa DNR-licensed nuisance operators. Identify the situation before submitting so the request reaches the relevant service.",
+        "sources": [
+          "https://ankenyiowa.gov/887/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I enter Ankeny Dog Park by simply showing up with a licensed dog?",
+        "answer": "The city says a Dog Park Pass is required and gates use a digital key sent after pass purchase. Set up the entry instructions before visiting.",
+        "sources": [
+          "https://ankenyiowa.gov/427/Dog-Park"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://ankenyiowa.gov/427/Dog-Park",
+        "label": "Ankeny — Prepare the digital gate key"
+      },
+      {
+        "url": "https://ankenyiowa.gov/887/Animal-Control",
+        "label": "Ankeny — Use the right reporting department"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Iowa City": {
+    "intro": "Iowa City Animal Services operates from the Animal Care and Adoption Center, but shelter coverage and field response depend on the community involved. Its contact page tells people in other incorporated Johnson County cities to check their own city offices. A shared county address does not guarantee the same animal-control arrangement.",
+    "sections": [
+      {
+        "heading": "Confirm the community attached to the animal",
+        "text": "The center’s contact page distinguishes its sheltering contracts and advises residents of other incorporated cities to verify their local provider. Give the actual found or incident location when requesting help. Do not select a response agency solely because the shelter is geographically close.",
+        "sources": [
+          "https://icanimalcenter.org/232/Contact-Us"
+        ]
+      },
+      {
+        "heading": "Ask for lost-and-found matching",
+        "text": "Iowa City’s official department description includes lost-and-found reporting and matching among the center’s services. Send identifying details and a photograph when a pet goes missing and check animals received, not only adoptable pets. A general adoption inquiry does not necessarily create the report needed for reunion matching.",
+        "sources": [
+          "https://www.icgov.org/government/departments-and-divisions/police-department/animal-care-and-adoption-center-animal-shelter"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the Iowa City center automatically provide field service to every Johnson County city?",
+        "answer": "Its contact guidance tells people in other incorporated Johnson County cities to contact their local city office to determine the service provider. Confirm the incident jurisdiction first.",
+        "sources": [
+          "https://icanimalcenter.org/232/Contact-Us"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://icanimalcenter.org/232/Contact-Us",
+        "label": "Iowa City — Confirm the community attached to the animal"
+      },
+      {
+        "url": "https://www.icgov.org/government/departments-and-divisions/police-department/animal-care-and-adoption-center-animal-shelter",
+        "label": "Iowa City — Ask for lost-and-found matching"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "West Des Moines": {
+    "intro": "West Des Moines’ current WestPet page places animal control with Neighborhood Service Specialists and links pet-licensing information. Use that municipal route rather than Des Moines’ separate animal-service system. The similar city names do not establish the same license, response team or shelter-report process.",
+    "sections": [
+      {
+        "heading": "Begin with Neighborhood Services",
+        "text": "The city’s WestPet page identifies the team providing animal control within West Des Moines. Give the precise incident address and what is happening when asking for help. A nearby adoption organization may be useful for a shelter search, but it is not automatically the city’s field-response agency.",
+        "sources": [
+          "https://www.wdm.iowa.gov/government/westpet"
+        ]
+      },
+      {
+        "heading": "Choose the West Des Moines license",
+        "text": "The city’s licenses-and-permits page provides the local pet-license category and identifies a license requirement even where a service-animal fee is waived. Use the city-linked application and ask what records are needed. Fee exemption and exemption from registration are different questions.",
+        "sources": [
+          "https://www.wdm.iowa.gov/government/city-manager/city-clerk/licenses-and-permits"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a waived West Des Moines service-animal fee remove the license requirement?",
+        "answer": "The city’s licensing information lists the service-animal fee as waived while still stating that a license is required. Confirm the documents with the city.",
+        "sources": [
+          "https://www.wdm.iowa.gov/government/city-manager/city-clerk/licenses-and-permits"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.wdm.iowa.gov/government/westpet",
+        "label": "West Des Moines — Begin with Neighborhood Services"
+      },
+      {
+        "url": "https://www.wdm.iowa.gov/government/city-manager/city-clerk/licenses-and-permits",
+        "label": "West Des Moines — Choose the West Des Moines license"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Ames": {
+    "intro": "Ames Animal Shelter’s lost-and-found instructions provide a report route for both a safely held animal and a sighting of one that cannot be approached. Report what you know rather than risking a capture. The city’s own shelter records are the first place to check when asking whether an Ames officer collected your missing pet.",
+    "sections": [
+      {
+        "heading": "Report a sighting even without custody",
+        "text": "Ames asks people to call with a sighting when an animal will not allow approach, so staff can relay the information if an owner inquires. If you can safely hold a found animal, the city also requires a Found Report. A neighborhood post can help, but it does not replace the local shelter record.",
+        "sources": [
+          "https://www.cityofames.org/About-Ames/Frequently-Asked-Questions"
+        ]
+      },
+      {
+        "heading": "Check the city’s animal records",
+        "text": "The city FAQ directs owners to its Lost & Found Pets page for animals in the facility and identifies further search steps if the pet is not listed. Ask staff about a possible match using photographs and unique features. Do not rely only on an adoption list, which can represent a later stage than a new stray intake.",
+        "sources": [
+          "https://www.cityofames.org/About-Ames/Frequently-Asked-Questions"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can I help Ames Animal Shelter with a found animal I cannot safely approach?",
+        "answer": "Yes. The city asks people to call and report the sighting so the information can be passed to an owner who inquires. Do not attempt an unsafe capture.",
+        "sources": [
+          "https://www.cityofames.org/About-Ames/Frequently-Asked-Questions"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofames.org/About-Ames/Frequently-Asked-Questions",
+        "label": "Ames — Report a sighting even without custody"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Waterloo": {
+    "intro": "Waterloo Animal Control handles city field-service requests, while Cedar Bend Humane Society is a shelter contact for animals needing a reunion check. Cedar Bend’s current service page distinguishes Waterloo from rural Black Hawk County and the University of Northern Iowa. Use the actual incident location before choosing among those response routes.",
+    "sections": [
+      {
+        "heading": "Use the Waterloo city response route",
+        "text": "Cedar Bend explicitly says Waterloo Animal Control handles animal-control services within the city and provides different information for other jurisdictions. Explain where the animal is now and whether it is loose or already confined. A rural county request or university incident should not be assigned simply from a Waterloo mailing address.",
+        "sources": [
+          "https://www.cedarbendhumane.org/services/animal-control"
+        ]
+      },
+      {
+        "heading": "Check intake rather than only adoption hours",
+        "text": "Cedar Bend publishes separate Adoption Center and Intake Center schedules. When a pet is missing or an animal needs to be received, use the intake contact and current instructions. An adoption closure does not necessarily describe the availability of every shelter service.",
+        "sources": [
+          "https://www.cedarbendhumane.org/Default.aspx?home="
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does Waterloo use the same field-response contact as every Cedar Bend service area?",
+        "answer": "No. Cedar Bend’s Animal Control page distinguishes Waterloo city service from other jurisdictions, including rural county and university contacts. Give the exact location first.",
+        "sources": [
+          "https://www.cedarbendhumane.org/services/animal-control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cedarbendhumane.org/services/animal-control",
+        "label": "Waterloo — Use the Waterloo city response route"
+      },
+      {
+        "url": "https://www.cedarbendhumane.org/Default.aspx?home=",
+        "label": "Waterloo — Check intake rather than only adoption hours"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Council Bluffs": {
+    "intro": "Council Bluffs has a city Animal Control Division on Railroad Avenue, distinct from Pottawattamie County’s service despite the county office also having a Council Bluffs address. The city division handles local licenses, bites, welfare investigations and permit inspections. Identify whether the property is inside city limits before selecting a form or reporting route.",
+    "sections": [
+      {
+        "heading": "Use the city division for a city incident",
+        "text": "Council Bluffs explicitly describes its Animal Control Division as managing animal matters within city limits. Give the actual incident address when reporting, especially near the boundary. A county office’s postal address is not proof it is the correct field agency for every city neighborhood.",
+        "sources": [
+          "https://www.councilbluffs-ia.gov/2251/Animal-Control"
+        ]
+      },
+      {
+        "heading": "Ask which property permit applies",
+        "text": "The city division lists farm-animal permit inspections and cattery or kennel licenses in addition to ordinary pet licensing. If you are planning a larger animal household or a particular use of the property, ask about that permit first. Individual animal registrations do not automatically approve a separate business or property use.",
+        "sources": [
+          "https://www.councilbluffs-ia.gov/2251/Animal-Control"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is Pottawattamie County’s Council Bluffs mailing address the city Animal Control contact?",
+        "answer": "Not by itself. Council Bluffs publishes its own city-limit Animal Control Division. Confirm the governing location and service before filing.",
+        "sources": [
+          "https://www.councilbluffs-ia.gov/2251/Animal-Control"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.councilbluffs-ia.gov/2251/Animal-Control",
+        "label": "Council Bluffs — Use the city division for a city incident"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  },
+  "Dubuque": {
+    "intro": "Dubuque moved its city pet licensing to DocuPet effective November 2025, while strays continue to be checked through the Dubuque Regional Humane Society. Older PetData instructions can still appear in historical documents. Start with the current city pet page so a renewal reaches the present licensing service.",
+    "sections": [
+      {
+        "heading": "Use the current licensing partner",
+        "text": "The city FAQ identifies the DocuPet change, and the current pet page provides local licensing help. Use the city-linked route and confirm the required vaccination and altered-status documentation. Do not assume an archived city assessment or old renewal notice identifies the present online vendor.",
+        "sources": [
+          "https://www.cityofdubuque.org/m/FAQ",
+          "https://cityofdubuque.org/pets"
+        ]
+      },
+      {
+        "heading": "Check the Regional Humane Society for a stray",
+        "text": "Dubuque Animal Control says stray dogs and cats are taken to the Regional Humane Society. Contact that receiving shelter while filing the missing-pet report and share identifying details. The city also says ordinary nuisance-wildlife trapping is outside its domestic-animal role, so describe the species before requesting response.",
+        "sources": [
+          "https://www.cityofdubuque.org/153/Animal-Control",
+          "https://www.cityofdubuque.org/m/FAQ"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I use an old Dubuque document directing licenses to PetData?",
+        "answer": "The city FAQ says licensing moved to DocuPet in November 2025. Use the current city pet-licensing page to reach the active service.",
+        "sources": [
+          "https://www.cityofdubuque.org/m/FAQ",
+          "https://cityofdubuque.org/pets"
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "url": "https://www.cityofdubuque.org/m/FAQ",
+        "label": "Dubuque — Use the current licensing partner"
+      },
+      {
+        "url": "https://cityofdubuque.org/pets",
+        "label": "Dubuque — Use the current licensing partner"
+      },
+      {
+        "url": "https://www.cityofdubuque.org/153/Animal-Control",
+        "label": "Dubuque — Check the Regional Humane Society for a stray"
+      }
+    ],
+    "reviewedAt": "2026-12-08"
+  }
+}
