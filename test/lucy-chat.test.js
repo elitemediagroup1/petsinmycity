@@ -38,6 +38,9 @@ test('lucy: an allowed request returns a reply and a safety envelope', async (t)
   const body = parseBody(res);
   assert.equal(body.ok, true);
   assert.match(body.reply, /brushing/);
+  const payload = JSON.parse(globalThis.fetch.calls[0].init.body);
+  assert.equal(payload.model, 'claude-sonnet-5-5');
+  assert.deepEqual(payload.thinking, { type: 'between_tools' });
   assert.equal(body.safety.emergency, false);
   assert.ok(body.safety.disclaimer.length > 20);
 });
