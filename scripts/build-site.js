@@ -108,8 +108,9 @@ function build(){
  fs.writeFileSync(path.join(OUT,'robots.txt'),`User-agent: *\nAllow: /\nSitemap: ${origin}/sitemap.xml\n`);
  const urls=[];function walk(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const p=path.join(dir,e.name);if(e.isDirectory())walk(p);else if(e.name==='index.html'){const h=fs.readFileSync(p,'utf8');if(!/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(h))urls.push('/'+path.relative(OUT,p).split(path.sep).join('/').replace(/index\.html$/,''));}}}walk(OUT);
  const old=fs.readFileSync(path.join(ROOT,'sitemap.xml'),'utf8');const oldDates=new Map([...old.matchAll(/<url>\s*<loc>(.*?)<\/loc>\s*<lastmod>(.*?)<\/lastmod>/gs)].map(x=>[x[1],x[2]]));
+ const updatedNewJersey = new Set(['/states/new-jersey/', ...njRoutes, ...nj.searchIndex.map(town => town[2])]);
  const generated=new Set(['/states/','/cities/',...states.map(stateRoute),...all.map(c=>c.route),...topicRoutes,...regionalRoutes,...njRoutes,'/']);
- fs.writeFileSync(path.join(OUT,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.sort().map(u=>`  <url><loc>${origin+u}</loc>${generated.has(u)?'<lastmod>'+checked+'</lastmod>':oldDates.has(origin+u)?'<lastmod>'+oldDates.get(origin+u)+'</lastmod>':''}</url>`).join('\n')+'\n</urlset>\n');
+ fs.writeFileSync(path.join(OUT,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.sort().map(u=>`  <url><loc>${origin+u}</loc>${generated.has(u)?'<lastmod>'+(updatedNewJersey.has(u)?nj.reviewed:checked)+'</lastmod>':oldDates.has(origin+u)?'<lastmod>'+oldDates.get(origin+u)+'</lastmod>':''}</url>`).join('\n')+'\n</urlset>\n');
  const counts={};for(const c of all)counts[c.city.toLowerCase()]=(counts[c.city.toLowerCase()]||0)+1;
  const routes={};for(const c of all){routes[(c.city+', '+c.state).toLowerCase()]=c.route;if(counts[c.city.toLowerCase()]===1)routes[c.city.toLowerCase()]=c.route;}
  fs.writeFileSync(path.join(OUT,'assets/city-routes.js'),'window.PIMC_CITY_ROUTES='+json(routes)+';\n');
