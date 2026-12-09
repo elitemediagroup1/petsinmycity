@@ -34,15 +34,18 @@
   <div class="container">
     <p style="font-family:Nunito;font-weight:700;font-size:0.85rem;letter-spacing:2px;text-transform:uppercase;color:var(--amber-dark);margin-bottom:12px">🐾 Your local pet resource</p>
     <h1>Find Everything Your Pet Needs <span class="highlight">in Your City</span></h1>
+    <p><a href="/ocean-county/">Explore the Ocean County &amp; LBI pet guide</a></p>
     <p class="hero-sub">Start with your city for animal-service contacts, or choose a guide for adoption, veterinary care and everyday pet decisions. The website is free to browse; outside providers set their own charges.</p>
     <p style="font-family:Nunito;font-weight:700;font-size:0.95rem;color:var(--amber-dark);margin:8px 0 22px 0;letter-spacing:0.3px">🐾 Built for pet owners, not advertisers.</p>
-    <div class="hero-search">
+    <form class="hero-search local-search-form" id="local-search-form" novalidate>
       <span style="font-size:1.1rem">📍</span>
-      <input type="text" placeholder="Enter your ZIP code..." id="zip-search-input" maxlength="5" inputmode="numeric" pattern="[0-9]*">
-      <button id="zip-search-btn">Find Pet Resources Near Me</button>
-    </div>
+      <input aria-label="US ZIP code" type="text" placeholder="Enter your ZIP code..." id="zip-search-input" maxlength="5" inputmode="numeric" pattern="[0-9]*">
+      <select id="zip-search-category" aria-label="Pet service"><option value="veterinarian">Veterinarians</option><option value="grooming">Grooming</option><option value="boarding">Boarding</option><option value="training">Dog training</option></select>
+      <button id="zip-search-btn" type="submit">Find Pet Resources Near Me</button>
+    </form>
     <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px">
-      <a href="/pet-insurance/" style="display:inline-flex;align-items:center;gap:6px;padding:12px 22px;background:white;color:var(--amber-dark);border:2px solid var(--amber);border-radius:999px;font-family:Nunito;font-weight:700;font-size:0.95rem;text-decoration:none;transition:all 0.15s">🏥 Explore Pet Insurance</a>
+      <a href="/states/" style="display:inline-flex;align-items:center;gap:6px;padding:12px 22px;background:white;color:var(--amber-dark);border:2px solid var(--amber);border-radius:999px;font-family:Nunito;font-weight:700;font-size:0.95rem;text-decoration:none;transition:all 0.15s">Browse State &amp; City Guides</a>
+      <a href="/lucy/" data-lucy-welcome>Meet Lucy</a>
     </div>
     <div class="hero-trust">
       <span><span class="trust-dot"></span>Free to use</span>
@@ -94,7 +97,7 @@
         <p style="font-family:Inter,sans-serif;font-size:0.8rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,0.85);margin-bottom:8px;">📋 Free Pet Resource</p>
         <h2 style="font-family:Inter,sans-serif;font-weight:800;font-size:1.6rem;color:white;margin-bottom:12px;">Get Free Access to the PetsInMyCity Pet Emergency Planner</h2>
         <p style="font-family:Inter,sans-serif;font-size:1rem;color:rgba(255,255,255,0.92);max-width:540px;margin:0 auto 24px;line-height:1.6;">Create, save, and print a personalized emergency plan for your pet in minutes.</p>
-        <a href="#pimc-email-capture" onclick="event.preventDefault();var t=document.getElementById('pimc-email-capture');if(t){t.scrollIntoView({behavior:'smooth'});}" style="display:inline-block;background:white;color:#92400e;font-family:Inter,sans-serif;font-weight:800;font-size:1rem;padding:14px 34px;border-radius:10px;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,0.15);">Open Free Planner →</a>
+        <a href="/pet-emergency-planner/" style="display:inline-block;background:white;color:#92400e;font-family:Inter,sans-serif;font-weight:800;font-size:1rem;padding:14px 34px;border-radius:10px;text-decoration:none;box-shadow:0 6px 16px rgba(0,0,0,0.15);">Open Free Planner →</a>
       </div>
     </div>
   </section>
@@ -155,42 +158,13 @@
 </section>
 
 
-<section style="padding:0 0 56px 0;background:var(--white)">
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:0;min-height:400px">
-    <div style="overflow:hidden">
-      <img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?w=800&amp;auto=format&amp;fit=crop&amp;q=80" alt="Two dogs running and playing" style="width:100%;height:100%;object-fit:cover">
-    </div>
-    <div style="padding:48px 40px;display:flex;flex-direction:column;justify-content:center;background:var(--cream)">
-      <p style="font-family:Nunito;font-weight:700;font-size:0.8rem;letter-spacing:2px;text-transform:uppercase;color:var(--amber);margin-bottom:12px">Why petsinmycity.com</p>
-      <h2 style="font-family:Nunito;font-weight:800;font-size:1.8rem;color:var(--charcoal);margin-bottom:16px;line-height:1.2">Built for pet owners, not advertisers</h2>
-      <p style="color:var(--gray);font-size:0.95rem;line-height:1.7;margin-bottom:20px">We do not sell your information to multiple companies. When you choose to connect with a provider, your information is only used for that specific request. Free to use, no lead spam, no commitment.</p>
-      <div style="display:flex;flex-direction:column;gap:10px">
-        <div style="display:flex;align-items:center;gap:10px">
-          <span style="width:24px;height:24px;background:var(--sage);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;flex-shrink:0">✓</span>
-          <span style="font-size:0.9rem;color:var(--charcoal);font-weight:500">Free pet insurance quotes</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:10px">
-          <span style="width:24px;height:24px;background:var(--sage);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;flex-shrink:0">✓</span>
-          <span style="font-size:0.9rem;color:var(--charcoal);font-weight:500">Local vet finder by ZIP code</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:10px">
-          <span style="width:24px;height:24px;background:var(--sage);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;flex-shrink:0">✓</span>
-          <span style="font-size:0.9rem;color:var(--charcoal);font-weight:500">Adoption resources near you</span>
-        </div>
-        <div style="display:flex;align-items:center;gap:10px">
-          <span style="width:24px;height:24px;background:var(--sage);border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:0.75rem;flex-shrink:0">✓</span>
-          <span style="font-size:0.9rem;color:var(--charcoal);font-weight:500">Choose which forms and outside services you use</span>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
+
 
 <section class="insurance-section" id="insurance">
   <div class="container">
     <p class="section-label">One part of a care budget</p>
     <h2>Compare Pet Insurance Plans</h2>
-    <p class="section-sub">Read exclusions, waiting periods and payment arrangements alongside the premium. Our insurance guide explains what to ask before choosing a policy.</p>
+    <p class="section-sub">Read exclusions, waiting periods and payment arrangements alongside the premium. Our insurance guide explains what to ask before choosing a policy. PetsInMyCity may earn a commission from the Trupanion link.</p>
     <div class="insurance-grid">
       <div class="ins-card featured">
 
@@ -201,7 +175,7 @@
       <div class="ins-card">
         <h3 class="ins-name">Trupanion</h3>
         <p class="ins-desc">Visit the insurer for the policy available in your state, including exclusions, deductible and any conditions for direct payment.</p>
-        <a href="https://www.trupanion.com/" target="_blank" rel="sponsored noopener"><button class="ins-cta outline">Get a Quote</button></a>
+        <a href="https://trupanion.avo2.net/c/7331487/659116/8654?subId1=homeinsurance" target="_blank" rel="sponsored noopener" data-affiliate-brand="Trupanion" class="ins-cta outline">Get a Trupanion Quote</a>
       </div>
       <div class="ins-card">
         <h3 class="ins-name">Fetch Pet Insurance</h3>
@@ -443,7 +417,8 @@
 
 <div id="site-footer"></div>
 <script src="/assets/safe-markdown.js"></script>
-<script>
+<script src="/assets/lucy-welcome.js" defer></script>
+<script id="local-search-script">
 (function() {
   // Local pet-service search.
   //
@@ -451,9 +426,18 @@
   // is third-party content, so it is built with DOM nodes and textContent - it
   // is never concatenated into an HTML string - and every link is validated
   // through PIMCSafeMarkdown.isAllowedUrl before an <a> is created.
+  var form = document.getElementById('local-search-form');
+  if (!form) return;
+  var category = document.getElementById('zip-search-category');
   var btn = document.getElementById('zip-search-btn');
   var input = document.getElementById('zip-search-input');
   var resultsDiv = document.getElementById('zip-search-results');
+  try {
+    var queryZip = new URLSearchParams(location.search).get('zip');
+    var savedZip = sessionStorage.getItem('pimc-local-zip');
+    var initialZip = /^\d{5}$/.test(queryZip || '') ? queryZip : savedZip;
+    if (/^\d{5}$/.test(initialZip || '')) input.value = initialZip;
+  } catch (error) {}
   if (!resultsDiv) {
     resultsDiv = document.createElement('div');
     resultsDiv.id = 'zip-search-results';
@@ -490,6 +474,7 @@
       box.setAttribute('href', checked.href);
       box.setAttribute('target', '_blank');
       box.setAttribute('rel', 'noopener noreferrer');
+      box.addEventListener('click', function() { if (window.pimcTrack) window.pimcTrack('local_directions_click', {}); });
     }
     var h3 = document.createElement('h3');
     h3.style.cssText = 'font-family:Inter,sans-serif;font-weight:700;font-size:0.95rem;color:#1a1a1a;margin:0 0 6px';
@@ -579,31 +564,34 @@
     }
     busy = true;
     if (btn) { btn.disabled = true; }
-    message('🐾 Finding veterinarians near ' + zip + '...');
+    var selected = category ? category.value : 'veterinarian';
+    try { sessionStorage.setItem('pimc-local-zip', zip); } catch (error) {}
+    var directory = form.parentElement.querySelector('a[href^="/states/"]');
+    if (directory) directory.setAttribute('href', '/states/?q=' + zip);
+    message('Finding pet services near ' + zip + '...');
     fetch('/.netlify/functions/places-search', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ zip: zip, category: 'veterinarian' })
+      body: JSON.stringify({ zip: zip, category: selected })
     })
       .then(function(r) { return r.json().then(function(body) { return { status: r.status, body: body }; }); })
       .then(function(res) {
-        if (res.status === 429 || (res.body && res.body.error)) { fallbackNotice(res.body); return; }
+        if (res.status >= 400 || (res.body && res.body.error)) { fallbackNotice(res.body); return; }
         renderResults(res.body || {});
+        if (window.pimcTrack) window.pimcTrack('local_search_success', { category: selected, result_count: (res.body?.results || []).length });
         // Never let a scroll helper turn a successful search into an error.
         try { resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
       })
       .catch(function() {
-        message('Something went wrong. Please try again.', 'error');
+        var label = category?.selectedOptions[0]?.textContent || 'veterinarians';
+        fallbackNotice({ fallback: { message: 'Live listings could not load. Try again or search on Google Maps.', maps_url: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(label + ' near ' + zip) } });
       })
       .then(function() {
         busy = false;
         if (btn) { btn.disabled = false; }
       });
   }
-  if (btn) { btn.addEventListener('click', searchZip); }
-  if (input) {
-    input.addEventListener('keypress', function(e) { if (e.key === 'Enter') { searchZip(); } });
-  }
+  form.addEventListener('submit', function(event) { event.preventDefault(); searchZip(); });
 })();
 </script>
 

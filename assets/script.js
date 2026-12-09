@@ -25,6 +25,7 @@ return '<footer class="pimc-footer"><div class="container">'+
 '<a href="/adoption/" class="footer-link">Adoption</a>'+
 '<a href="/find-a-vet/" class="footer-link">Find a Vet</a>'+
 '<a href="/states/" class="footer-link">Browse Cities</a>'+
+'<a href="/ocean-county/" class="footer-link">Ocean County &amp; LBI</a>'+
 '</div>'+
 '</div>'+
 '<div>'+
@@ -556,7 +557,7 @@ banner.id = 'pimc-top-banner';
 banner.innerHTML =
 '<div style="background:#f59e0b;color:white;font-family:Inter,sans-serif;font-size:0.85rem;font-weight:600;padding:10px 48px 10px 24px;text-align:center;position:relative;z-index:9998">' +
 '&#128062; Free Pet Emergency Planner &#8212; Create, Save &amp; Print Your Pet&#8217;s Emergency Plan ' +
-'<a href="#pimc-email-capture" data-pimc-banner-scroll style="color:white;text-decoration:underline;font-weight:700">Get yours free &#8594;</a>' +
+'<a href="/pet-emergency-planner/" style="color:white;text-decoration:underline;font-weight:700">Get yours free &#8594;</a>' +
 '<button type="button" data-pimc-banner-dismiss style="position:absolute;right:16px;top:50%;transform:translateY(-50%);background:none;border:none;color:white;font-size:1.1rem;cursor:pointer;line-height:1;opacity:0.8;padding:4px 8px" aria-label="Dismiss">&#10005;</button>' +
 '</div>';
 document.body.insertBefore(banner, document.body.firstChild);
@@ -618,7 +619,4 @@ document.removeEventListener('click', closeAll);
 };
 
 /* Load standardized analytics framework */
-(function(){ try{ var s = document.createElement('script'); s.src = '/assets/analytics.js'; s.defer = true; (document.head || document.documentElement).appendChild(s); }catch(e){} })();
-
-/* Lucy 2.0 first-visit welcome (self-gates via localStorage: pimc-lucy-welcome-seen) */
-(function(){ try{ if(window.localStorage && window.localStorage.getItem('pimc-lucy-welcome-seen')==='1') return; }catch(e){} try{ if(document.getElementById('pimc-lucy-welcome-tag')) return; var w=document.createElement('script'); w.id='pimc-lucy-welcome-tag'; w.src='/assets/lucy-welcome.js'; w.defer=true; (document.head||document.documentElement).appendChild(w); }catch(e){} })();
+(function(){ try{ if(document.querySelector('script[src="/assets/analytics.js"]')) return; var s = document.createElement('script'); s.src = '/assets/analytics.js'; s.defer = true; (document.head || document.documentElement).appendChild(s); }catch(e){} })();

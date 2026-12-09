@@ -1,0 +1,19 @@
+.local-search-form { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.local-search-form input, .local-search-form select {
+  border: 1px solid #c7bfae;
+  border-radius: .65rem;
+  padding: .6rem .8rem;
+  min-height: 44px;
+  max-width: 100%;
+  box-sizing: border-box;
+  font: inherit;
+  color: #28231d;
+  background: #fff;
+}
+.local-finder form { margin-bottom: 1rem; }
+#zip-search-results { scroll-margin-top: 6rem; }
+#zip-search-results a:focus-visible, .local-search-form :focus-visible { outline: 2px solid #204b31; outline-offset: 3px; }
+@media (max-width: 600px) {
+  .local-search-form { align-items: stretch; }
+  .local-search-form input, .local-search-form select, .local-search-form button { width: 100%; min-width: 0; }
+}

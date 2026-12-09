@@ -1,7 +1,7 @@
 /*
  * Lucy 2.0 — Premium First-Visit Welcome Experience · PetsInMyCity
  * Self-contained, client-only. No backend, no API keys, no external services.
- * Shows a premium welcome modal once per browser (localStorage: pimc-lucy-welcome-seen).
+ * Shows the welcome dialog when a visitor chooses Meet Lucy.
  *
  * Media container is future-proof: it shows the brand Lucy artwork today and is
  * ready to swap to a hosted MP4 (or HeyGen export) with NO redesign — just set
@@ -21,7 +21,6 @@
   var LUCY_CAPTIONS_URL = '';               // e.g. '/assets/lucy-welcome.vtt' (recommended when video is set)
   var LUCY_POSTER_URL = '/assets/logo.png'; // poster shown before the video paints
   var LUCY_IMAGE_URL  = '/assets/logo.png'; // static artwork used when no video is configured
-  var OPEN_DELAY_MS   = 800;                // small delay so the page paints first (feels premium, not spammy)
 
   var overlay = null;
   var lastFocused = null;
@@ -34,9 +33,6 @@
     } catch (e) { /* analytics must never break UX */ }
   }
 
-  function alreadySeen() {
-    try { return window.localStorage.getItem(STORAGE_KEY) === '1'; } catch (e) { return false; }
-  }
   function markSeen() {
     try { window.localStorage.setItem(STORAGE_KEY, '1'); } catch (e) {}
   }
@@ -233,8 +229,12 @@
   }
 
   function init() {
-    if (alreadySeen()) return;            // never blocks returning visitors
-    setTimeout(open, OPEN_DELAY_MS);
+    document.querySelectorAll('[data-lucy-welcome]').forEach(function (link) {
+      link.addEventListener('click', function (event) {
+        event.preventDefault();
+        open();
+      });
+    });
   }
 
   // Public API (handy for QA: window.pimcLucyWelcome.reset())

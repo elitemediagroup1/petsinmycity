@@ -61,9 +61,9 @@
      'optIn' channels require explicit consent (SMS, Push).
      ===================================================================== */
   var CHANNELS = [
-    { id: 'email',   label: 'Email',                icon: '\u2709\uFE0F', optIn: false, available: true,  desc: 'Calm, well-written notes from Lucy.' },
-    { id: 'sms',     label: 'Text message (SMS)',   icon: '\u{1F4AC}',     optIn: true,  available: true,  desc: 'Short reminders by text. Opt-in, and easy to stop anytime.' },
-    { id: 'browser', label: 'Browser notifications',icon: '\u{1F514}',     optIn: true,  available: true,  desc: 'Quick nudges in this browser, only if you allow them.' },
+    { id: 'email',   label: 'Email',                icon: '\u2709\uFE0F', optIn: false, available: false, desc: 'Email reminder delivery is not available yet.' },
+    { id: 'sms',     label: 'Text message (SMS)',   icon: '\u{1F4AC}',     optIn: true,  available: false, desc: 'Text reminder delivery is not available yet.' },
+    { id: 'browser', label: 'Browser notifications',icon: '\u{1F514}',     optIn: true,  available: true,  desc: 'In-browser notifications require permission and an open site. Scheduled delivery is not available yet.' },
     { id: 'push',    label: 'Mobile push',          icon: '\u{1F4F1}',     optIn: true,  available: false, desc: 'Coming with the PetsInMyCity app.' }
   ];
 
@@ -311,7 +311,7 @@
     var out = [];
     var ch = state.channels || {};
     ['email', 'sms', 'browser', 'push'].forEach(function (c) {
-      if (ch[c]) { out.push(c); }
+      if (ch[c] && getProvider(c)) { out.push(c); }
     });
     /* Critical (emergency) alerts may use any enabled channel even in quiet hours. */
     return { channels: out, critical: critical };

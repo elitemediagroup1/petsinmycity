@@ -83,6 +83,7 @@
     <div class="pep-save-status" id="pep-save-status"></div>
     <div class="pep-section">
       <h2>🐾 Section 1 — Pet Information</h2>
+      <button type="button" class="pep-btn pep-btn-secondary" id="pep-import" hidden>Fill from My Pets</button>
       <div class="pep-grid">
       <div class="pep-field"><label for="pet-name">Pet Name</label><input type="text" id="pet-name" data-pep=""></div>
       <div class="pep-field"><label for="pet-species">Species</label><select id="pet-species" data-pep=""><option value="">Select...</option><option>Dog</option><option>Cat</option><option>Bird</option><option>Rabbit</option><option>Reptile</option><option>Other</option></select></div>
@@ -212,6 +213,21 @@
   }
   document.addEventListener("DOMContentLoaded", function(){
     load();
+    var importButton = document.getElementById("pep-import");
+    try {
+      var pet = JSON.parse(localStorage.getItem('pimc-my-pets-v1'))?.pets?.[0];
+      if (pet && importButton) {
+        importButton.hidden = false;
+        importButton.addEventListener('click', function(){
+          var values = { 'pet-name': pet.name, 'pet-species': pet.species, 'pet-breed': pet.breed };
+          Object.entries(values).forEach(function(entry){
+            var field = document.getElementById(entry[0]);
+            if (!field.value && typeof entry[1] === 'string') field.value = entry[1];
+          });
+          flash('Pet profile added to empty fields. Save or print your updated plan.');
+        });
+      }
+    } catch(e){}
     var sBtn = document.getElementById("pep-save");
     var pBtn = document.getElementById("pep-print");
     if(sBtn) sBtn.addEventListener("click", save);

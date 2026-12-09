@@ -1,6 +1,7 @@
 /* ===== PetsInMyCity Standardized Analytics Framework v1 ===== */
 /* Centralized GA4 event taxonomy (Measurement ID G-YVNBXJBZZ3). Loaded on every page. */
 (function(){
+    if (window.pimcTrack) return;
     function pimcTrack(name, params){
           try{
                   params = params || {};
