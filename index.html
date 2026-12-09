@@ -38,13 +38,12 @@
     <p class="hero-sub">Start with your city for animal-service contacts, or choose a guide for adoption, veterinary care and everyday pet decisions. The website is free to browse; outside providers set their own charges.</p>
     <p style="font-family:Nunito;font-weight:700;font-size:0.95rem;color:var(--amber-dark);margin:8px 0 22px 0;letter-spacing:0.3px">🐾 Built for pet owners, not advertisers.</p>
     <form class="hero-search local-search-form" id="local-search-form" novalidate>
-      <span style="font-size:1.1rem">📍</span>
       <input aria-label="US ZIP code" type="text" placeholder="Enter your ZIP code..." id="zip-search-input" maxlength="5" inputmode="numeric" pattern="[0-9]*">
       <select id="zip-search-category" aria-label="Pet service"><option value="veterinarian">Veterinarians</option><option value="grooming">Grooming</option><option value="boarding">Boarding</option><option value="training">Dog training</option></select>
       <button id="zip-search-btn" type="submit">Find Pet Resources Near Me</button>
     </form>
-    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px">
-      <a href="/states/" style="display:inline-flex;align-items:center;gap:6px;padding:12px 22px;background:white;color:var(--amber-dark);border:2px solid var(--amber);border-radius:999px;font-family:Nunito;font-weight:700;font-size:0.95rem;text-decoration:none;transition:all 0.15s">Browse State &amp; City Guides</a>
+    <div class="hero-search-actions">
+      <a href="/states/">Browse State &amp; City Guides</a>
       <a href="/lucy/" data-lucy-welcome>Meet Lucy</a>
     </div>
     <div class="hero-trust">
