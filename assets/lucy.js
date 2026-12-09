@@ -9,17 +9,17 @@
   var PLACES_ENDPOINT = '/.netlify/functions/places-search';
 
   var STYLES = [
-      '#lucy-widget-btn{position:fixed;bottom:24px;right:24px;z-index:9999;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font-family:Inter,system-ui,sans-serif}',
+      '#lucy-widget-btn{border:0;background:transparent;padding:0;position:fixed;bottom:24px;right:24px;z-index:9999;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px;font-family:Inter,system-ui,sans-serif}',
       '#lucy-avatar-ring{width:72px;height:72px;border-radius:50%;border:3px solid var(--amber,#F59E0B);overflow:hidden;position:relative;box-shadow:0 6px 22px rgba(245,158,11,.45);animation:lucyPulse 2.4s ease-in-out infinite;background:#fff}',
       '#lucy-avatar-ring img{width:100%;height:100%;object-fit:cover;border-radius:50%}',
       '@keyframes lucyPulse{0%,100%{box-shadow:0 6px 22px rgba(245,158,11,.4)}50%{box-shadow:0 6px 34px rgba(245,158,11,.7)}}',
       '#lucy-label{background:var(--charcoal,#1C1917);color:#fff;font-family:Nunito,sans-serif;font-weight:700;font-size:.75rem;padding:4px 12px;border-radius:999px;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.15)}',
       '#lucy-notif{position:absolute;top:0;right:0;width:16px;height:16px;background:var(--coral,#FB7185);border-radius:50%;border:2px solid #fff;animation:notifPulse 1.8s ease-in-out infinite}',
       '@keyframes notifPulse{0%,100%{transform:scale(1)}50%{transform:scale(1.25)}}',
-      '#lucy-panel{position:fixed;bottom:24px;right:24px;width:380px;height:560px;background:#fff;border-radius:22px;box-shadow:0 20px 70px rgba(0,0,0,.24);z-index:9999;display:none;flex-direction:column;overflow:hidden;border:1px solid var(--border,#E7E5E4);animation:slideUp .32s cubic-bezier(.22,1,.36,1);font-family:Inter,system-ui,sans-serif}',
+      '#lucy-panel{position:fixed;bottom:24px;right:24px;box-sizing:border-box;width:min(380px,calc(100% - 48px));height:min(560px,calc(100% - 48px));background:#fff;border-radius:22px;box-shadow:0 20px 70px rgba(0,0,0,.24);z-index:9999;display:none;flex-direction:column;overflow:hidden;border:1px solid var(--border,#E7E5E4);animation:slideUp .32s cubic-bezier(.22,1,.36,1);font-family:Inter,system-ui,sans-serif}',
       '#lucy-panel.open{display:flex}',
       '@keyframes slideUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}',
-      '#lucy-head{background:linear-gradient(135deg,var(--charcoal,#1C1917),#33302d);padding:16px 18px;display:flex;align-items:center;gap:12px;color:#fff}',
+      '#lucy-head{background:linear-gradient(135deg,var(--charcoal,#1C1917),#33302d);padding:16px 18px;display:flex;align-items:center;gap:12px;color:#fff;flex-shrink:0}',
       '#lucy-head .avatar{width:44px;height:44px;border-radius:50%;overflow:hidden;border:2px solid var(--amber,#F59E0B);flex:none;position:relative}',
       '#lucy-head .avatar img{width:100%;height:100%;object-fit:cover}',
       '#lucy-head .avatar::after{content:\'\';position:absolute;bottom:1px;right:1px;width:10px;height:10px;background:var(--sage-dark,#22C55E);border:2px solid var(--charcoal,#1C1917);border-radius:50%}',
@@ -27,9 +27,9 @@
       '#lucy-head .name{font-family:Nunito,sans-serif;font-weight:800;font-size:1.02rem;line-height:1.2}',
       '#lucy-head .role{font-size:.74rem;opacity:.8;display:flex;align-items:center;gap:5px}',
       '#lucy-head .role::before{content:\'\';width:6px;height:6px;border-radius:50%;background:var(--sage-dark,#22C55E)}',
-      '#lucy-close{background:rgba(255,255,255,.12);border:none;color:#fff;width:32px;height:32px;border-radius:50%;font-size:15px;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center;transition:background .15s}',
+      '#lucy-close{background:rgba(255,255,255,.12);border:none;color:#fff;width:44px;height:44px;border-radius:50%;font-size:15px;cursor:pointer;flex:none;display:flex;align-items:center;justify-content:center;transition:background .15s}',
       '#lucy-close:hover{background:rgba(255,255,255,.25)}',
-      '#lucy-messages{flex:1;overflow-y:auto;padding:18px 16px;display:flex;flex-direction:column;gap:14px;background:var(--cream,#FFFBF5);scroll-behavior:smooth}',
+      '#lucy-messages{flex:1;min-height:0;overflow:auto;overflow-x:hidden;overscroll-behavior:contain;padding:18px 16px;display:flex;flex-direction:column;gap:14px;background:var(--cream,#FFFBF5);scroll-behavior:smooth}',
       '#lucy-messages::-webkit-scrollbar{width:7px}',
       '#lucy-messages::-webkit-scrollbar-thumb{background:rgba(0,0,0,.14);border-radius:99px}',
       '.lucy-row{display:flex;gap:9px;align-items:flex-end;max-width:100%}',
@@ -63,13 +63,13 @@
       '.lucy-suggestion-label{line-height:1.25}',
       '.lucy-link-btn{display:inline-block;background:var(--amber,#F59E0B);color:#fff;padding:8px 16px;border-radius:999px;font-family:Nunito,sans-serif;font-weight:700;font-size:.85rem;text-decoration:none;margin-top:4px}',
       '.lucy-link-btn:hover{background:var(--amber-dark,#D97706)}',
-      '#lucy-input-wrap{padding:12px 14px;border-top:1px solid var(--border,#E7E5E4);display:flex;gap:8px;background:#fff;align-items:center}',
-      '#lucy-input{flex:1;padding:11px 16px;border:1.5px solid var(--border,#E7E5E4);border-radius:999px;font-size:.9rem;font-family:Inter,system-ui,sans-serif;outline:none;transition:border-color .15s,box-shadow .15s}',
+      '#lucy-input-wrap{flex-shrink:0;min-width:0;padding:12px 14px;border-top:1px solid var(--border,#E7E5E4);display:flex;gap:8px;background:#fff;align-items:center}',
+      '#lucy-input{flex:1;min-width:0;width:0;padding:11px 16px;border:1.5px solid var(--border,#E7E5E4);border-radius:999px;font-size:16px;font-family:Inter,system-ui,sans-serif;outline:none;transition:border-color .15s,box-shadow .15s}',
       '#lucy-input:focus{border-color:var(--amber,#F59E0B);box-shadow:0 0 0 3px rgba(245,158,11,.15)}',
-      '#lucy-send{width:42px;height:42px;background:linear-gradient(135deg,var(--amber,#F59E0B),var(--amber-dark,#D97706));border:none;border-radius:50%;color:#fff;font-size:1.05rem;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:transform .12s,opacity .15s}',
+      '#lucy-send{width:44px;height:44px;background:linear-gradient(135deg,var(--amber,#F59E0B),var(--amber-dark,#D97706));border:none;border-radius:50%;color:#fff;font-size:1.05rem;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;transition:transform .12s,opacity .15s}',
       '#lucy-send:hover{transform:scale(1.06)}',
       '#lucy-send:disabled{opacity:.5;cursor:not-allowed;transform:none}',
-      '@media (max-width:768px){#lucy-panel{width:100vw;height:80vh;bottom:0;right:0;border-radius:18px 18px 0 0}.lucy-suggestions{grid-template-columns:1fr 1fr}.lucy-col{max-width:80%}}',
+      '@media (max-width:768px){#lucy-panel{inset:var(--lucy-vv-top,0px) auto auto var(--lucy-vv-left,0px);width:var(--lucy-vv-width,100%);height:100vh;height:var(--lucy-vv-height,100dvh);border-radius:0;border:0;animation:none}#lucy-head{padding-top:max(12px,env(safe-area-inset-top));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}#lucy-input-wrap{padding-bottom:max(12px,env(safe-area-inset-bottom));padding-left:max(12px,env(safe-area-inset-left));padding-right:max(12px,env(safe-area-inset-right))}.lucy-suggestions{grid-template-columns:repeat(2,minmax(0,1fr))}.lucy-col{max-width:86%}}',
       '@media (max-width:380px){.lucy-suggestions{grid-template-columns:1fr}}',
       '@media (prefers-reduced-motion:reduce){#lucy-panel,#lucy-avatar-ring,#lucy-notif,.lucy-typing span,.lucy-suggestion-card,#lucy-send{animation:none!important;transition:none!important}}'
     ].join('\n');
@@ -84,22 +84,26 @@
 
   function ensureMount() {
     if (document.getElementById('lucy-widget-btn')) return;
-    var btn = document.createElement('div');
+    var btn = document.createElement('button');
+    btn.type = 'button';
     btn.id = 'lucy-widget-btn';
+    btn.setAttribute('aria-controls', 'lucy-panel');
     btn.innerHTML = '<div id="lucy-avatar-ring"><div id="lucy-notif"></div><img src="' + LUCY_AVATAR + '" alt="Ask Lucy AI"></div><span id="lucy-label">Ask Lucy AI \u{1F43E}</span>';
     btn.addEventListener('click', openLucy);
     document.body.appendChild(btn);
     var panel = document.createElement('div');
     panel.id = 'lucy-panel';
+    panel.setAttribute('role', 'region');
+    panel.setAttribute('aria-label', 'Chat with Lucy');
     panel.innerHTML = [
       '<div id="lucy-head">',
       '  <div class="avatar"><img src="' + LUCY_AVATAR + '" alt="Lucy"></div>',
       '  <div class="meta"><div class="name">Lucy</div><div class="role">AI Pet Advisor</div></div>',
-      '  <button id="lucy-close" aria-label="Close">\u2715</button>',
+      '  <button id="lucy-close" aria-label="Close Lucy chat">\u2715</button>',
       '</div>',
       '<div id="lucy-messages" aria-live="polite"></div>',
       '<div id="lucy-input-wrap">',
-      '  <input id="lucy-input" type="text" placeholder="Ask Lucy anything..." autocomplete="off">',
+      '  <input id="lucy-input" type="text" aria-label="Message Lucy" placeholder="Ask Lucy anything..." autocomplete="off">',
       '  <button id="lucy-send" aria-label="Send">\u27A4</button>',
       '</div>'
     ].join('\n');
@@ -381,10 +385,23 @@
     var t = document.getElementById('lucy-typing-bubble');
     if (t) t.remove();
   }
+  function syncLucyViewport() {
+    var panel = document.getElementById('lucy-panel');
+    var viewport = window.visualViewport;
+    if (!panel || !viewport || !panel.classList.contains('open')) return;
+    panel.style.setProperty('--lucy-vv-top', viewport.offsetTop + 'px');
+    panel.style.setProperty('--lucy-vv-left', viewport.offsetLeft + 'px');
+    panel.style.setProperty('--lucy-vv-width', viewport.width + 'px');
+    panel.style.setProperty('--lucy-vv-height', viewport.height + 'px');
+  }
+
   function openLucy() {
     ensureMount();
     var p = document.getElementById('lucy-panel');
     p.classList.add('open');
+    syncLucyViewport();
+    window.visualViewport?.addEventListener('resize', syncLucyViewport);
+    window.visualViewport?.addEventListener('scroll', syncLucyViewport);
     var b = document.getElementById('lucy-widget-btn');
     if (b) b.style.display = 'none';
     try { if (window.pimcTrack) { window.pimcTrack('lucy_chat_opened', {}); } else if (window.gtag) { window.gtag('event', 'lucy_chat_opened', {}); } } catch (e) {}
@@ -393,7 +410,11 @@
       appendBot('Hi! \u{1F43E} I\u2019m Lucy, your trusted AI pet companion. Ask me anything \u2014 finding local vets, groomers and boarding, food safety, emergencies, or just a question about your pet. Pick a starting point below, or type your own.');
       renderSuggestions();
     }
-    setTimeout(function () { var i = document.getElementById('lucy-input'); if (i) i.focus(); }, 100);
+    if (!window.matchMedia?.('(max-width:768px)').matches) {
+      document.getElementById('lucy-input')?.focus({ preventScroll: true });
+    } else {
+      document.getElementById('lucy-close')?.focus({ preventScroll: true });
+    }
   }
 
   function renderSuggestions() {
@@ -438,8 +459,10 @@
   function closeLucy() {
     var p = document.getElementById('lucy-panel');
     p.classList.remove('open');
+    window.visualViewport?.removeEventListener('resize', syncLucyViewport);
+    window.visualViewport?.removeEventListener('scroll', syncLucyViewport);
     var b = document.getElementById('lucy-widget-btn');
-    if (b) b.style.display = 'flex';
+    if (b) { b.style.display = 'flex'; b.focus({ preventScroll: true }); }
     // Conversation memory is in-session only. Closing the chat ends the
     // session, so clear it \u2014 nothing is persisted.
     try { if (window.PIMCLucy && window.PIMCLucy.reset) window.PIMCLucy.reset(); } catch (e) {}
@@ -564,12 +587,12 @@ var LUCY_ERROR_COPY = {
   payload_too_large: 'That message was a bit long for me. Could you shorten it?',
   service_unavailable: 'I am temporarily unavailable. Please try again shortly.',
   upstream_timeout: 'That took too long to come back. Try asking me again.',
-  upstream_unavailable: 'I could not reach my brain just now. Try again in a moment.',
+  upstream_unavailable: 'Lucy is temporarily having trouble connecting. Please try again in a moment.',
   origin_not_allowed: 'I could not run from this page.'
 };
 function lucyErrorCopy(code) {
   var base = LUCY_ERROR_COPY[code] || 'Sorry, I had trouble responding just now.';
-  return base + ' In the meantime you can visit [Pet Insurance](/pet-insurance/) or [Find a Vet](/find-a-vet/) directly.';
+  return base + '\n\n[Find a Vet](/find-a-vet/) · [Pet care tools](/tools/)';
 }
 
 async function send(text) {
@@ -613,10 +636,12 @@ async function send(text) {
         conversation.push({ role: 'assistant', content: j.reply });
         appendBot(j.reply);
       } else {
+        conversation.pop();
         appendBot(lucyErrorCopy(j && j.error));
       }
     } catch (e) {
       hideTyping();
+      conversation.pop();
       appendBot('Connection trouble. Try again in a moment, or visit [Pet Insurance](/pet-insurance/) or [Find a Vet](/find-a-vet/) directly.');
     }
     sending = false;

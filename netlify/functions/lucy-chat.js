@@ -35,7 +35,11 @@ const ENDPOINT = 'lucy-chat';
 const MAX_BODY_BYTES = 16 * 1024;
 const MAX_MESSAGES = 30;
 const MAX_MESSAGE_CHARS = 4000;
-const MODEL = process.env.LUCY_MODEL || 'claude-sonnet-4-5';
+const DEFAULT_MODEL = 'claude-sonnet-5-5';
+const configuredModel = process.env.LUCY_MODEL?.trim();
+const MODEL = !configuredModel || /^claude-sonnet-4-5(?:-20250929)?$/.test(configuredModel)
+  ? DEFAULT_MODEL
+  : configuredModel;
 const MAX_TOKENS = 1000;
 const UPSTREAM_TIMEOUT_MS = 25000;
 
@@ -96,6 +100,7 @@ async function callAnthropic(apiKey, messages) {
   const payload = JSON.stringify({
     model: MODEL,
     max_tokens: MAX_TOKENS,
+    ...(MODEL === DEFAULT_MODEL ? { thinking: { type: 'between_tools' }, output_config: { effort: 'low' } } : {}),
     system: SYSTEM_PROMPT,
     messages: messages,
   });
