@@ -1,0 +1,26 @@
+.affiliate-offers {
+  margin: 1.5rem auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  width: min(72rem, calc(100% - 2rem));
+  box-sizing: border-box;
+  border: 1px solid #b3c9b7;
+  border-radius: 1rem;
+  background: #edf6ee;
+  color: #183624;
+}
+.affiliate-offers h2 { margin: 0 0 .5rem; }
+.affiliate-offers p { margin: 0 0 .75rem; }
+.affiliate-disclosure { font-size: .875rem; }
+.affiliate-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.affiliate-button {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem 1rem;
+  border-radius: .5rem;
+  background: #204b31;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+.affiliate-button:hover, .affiliate-button:focus-visible { background: #102b1b; color: #fff; }

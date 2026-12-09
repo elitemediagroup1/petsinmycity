@@ -35,6 +35,23 @@ function resourceList(resources){return `<ul class="geo-resources">${resources.m
 function citations(urls,record){return `<small class="editorial-citations">${[...new Set(urls||[])].map(url=>link(url,(record.sources||[]).find(x=>x.url===url)?.label||new URL(url).hostname)).join(' · ')}</small>`;}
 function localSections(record){return (record.sections||[]).map(s=>`<section class="geo-section editorial-local"><h2>${esc(s.heading)}</h2><p>${esc(s.text)}</p>${citations(s.sources,record)}</section>`).join('');}
 function localFaq(record){return `<section class="geo-section editorial-local"><h2>Local questions, practical answers</h2>${record.faqs.map(f=>`<details><summary>${esc(f.question)}</summary><p>${esc(f.answer)}</p>${citations(f.sources,record)}</details>`).join('')}</section>`;}
+const { renderPlacement } = require('./affiliate-placements');
+const googleTag = '<script async src="https://www.googletagmanager.com/gtag/js?id=G-YVNBXJBZZ3"></script>' +
+ '<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-YVNBXJBZZ3");</script>';
+function wireMarketing(html, route) {
+ const placement = renderPlacement(route);
+ if (placement) {
+  html = html.replace('</head>', '<link rel="stylesheet" href="/assets/affiliate-offers.css"></head>');
+  const afterHero = route === '/' || ['/pet-insurance/', '/online-vet/', '/dna-testing/', '/supplies/'].includes(route);
+  const hero = /(<section\b[^>]*class="[^"]*(?:geo-hero|hero)[^"]*"[^>]*>[\s\S]*?<\/section>)/;
+  const vetWidget = /(<section\b[^>]*><h2>Search practices by ZIP code<\/h2>[\s\S]*?<\/section>)/;
+  const anchor = route === '/find-a-vet/' ? vetWidget : afterHero ? hero : null;
+  html = anchor?.test(html) ? html.replace(anchor, '$1' + placement) : html.includes('</main>') ? html.replace('</main>', placement + '</main>') : html.replace('<div id="site-footer">', placement + '<div id="site-footer">');
+ }
+ if (!html.includes('G-YVNBXJBZZ3')) html = html.replace('</head>', googleTag + '</head>');
+ if (!html.includes('/assets/analytics.js')) html = html.replace('</body>', '<script src="/assets/analytics.js" defer></script></body>');
+ return html;
+}
 function build(){
  fs.rmSync(OUT,{recursive:true,force:true});fs.mkdirSync(OUT,{recursive:true});
  // Explicit public artifact list. Research, tests, source registries and server code are not web assets.
@@ -81,7 +98,7 @@ function build(){
  const counts={};for(const c of all)counts[c.city.toLowerCase()]=(counts[c.city.toLowerCase()]||0)+1;
  const routes={};for(const c of all){routes[(c.city+', '+c.state).toLowerCase()]=c.route;if(counts[c.city.toLowerCase()]===1)routes[c.city.toLowerCase()]=c.route;}
  fs.writeFileSync(path.join(OUT,'assets/city-routes.js'),'window.PIMC_CITY_ROUTES='+json(routes)+';\n');
- function wire(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory())wire(f);else if(e.name==='index.html'){const h=fs.readFileSync(f,'utf8').replace('<div id="site-header"></div>','<div id="site-header">'+brandedShell.header+'</div>').replace('<div id="site-footer"></div>','<div id="site-footer">'+brandedShell.footer+'</div>').replace(/<script src="\/assets\/script.js"/g,'<script src="/assets/city-routes.js"></script><script src="/assets/script.js"');fs.writeFileSync(f,h);}}}wire(OUT);
+ function wire(dir){for(const e of fs.readdirSync(dir,{withFileTypes:true})){const f=path.join(dir,e.name);if(e.isDirectory())wire(f);else if(e.name==='index.html'){const h=fs.readFileSync(f,'utf8').replace('<div id="site-header"></div>','<div id="site-header">'+brandedShell.header+'</div>').replace('<div id="site-footer"></div>','<div id="site-footer">'+brandedShell.footer+'</div>').replace(/<script src="\/assets\/script.js"/g,'<script src="/assets/city-routes.js"></script><script src="/assets/script.js"');const route = "/"+path.relative(OUT,f).split(path.sep).join("/").replace(/index\.html$/,"");fs.writeFileSync(f,wireMarketing(h,route));}}}wire(OUT);
  fs.writeFileSync(path.join(OUT,'geography-manifest.json'),json({version:1,checked,states:states.length,cities:all.length,routes:all}));
  console.log(`Public site built: ${urls.length} indexable routes, ${states.length} state/D.C. hubs, ${all.length} city guides.`);
  return {states,all,urls};
