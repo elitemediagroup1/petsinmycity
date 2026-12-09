@@ -27,6 +27,17 @@
           var a = ev.target.closest && ev.target.closest('a, button');
           if(!a){ return; }
           var href = a.getAttribute && a.getAttribute('href');
+          if(a.hasAttribute('data-affiliate-brand') && href){
+            var url = new URL(href, location.href);
+            pimcTrack('affiliate_click', {
+              affiliate_network: 'impact',
+              affiliate_brand: a.dataset.affiliateBrand,
+              affiliate_placement: url.searchParams.get('subId1') || location.pathname,
+              destination_url: url.origin + url.pathname,
+              link_text: textOf(a)
+            });
+            return;
+          }
           var net = href ? affNet(href) : null;
           if(net){ pimcTrack('affiliate_click', { affiliate_network: net, destination_url: href, link_text: textOf(a), category: dataCat(a) }); return; }
           if(inBanner(a)){ pimcTrack('cta_click', { cta_location: 'top_banner', link_text: textOf(a), destination_url: href || '' }); return; }
