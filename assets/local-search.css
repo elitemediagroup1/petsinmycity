@@ -17,3 +17,6 @@
   .local-search-form { align-items: stretch; }
   .local-search-form input, .local-search-form select, .local-search-form button { width: 100%; min-width: 0; }
 }
+.local-results-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 1rem; }
+.local-result-card { padding: 1rem; background: white; border: 1px solid #e6d7bf; border-radius: .8rem; overflow-wrap: anywhere; }
+.local-results-attribution { color: #555; margin-top: .5rem; font: 400 12px Arial, sans-serif; white-space: nowrap; }

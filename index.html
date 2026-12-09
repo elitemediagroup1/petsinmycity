@@ -424,10 +424,10 @@
   //
   // Results come from Google Places via /.netlify/functions/places-search. That
   // is third-party content, so it is built with DOM nodes and textContent - it
-  // is never concatenated into an HTML string - and every link is validated
-  // through PIMCSafeMarkdown.isAllowedUrl before an <a> is created.
+  // is never concatenated into an HTML string. Listings stay on this page.
   var form = document.getElementById('local-search-form');
   if (!form) return;
+  var localCity = form.dataset.localCity || '';
   var category = document.getElementById('zip-search-category');
   var btn = document.getElementById('zip-search-btn');
   var input = document.getElementById('zip-search-input');
@@ -435,7 +435,7 @@
   try {
     var queryZip = new URLSearchParams(location.search).get('zip');
     var savedZip = sessionStorage.getItem('pimc-local-zip');
-    var initialZip = /^\d{5}$/.test(queryZip || '') ? queryZip : savedZip;
+    var initialZip = /^\d{5}$/.test(queryZip || '') ? queryZip : form.hasAttribute('data-local-city') ? '' : savedZip;
     if (/^\d{5}$/.test(initialZip || '')) input.value = initialZip;
   } catch (error) {}
   if (!resultsDiv) {
@@ -461,21 +461,9 @@
     resultsDiv.appendChild(p);
   }
 
-  function safeLink(href) {
-    if (!window.PIMCSafeMarkdown) { return null; }
-    return window.PIMCSafeMarkdown.isAllowedUrl(href);
-  }
-
   function card(place) {
-    var checked = place.maps_url ? safeLink(place.maps_url) : null;
-    var box = document.createElement(checked ? 'a' : 'div');
-    box.style.cssText = 'display:block;background:white;border:1.5px solid #fde68a;border-radius:12px;padding:16px;text-decoration:none';
-    if (checked) {
-      box.setAttribute('href', checked.href);
-      box.setAttribute('target', '_blank');
-      box.setAttribute('rel', 'noopener noreferrer');
-      box.addEventListener('click', function() { if (window.pimcTrack) window.pimcTrack('local_directions_click', {}); });
-    }
+    var box = document.createElement('article');
+    box.className = 'local-result-card';
     var h3 = document.createElement('h3');
     h3.style.cssText = 'font-family:Inter,sans-serif;font-weight:700;font-size:0.95rem;color:#1a1a1a;margin:0 0 6px';
     h3.textContent = place.name || '';
@@ -525,39 +513,25 @@
       return;
     }
     var grid = document.createElement('div');
-    grid.style.cssText = 'display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px';
+    grid.className = 'local-results-grid';
     data.results.forEach(function(place) { grid.appendChild(card(place)); });
     resultsDiv.appendChild(grid);
+    var attribution = document.createElement('p');
+    attribution.className = 'local-results-attribution';
+    attribution.setAttribute('translate', 'no');
+    attribution.textContent = 'Google Maps';
+    resultsDiv.appendChild(attribution);
   }
 
-  function fallbackNotice(data) {
-    clear(resultsDiv);
-    var p = document.createElement('p');
-    p.style.cssText = 'text-align:center;font-family:Inter,sans-serif;color:#92400e';
-    p.textContent = (data && data.fallback && data.fallback.message) ||
-      (data && data.message) ||
-      'We could not run the live search just now. Please try again in a few minutes.';
-    resultsDiv.appendChild(p);
-    var mapsUrl = data && data.fallback && data.fallback.maps_url;
-    var checked = mapsUrl ? safeLink(mapsUrl) : null;
-    if (checked) {
-      var wrap = document.createElement('p');
-      wrap.style.cssText = 'text-align:center;font-family:Inter,sans-serif';
-      var a = document.createElement('a');
-      a.setAttribute('href', checked.href);
-      a.setAttribute('target', '_blank');
-      a.setAttribute('rel', 'noopener noreferrer');
-      a.textContent = 'Search on Google Maps';
-      wrap.appendChild(a);
-      resultsDiv.appendChild(wrap);
-    }
+  function fallbackNotice() {
+    message('Local listings are temporarily unavailable. Try again in a moment.', 'error');
   }
 
   var busy = false;
   function searchZip() {
     if (busy) { return; }
     var zip = input ? input.value.trim() : '';
-    if (!/^\d{5}$/.test(zip)) {
+    if ((!zip && !localCity) || (zip && !/^\d{5}$/.test(zip))) {
       message('Please enter a 5-digit US ZIP code.', 'error');
       if (input) { input.focus(); }
       return;
@@ -565,26 +539,25 @@
     busy = true;
     if (btn) { btn.disabled = true; }
     var selected = category ? category.value : 'veterinarian';
-    try { sessionStorage.setItem('pimc-local-zip', zip); } catch (error) {}
+    try { if (zip) sessionStorage.setItem('pimc-local-zip', zip); } catch (error) {}
     var directory = form.parentElement.querySelector('a[href^="/states/"]');
-    if (directory) directory.setAttribute('href', '/states/?q=' + zip);
-    message('Finding pet services near ' + zip + '...');
+    if (directory && zip) directory.setAttribute('href', '/states/?q=' + zip);
+    message('Finding pet services near ' + (zip || localCity) + '...');
     fetch('/.netlify/functions/places-search', {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ zip: zip, category: selected })
+      body: JSON.stringify(zip ? { zip: zip, category: selected } : { city: localCity, category: selected })
     })
       .then(function(r) { return r.json().then(function(body) { return { status: r.status, body: body }; }); })
       .then(function(res) {
-        if (res.status >= 400 || (res.body && res.body.error)) { fallbackNotice(res.body); return; }
+        if (res.status >= 400 || (res.body && res.body.error)) { fallbackNotice(); return; }
         renderResults(res.body || {});
         if (window.pimcTrack) window.pimcTrack('local_search_success', { category: selected, result_count: (res.body?.results || []).length });
         // Never let a scroll helper turn a successful search into an error.
         try { resultsDiv.scrollIntoView({ behavior: 'smooth', block: 'start' }); } catch (e) {}
       })
       .catch(function() {
-        var label = category?.selectedOptions[0]?.textContent || 'veterinarians';
-        fallbackNotice({ fallback: { message: 'Live listings could not load. Try again or search on Google Maps.', maps_url: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(label + ' near ' + zip) } });
+        fallbackNotice();
       })
       .then(function() {
         busy = false;

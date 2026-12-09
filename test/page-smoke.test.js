@@ -231,9 +231,9 @@ test('the homepage ZIP search posts an allow-listed category and renders results
   // Third-party (Google) content is inserted as text, never as markup.
   assert.equal(results.querySelector('img'), null);
   assert.match(results.textContent, /<img src=x onerror=alert\(1\)> Animal Hospital/);
-  const card = results.querySelector('a');
-  assert.equal(card.getAttribute('href'), 'https://www.google.com/maps/place/?q=place_id:ChIJtest');
-  assert.equal(card.getAttribute('rel'), 'noopener noreferrer');
+  assert.equal(results.querySelector('a'), null);
+  assert.match(results.querySelector('article').textContent, /123 W Belmont Ave/);
+  assert.equal(results.querySelector('.local-results-attribution').textContent, 'Google Maps');
 });
 
 test('the homepage rejects a malformed ZIP before spending Google quota', async () => {
@@ -262,8 +262,28 @@ test('the homepage shows the fallback pathway when the search is rate limited', 
   win.document.getElementById('zip-search-btn').click();
   await tick();
   const results = win.document.getElementById('zip-search-results');
-  assert.match(results.textContent, /could not run the live search/i);
-  assert.equal(results.querySelector('a').getAttribute('href'), 'https://www.google.com/maps/search/veterinarian+near+60601');
+  assert.match(results.textContent, /temporarily unavailable/i);
+  assert.equal(results.querySelector('a'), null);
+});
+
+test('a city finder can search its locality without a ZIP or a map link', async () => {
+  const markup = require('../scripts/local-finder').finder('shelter', 'Find care around Newark, NJ', '', 'Newark, NJ');
+  const dom = new JSDOM(markup, { url: 'https://petsinmycity.com/cities/new-jersey/newark/', runScripts: 'outside-only' });
+  const win = dom.window;
+  const calls = [];
+  win.fetch = async (_, init) => {
+    calls.push(JSON.parse(init.body));
+    return jsonOk({ results: [{ name: 'Example shelter', maps_url: 'https://www.google.com/maps/' }] })();
+  };
+  const source = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').match(/<script id="local-search-script">([\s\S]*?)<\/script>/)[1];
+  win.eval(source);
+  win.document.getElementById('zip-search-btn').click();
+  await tick();
+  assert.deepEqual(calls, [{ city: 'Newark, NJ', category: 'shelter' }]);
+  const results = win.document.getElementById('zip-search-results');
+  assert.match(results.textContent, /Example shelter/);
+  assert.equal(results.querySelector('a'), null);
+  win.close();
 });
 
 test('no page still ships an inline handler that calls the old form or link tracker', () => {

@@ -3,6 +3,7 @@
 const { municipalities, agencies } = require('../content/geography/new-jersey-directory.json');
 const { municipal, ordinanceDirectory } = require('../content/geography/new-jersey-pet-sources.json');
 const reviewed = '2026-12-09';
+const { finder } = require('./local-finder');
 const statePath = '/states/new-jersey/';
 const health = 'https://www.nj.gov/health/lh/documents/LocalHealthDirectory.pdf';
 const government = 'https://www.nj.gov/nj/gov/county/localgov.shtml';
@@ -140,11 +141,11 @@ function createNewJersey({ page, write, esc, link, cities, routeForCity }) {
       const route = townPath(town);
       const where = town.name + ', ' + town.county + ' County';
       const desc = 'Find pet licensing, animal control and veterinary search options in ' + where + ', New Jersey. Includes the local public-health contact.';
-      const queries = [['Veterinarians', 'veterinarians'], ['Grooming', 'pet groomers'], ['Boarding', 'pet boarding'], ['Dog training', 'dog trainers'], ['Dog parks', 'dog parks']];
-      const searches = list(queries.map(([label, term]) => ['https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(term + ' in ' + where + ', NJ'), label]));
+      const ambiguous = municipalities.some(other => other.code !== town.code && other.name === town.name);
+      const searchLocation = ambiguous ? where : town.name + ', NJ';
       const body = '<section class="geo-hero"><div class="container"><h1>Pet resources in ' + esc(town.name) + '</h1><p class="geo-lede">' + esc(desc) + '</p></div></section>' +
-        '<div class="container">' + contacts(town) + '<section class="geo-section"><h2>Search nearby pet services</h2><p>Results can include nearby towns. Confirm service area and availability directly.</p>' + searches +
-        (town.county === 'Ocean' ? '<p>' + link('/ocean-county/', 'Ocean County and LBI beaches, parks and shelters') + '</p>' : '') + '</section></div>';
+        '<div class="container">' + contacts(town) + finder('veterinarian', 'Find care around ' + town.name, '', searchLocation) +
+        (town.county === 'Ocean' ? '<p>' + link('/ocean-county/', 'Ocean County and LBI beaches, parks and shelters') + '</p>' : '') + '</div>';
       write(route, page(route, where + ' Pet Resources | PetsInMyCity', desc, body, [...stateCrumbs, [town.county + ' County', countyPath(town.county)], [town.name, route]]));
       paths.push(route);
     }
