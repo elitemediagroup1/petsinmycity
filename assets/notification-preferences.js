@@ -50,7 +50,7 @@
       var b = document.createElement('span'); b.className = 'nt-badge optin'; b.textContent = 'Opt-in'; label.appendChild(b);
     }
     if (kind === 'channel' && !item.available) {
-      var s = document.createElement('span'); s.className = 'nt-badge soon'; s.textContent = 'Soon'; label.appendChild(s);
+      var s = document.createElement('span'); s.className = 'nt-badge soon'; s.textContent = 'Unavailable'; label.appendChild(s);
     }
     if (kind === 'type' && item.critical) {
       var c = document.createElement('span'); c.className = 'nt-badge'; c.textContent = 'Important'; label.appendChild(c);
@@ -62,7 +62,7 @@
     info.appendChild(icon); info.appendChild(textWrap);
 
     var state = N.getState();
-    var checked = kind === 'channel' ? !!state.channels[item.id] : !!state.types[item.id];
+    var checked = kind === 'channel' ? item.available && !!state.channels[item.id] : !!state.types[item.id];
     var sw = makeSwitch('nt-' + kind + '-' + item.id, checked, kind === 'channel' && !item.available, labelId);
 
     sw.input.addEventListener('change', function () {

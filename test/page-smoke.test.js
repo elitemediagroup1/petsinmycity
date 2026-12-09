@@ -220,7 +220,7 @@ test('the homepage ZIP search posts an allow-listed category and renders results
   };
   const { win, calls } = loadPage('index.html', jsonOk(payload), ['safe-markdown.js']);
   win.document.getElementById('zip-search-input').value = '60601';
-  click(win, 'zip-search-btn');
+  win.document.getElementById('zip-search-btn').click();
   await tick();
 
   assert.equal(calls.length, 1);
@@ -239,7 +239,7 @@ test('the homepage ZIP search posts an allow-listed category and renders results
 test('the homepage rejects a malformed ZIP before spending Google quota', async () => {
   const { win, calls } = loadPage('index.html', jsonOk({}), ['safe-markdown.js']);
   win.document.getElementById('zip-search-input').value = 'abc';
-  click(win, 'zip-search-btn');
+  win.document.getElementById('zip-search-btn').click();
   await tick();
   assert.equal(calls.length, 0);
   assert.match(win.document.getElementById('zip-search-results').textContent, /5-digit US ZIP/i);
@@ -259,7 +259,7 @@ test('the homepage shows the fallback pathway when the search is rate limited', 
   };
   const { win } = loadPage('index.html', limited, ['safe-markdown.js']);
   win.document.getElementById('zip-search-input').value = '60601';
-  click(win, 'zip-search-btn');
+  win.document.getElementById('zip-search-btn').click();
   await tick();
   const results = win.document.getElementById('zip-search-results');
   assert.match(results.textContent, /could not run the live search/i);
