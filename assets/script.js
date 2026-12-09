@@ -25,7 +25,6 @@ return '<footer class="pimc-footer"><div class="container">'+
 '<a href="/adoption/" class="footer-link">Adoption</a>'+
 '<a href="/find-a-vet/" class="footer-link">Find a Vet</a>'+
 '<a href="/states/" class="footer-link">Browse Cities</a>'+
-'<a href="/ocean-county/" class="footer-link">Ocean County &amp; LBI</a>'+
 '</div>'+
 '</div>'+
 '<div>'+
