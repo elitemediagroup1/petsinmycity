@@ -44,7 +44,7 @@
       <button id="zip-search-btn" type="submit">Find Pet Resources Near Me</button>
     </form>
     <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:16px">
-      <a href="/pet-insurance/" style="display:inline-flex;align-items:center;gap:6px;padding:12px 22px;background:white;color:var(--amber-dark);border:2px solid var(--amber);border-radius:999px;font-family:Nunito;font-weight:700;font-size:0.95rem;text-decoration:none;transition:all 0.15s">🏥 Explore Pet Insurance</a>
+      <a href="/states/" style="display:inline-flex;align-items:center;gap:6px;padding:12px 22px;background:white;color:var(--amber-dark);border:2px solid var(--amber);border-radius:999px;font-family:Nunito;font-weight:700;font-size:0.95rem;text-decoration:none;transition:all 0.15s">Browse State &amp; City Guides</a>
     </div>
     <div class="hero-trust">
       <span><span class="trust-dot"></span>Free to use</span>
@@ -434,7 +434,7 @@
     var queryZip = new URLSearchParams(location.search).get('zip');
     var savedZip = sessionStorage.getItem('pimc-local-zip');
     var initialZip = /^\d{5}$/.test(queryZip || '') ? queryZip : savedZip;
-    if (/^\d{5}$/.test(initialZip || '') && (!input.value || queryZip === initialZip)) input.value = initialZip;
+    if (/^\d{5}$/.test(initialZip || '')) input.value = initialZip;
   } catch (error) {}
   if (!resultsDiv) {
     resultsDiv = document.createElement('div');
@@ -564,6 +564,8 @@
     if (btn) { btn.disabled = true; }
     var selected = category ? category.value : 'veterinarian';
     try { sessionStorage.setItem('pimc-local-zip', zip); } catch (error) {}
+    var directory = form.parentElement.querySelector('a[href^="/states/"]');
+    if (directory) directory.setAttribute('href', '/states/?q=' + zip);
     message('Finding pet services near ' + zip + '...');
     fetch('/.netlify/functions/places-search', {
       method: 'POST',

@@ -14,5 +14,11 @@
   status.textContent=localZip ? 'Ocean County regional guide available' : (q?cityCount+' city '+(cityCount===1?'match':'matches')+' · ':'')+count+' state or district '+(count===1?'match':'matches');empty.hidden=localZip||count!==0||cityCount!==0;
  }
  var initial=new URLSearchParams(window.location.search).get('q');if(initial)input.value=initial;
+ else {
+  try {
+   var saved = sessionStorage.getItem('pimc-local-zip');
+   if (/^(08005|08006|08008|08050|08087|08092|08731|08753|08755|08757)$/.test(saved || '')) input.value = saved;
+  } catch (error) {}
+ }
  input.addEventListener('input',filter);filter();
 }());
