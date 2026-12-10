@@ -28,6 +28,10 @@
           var a = ev.target.closest && ev.target.closest('a, button');
           if(!a){ return; }
           var href = a.getAttribute && a.getAttribute('href');
+          if(a.hasAttribute('data-local-action')){
+            pimcTrack('provider_contact', { contact_method: a.dataset.localAction, category: dataCat(a) });
+            return;
+          }
           if(a.hasAttribute('data-affiliate-brand') && href){
             var url = new URL(href, location.href);
             pimcTrack('affiliate_click', {

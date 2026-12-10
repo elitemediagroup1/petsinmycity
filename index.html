@@ -433,6 +433,10 @@
   var resultsDiv = document.getElementById('zip-search-results');
   try {
     var queryZip = new URLSearchParams(location.search).get('zip');
+    var queryCategory = new URLSearchParams(location.search).get('category');
+    if (category && Array.from(category.options).some(function(option) { return option.value === queryCategory; })) {
+      category.value = queryCategory;
+    }
     var savedZip = sessionStorage.getItem('pimc-local-zip');
     var initialZip = /^\d{5}$/.test(queryZip || '') ? queryZip : form.hasAttribute('data-local-city') ? '' : savedZip;
     if (/^\d{5}$/.test(initialZip || '')) input.value = initialZip;
@@ -538,6 +542,7 @@
     busy = true;
     if (btn) { btn.disabled = true; }
     var selected = category ? category.value : 'veterinarian';
+    if (window.pimcTrack) window.pimcTrack('local_search_submit', { category: selected });
     try { if (zip) sessionStorage.setItem('pimc-local-zip', zip); } catch (error) {}
     var directory = form.parentElement.querySelector('a[href^="/states/"]');
     if (directory && zip) directory.setAttribute('href', '/states/?q=' + zip);

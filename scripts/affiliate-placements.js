@@ -10,7 +10,6 @@ const offers = {
 const placements = {
   '/': ['Find the right option for your pet', 'Explore pet insurance quotes, virtual vet plans, dog DNA tests, and everyday supplies.', ['trupanion', 'dutch', 'embark', 'chewy']],
   '/cities/seattle/': ['What should Seattle pet owners check before buying pet insurance?', 'Get a quote using your Seattle ZIP code and compare the deductible, waiting periods, exclusions, and reimbursement terms. Read our pet insurance guide before choosing a policy.', ['trupanion', 'dutch', 'chewy']],
-  '/pet-insurance/': ['How do I get a Trupanion quote?', 'Start with your pet’s details and ZIP code. Review the actual quote, waiting periods, exclusions, and deductible before enrolling. A quote is separate from coverage approval.', ['trupanion']],
   '/online-vet/': ['When is an online vet visit useful?', 'For a non-emergency question, compare visit availability, subscription terms, and services in your state. Use local emergency care for urgent symptoms.', ['dutch']],
   '/find-a-vet/': ['Need help with a routine question from home?', 'Check whether Dutch Vet offers a virtual visit in your state. For urgent or in-person care, use the local search above.', ['dutch']],
   '/dna-testing/': ['Which dog DNA test should I choose?', 'Start with breed identification if you want to understand ancestry. Compare health-screening options if you want additional genetic information to discuss with your veterinarian.', ['embark']],
@@ -23,20 +22,23 @@ const placements = {
   '/tools/calorie-calculator/': ['Compare food and serving information', 'Use the food’s own calorie label and your veterinarian’s guidance when choosing a feeding plan.', ['chewy']],
 };
 
+function offerLink(brand, placement, className = 'affiliate-button') {
+  const [name, label, url] = offers[brand];
+  const href = new URL(url);
+  href.searchParams.set('subId1', placement);
+  return '<a class="' + className + '" href="' + href.href + '" rel="sponsored noopener" data-affiliate-brand="' + name + '">' + label + '</a>';
+}
+
 function renderPlacement(route) {
+  if (route.endsWith('/emergency-vets/')) return '';
   const local = route.startsWith('/cities/') || route.startsWith('/states/');
   const placement = placements[route] || (local && ['Plan for everyday pet care', 'For ongoing costs, routine questions, and supplies, compare these nationwide options. Check availability and terms for your location.', ['trupanion', 'dutch', 'chewy']]);
   if (!placement) return '';
   const [heading, answer, brands] = placement;
-  const buttons = brands.map(brand => {
-    const [name, label, url] = offers[brand];
-    const tracking = route === '/' ? 'home' : route.slice(1, -1).replaceAll('/', '-');
-    const href = new URL(url);
-    href.searchParams.set('subId1', tracking);
-    return '<a class="affiliate-button" href="' + href.href + '" rel="sponsored noopener" data-affiliate-brand="' + name + '">' + label + '</a>';
-  }).join('');
+  const tracking = route === '/' ? 'home' : route.slice(1, -1).replaceAll('/', '-');
+  const buttons = brands.map(brand => offerLink(brand, tracking)).join('');
   const guide = route === '/cities/seattle/' ? '<p><a href="/pet-insurance/">Compare pet insurance terms</a></p>' : '';
   return '<section class="affiliate-offers" aria-labelledby="affiliate-heading"><h2 id="affiliate-heading">' + heading + '</h2><p>' + answer + '</p>' + guide + '<p class="affiliate-disclosure">PetsInMyCity may earn a commission if you use these links.</p><div class="affiliate-actions">' + buttons + '</div></section>';
 }
 
-module.exports = { renderPlacement };
+module.exports = { renderPlacement, offerLink };
