@@ -6,3 +6,10 @@
 
 /* Readable authored guidance and compact claim-level references. */
 .editorial-topic p,.editorial-local p{max-width:850px;line-height:1.8;margin:14px 0;color:#44403c}.editorial-citations{font-size:.82rem;line-height:1.7;overflow-wrap:anywhere}.editorial-citations a{text-decoration:underline;text-underline-offset:3px}.geo-section>p{line-height:1.8}.geo-provenance li{margin:10px 0;overflow-wrap:anywhere}
+
+.insurance-comparison { overflow-x: auto; }
+.insurance-comparison:focus-visible { outline: 2px solid #204b31; outline-offset: 3px; }
+.insurance-comparison table { width: 100%; border-collapse: collapse; text-align: left; }
+.insurance-comparison caption { text-align: left; margin-bottom: .65rem; }
+.insurance-comparison :is(th, td) { vertical-align: top; border: 1px solid #e6d7bf; padding: .65rem; overflow-wrap: anywhere; }
+.insurance-comparison thead th { background: #fff5e5; }
